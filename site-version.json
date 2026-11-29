@@ -1,5 +1,5 @@
 {
-  "release_id": "2026-11-30-r3",
+  "release_id": "2026-11-30-r4",
   "collection": "Donghyun Lee — Independent Research",
   "total_papers": 70,
   "new_papers": 10,
@@ -32,8 +32,15 @@
     "establishing-a-global-pension-system.pdf": "5ba01f36ec0a6851ccad139feebe0f0269fb60b04d83d3a59bc9532667494d68",
     "higher-education-as-public-infrastructure.pdf": "1f89e6af881aa5272cb2b26f554a4583721f5e4f054344cb8c9255e69ea9f367",
     "architectures-of-flourishing.pdf": "67794719a5790c94376f335a529b14f1760bbc65244d7400315e9561e426ab29",
-    "globalizing-public-education.pdf": "06f7ca07dc539c5b65b80f2e445465c98a013dcfcc08bfea5e9fd4606d306fed",
+    "globalizing-public-education.pdf": "5488be29cb1a4f16885fc5db9e29a03468cf085d7607eb8ade35f33770d2d3a3",
     "redesigning-welfare-through-markets.pdf": "8d4a9ce780d8ace92886bb2356a552ccace07d13ffc143236d330020fab44094"
   },
-  "publication_note": "This manifest identifies files in the release. It is not confirmation that GitHub Pages has deployed them."
+  "publication_note": "This manifest identifies files in the release. It is not confirmation that GitHub Pages has deployed them.",
+  "revised_pdf": {
+    "slug": "globalizing-public-education",
+    "path": "pdfs/globalizing-public-education.pdf",
+    "revision_date": "2026-11-30",
+    "sha256": "5488be29cb1a4f16885fc5db9e29a03468cf085d7607eb8ade35f33770d2d3a3",
+    "pages": 99
+  }
 }

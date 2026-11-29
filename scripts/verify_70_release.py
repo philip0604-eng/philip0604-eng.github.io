@@ -17,7 +17,7 @@ assert len(all_selected)==70 and len(set(all_selected))==70 and set(slugs)==set(
 new=sorted([p for p in records if int(p['number'])>=61],key=lambda p:int(p['number']))
 assert len(new)==10,'Expected ten additions numbered 61–70'
 assert version['total_papers']==70 and version['new_papers']==10
-assert version['release_id']=='2026-11-30-r3','Release marker mismatch'
+assert version['release_id']=='2026-11-30-r4','Release marker mismatch'
 assert version['new_paper_slugs']==[p['slug'] for p in new],'Manifest lists wrong recent papers'
 assert set(version['new_pdf_sha256'])=={p['pdf'] for p in new},'Manifest lists wrong new PDFs'
 for p in records:
@@ -46,7 +46,10 @@ for p in new:
 for k,r in routes.items():
   assert r['intro'] in js, f'JS route copy differs from metadata: {k}'
 for content in [home,listing,release]:
-  assert '2026-11-30-r3' in content,'Stale release/cache version'
+  assert '2026-11-30-r4' in content,'Stale release/cache version'
+assert version['revised_pdf']['slug']=='globalizing-public-education', 'Incorrect revised manuscript marker'
+assert version['revised_pdf']['sha256']==hashlib.sha256((root/'pdfs/globalizing-public-education.pdf').read_bytes()).hexdigest(), 'Revised PDF checksum mismatch'
+assert '?v=20261130-r4' in (root/'papers/globalizing-public-education.html').read_text(encoding='utf8'), 'Revised PDF cache-busting link missing'
 assert (root/'.github/workflows/pages.yml').is_file(),'Missing GitHub Pages workflow'
 assert (root/'assets/css/style.css').is_file(),'Missing stylesheet'
 print('PASS: 70 paper records; ten correct new PDFs; 6 unique routes; home, research, release check, metadata & JS synchronized.')
