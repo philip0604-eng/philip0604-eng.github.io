@@ -1,43 +1,53 @@
-# 홈페이지 6개 연구 질문 업데이트 (2026년 11월 26일)
+# 연구 홈페이지 논문 70편 업데이트 안내 (2026년 11월 30일)
 
-이 ZIP에는 기존 홈페이지 위에 덮어쓸 **수정 파일만** 있습니다. 기존 논문 60편과 PDF 파일은 삭제하거나 교체하지 않습니다.
+이 ZIP은 **기존 60편 홈페이지에 10편을 추가하는 업데이트 파일**입니다. 기존 논문 60편의 PDF와 상세 페이지 및 아이보리·딥그린 디자인은 그대로 유지하며, 이번에 업로드한 PDF 원본 10개와 신규 논문 페이지 10개를 포함합니다.
 
-## 분류 결과
+## 최종 연구 질문 분류
 
-| 연구 질문 | 논문 수 |
-|---|---:|
-| Monetary Design & Inflation | 18 |
-| Persistent Inequality | 8 |
-| Institutions & Access | 15 |
-| Financial Resilience | 7 |
-| Market Guarantees & Innovation | 11 |
-| Democracy & Collective Choice | 1 |
+| 연구 질문 | 기존 | 추가 | 변경 후 |
+|---|---:|---:|---:|
+| Monetary Design & Inflation | 18 | 0 | 18 |
+| Persistent Inequality | 8 | 1 | 9 |
+| Institutions & Access | 15 | 3 | 18 |
+| Financial Resilience | 7 | 6 | 13 |
+| Market Guarantees & Innovation | 11 | 0 | 11 |
+| Democracy & Collective Choice | 1 | 0 | 1 |
+| **합계 (중복 없음)** | **60** | **10** | **70** |
 
-질문별 등록 합계는 정확히 60건이며, 논문 60편이 한 연구 질문에 각각 한 번씩 들어가도록 확정했습니다. 기존 60편 전체 아카이브는 그대로 유지됩니다.
+## 업데이트 적용 방법 — GitHub Desktop (Windows)
 
-**명시적으로 반영한 수정**
-- `Monetary Design & Inflation`에는 `Mechanisms of Inequality`와 `From Redistribution to Design`을 포함하지 않습니다.
-- 두 논문은 `Persistent Inequality`에 포함됩니다.
-- `Market Guarantees & Innovation`에는 `Transforming Climate Agreements`를 가장 먼저 배치하고 기존 미분류 여섯 연구를 추가해 11편으로 구성합니다.
-- `Institutions & Access`에는 `Financing Universal Basic Income through Global Sovereign Debt Markets`와 `Rail Networks, Inequality, and Economic Development`를 포함합니다.
-- `Programmable Demand and Innovation Investment`는 `Market Guarantees & Innovation`에만 배치합니다.
-- `Rail Networks, Inequality, and Economic Development`는 `Institutions & Access`에만 배치합니다.
-- `Beyond Interest Rates`는 `Monetary Design & Inflation`, `Invisible Welfare`는 `Persistent Inequality`에 배치합니다.
+1. GitHub Desktop에서 기존 홈페이지 저장소(`philip0604-eng.github.io`)를 선택합니다.
+2. 메뉴의 **Repository → Show in Explorer**를 눌러 저장소 최상위 폴더를 엽니다.
+3. 내려받은 ZIP을 압축 해제하고, **안의 파일과 폴더를 저장소 최상위 폴더에 모두 복사**합니다. 기존 파일은 덮어쓰고 폴더는 병합하세요.
+4. **기존 `pdfs` 폴더나 `papers` 폴더를 삭제하지 마세요.** ZIP에는 이번에 추가한 10편의 PDF와 10개 상세 페이지만 들어 있습니다.
+5. GitHub Desktop의 **Changes**에서 수정 파일을 확인한 뒤 **Commit to main → Push origin**을 진행합니다.
+6. GitHub Pages 배포 후 `https://philip0604-eng.github.io`에서 전체 70편, 연구 질문별 **18 / 9 / 18 / 13 / 11 / 1편**, 신규 PDF 10편의 링크가 올바른지 확인하세요.
+7. 이전 화면이 보이면 **Ctrl+F5**로 새로고침하세요.
 
-## 적용 (GitHub Desktop)
+## 포함된 업데이트
 
-1. GitHub Desktop에서 기존 홈페이지 저장소를 엽니다.
-2. ZIP을 다운로드하여 압축을 해제합니다.
-3. 압축 해제 후 보이는 `index.html`, `research` 폴더, `papers` 폴더, `assets` 폴더를 **기존 GitHub 저장소 최상위 폴더에 복사**합니다. 같은 이름의 파일 덮어쓰기를 허용하세요.
-4. 이 ZIP에는 변경된 파일만 있으므로 기존의 다른 파일과 `pdfs` 폴더 등은 지우지 마세요.
-5. GitHub Desktop의 **Changes**에서 수정 사항을 확인하고, Commit to main → Push origin을 선택합니다.
-6. 반영 후 홈페이지의 `Follow an idea`에서 여섯 질문을 각각 열어 선별된 작품 수를 확인하세요. 브라우저에 옛 화면이 남으면 Ctrl+F5로 새로고침하세요.
+- `index.html` : 70편 표시, 연구 질문별 건수, 최근 추가 논문 10편, 추가 읽기 경로
+- `research/index.html` : 70편 전체 목록, 텍스트 검색, 연구 분야 필터
+- `assets/js/main.js` : 연구 질문별 70편의 읽기 순서·해설 (기존 JS 동작 유지)
+- `research.json` : 전체 70편의 제목·초록·키워드·PDF 경로
+- `AUTHOR_SELECTED_ROUTES.json` : 여섯 연구 질문별 원고의 유일 배정
+- `papers/` : 신규 논문 상세 페이지 10개, 각 페이지의 AI Reading Guide 및 관련 논문 링크
+- `pdfs/` : 사용자가 업로드한 PDF 원본 10개 (내용 변경 없음)
+- `scripts/check_readers_guide.py` : 신규 70편 통계 검사 스크립트
 
-## 변경 내용
-- 질문별 사용자 지정 논문 목록 및 읽기 순서
-- 질문별 논문 카드에 개별 AI 읽기 설명 표시
-- 홈 화면 질문별 편수 및 대표 AI Reading Guide 6개 수정
-- 선택된 논문 상세 페이지에 `Research-question connections`와 해당 질문에 맞는 `Read alongside` 연결 추가
-- `Research Areas`와 전체 60편 아카이브, 기존 시각 디자인 보존
+**유의:** PDF만 업로드해서는 검색 목록과 분류가 갱신되지 않습니다. 반드시 ZIP의 모든 파일을 함께 복사하세요. AI Reading Guide는 학술적 동료심사나 독립적인 실증 검증을 의미하지 않습니다.
 
-읽기 설명은 연구 탐색을 돕기 위한 AI 작성 주석으로, 학술적 검증이나 동료심사를 뜻하지 않습니다.
+## 신규 10편의 분류 및 PDF 파일명
+
+| 논문 | 연구 질문 | PDF |
+|---|---|---|
+| Beyond Circuit Breakers (100p) | Financial Resilience | `pdfs/beyond-circuit-breakers.pdf` |
+| The Microfoundations of Systemic Market Restoration (100p) | Financial Resilience | `pdfs/microfoundations-of-systemic-market-restoration.pdf` |
+| Systemic Market Restoration in Interconnected Financial Markets (100p) | Financial Resilience | `pdfs/systemic-market-restoration-in-interconnected-financial-markets.pdf` |
+| The Unification of Public Finance (96p) | Financial Resilience | `pdfs/the-unification-of-public-finance.pdf` |
+| Rebalancing Global Resource Markets (100p) | Financial Resilience | `pdfs/rebalancing-global-resource-markets.pdf` |
+| Establishing a Global Pension System (100p) | Financial Resilience | `pdfs/establishing-a-global-pension-system.pdf` |
+| Higher Education as Public Infrastructure (100p) | Institutions & Access | `pdfs/higher-education-as-public-infrastructure.pdf` |
+| Architectures of Flourishing (101p) | Institutions & Access | `pdfs/architectures-of-flourishing.pdf` |
+| Globalizing Public Education (99p) | Institutions & Access | `pdfs/globalizing-public-education.pdf` |
+| Redesigning Welfare Through Markets (100p) | Persistent Inequality | `pdfs/redesigning-welfare-through-markets.pdf` |

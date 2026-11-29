@@ -128,7 +128,7 @@
   "persistent-inequality": {
     "label": "Persistent Inequality",
     "title": "What keeps inequality persistent?",
-    "intro": "A route from mathematical and intergenerational mechanisms to practical inequality-reducing institutions. The central distinction is between a gap observed today and the processes that transmit advantage across sectors and generations.",
+    "intro": "Follow structural and intergenerational inequality, then compare labor-market, capital-access and market-mediated welfare mechanisms, including voluntary discounts and the conditions for additional real benefits.",
     "papers": [
       [
         "breaking-the-cycle-of-inequality",
@@ -169,13 +169,18 @@
         "invisible-welfare",
         "DIGNITY AND TAKE-UP",
         "Examines whether privacy-preserving delivery can reduce stigma, disclosure burden and non-take-up of social protection."
+      ],
+      [
+        "redesigning-welfare-through-markets",
+        "PRIVATE-DISCOUNT WELFARE",
+        "Studies voluntary income-targeted discounts, public matching incentives and private price discovery as inequality-reducing tools."
       ]
     ]
   },
   "institutional-access": {
     "label": "Institutions & Access",
     "title": "How do institutions expand access?",
-    "intro": "Access depends on more than nominal entitlements. Follow international service institutions, practical delivery systems, housing and transport, knowledge and scientific opportunity, and credible cross-border financing.",
+    "intro": "Move from nominal rights to actual access: global public services, food and housing, mobility, cultural opportunity, libraries, cross-border schooling, universities, scientific infrastructure and practical financing.",
     "papers": [
       [
         "access-over-output",
@@ -218,9 +223,24 @@
         "Evaluates early provision of accessible public spaces as an input into urban welfare and development."
       ],
       [
+        "architectures-of-flourishing",
+        "CULTURAL EXPERIENCE ACCESS",
+        "Proposes accessible cultural and educational campuses combining performances, libraries, gardens and lifelong learning."
+      ],
+      [
         "towards-a-global-public-library-network",
         "KNOWLEDGE ACCESS",
         "Examines a federated library network to reduce the practical costs of learning and information access."
+      ],
+      [
+        "globalizing-public-education",
+        "TRANSNATIONAL PUBLIC SCHOOLS",
+        "Proposes overseas tuition-free public schools using host-access safeguards, curricular standards and recognized credentials."
+      ],
+      [
+        "higher-education-as-public-infrastructure",
+        "PUBLIC UNIVERSITY ACCESS",
+        "Develops a distributed public-university network together with credential portability and employer-side hiring access."
       ],
       [
         "from-credentials-to-competence",
@@ -257,12 +277,27 @@
   "financial-resilience": {
     "label": "Financial Resilience",
     "title": "What makes finance resilient?",
-    "intro": "Follow distinct mechanisms of failure and recovery: collateral and cash-flow spirals, bank-run incentives, informational continuity, international liquidity, public debt and supply-price shocks.",
+    "intro": "Study the channels through which financial stress spreads and how institutions might absorb it: collateral and cash-flow spirals, executable market restoration, credit information, reserve liquidity, fiscal and pension risk sharing, sovereign debt and commodity shocks.",
     "papers": [
       [
         "a-new-architecture-for-financial-stability",
         "START HERE",
         "Develops countercyclical collateral guarantees and cash-flow insurance to limit forced sales and viable-firm failure."
+      ],
+      [
+        "beyond-circuit-breakers",
+        "SYSTEMIC RESTORATION",
+        "Introduces checkpoint-triggered market restoration, while showing that a reference price is not an executable transaction price."
+      ],
+      [
+        "microfoundations-of-systemic-market-restoration",
+        "ORDER-LEVEL FEASIBILITY",
+        "Models heterogenous traders, liquidity limits, collateral calls and call auctions; its simulation does not guarantee restoration."
+      ],
+      [
+        "systemic-market-restoration-in-interconnected-financial-markets",
+        "CROSS-MARKET CONTAGION",
+        "Extends restoration to collateral networks, ETFs, futures and bank credit, distinguishing liquidity recycling from new money."
       ],
       [
         "from-fragility-to-design",
@@ -280,6 +315,16 @@
         "Examines jointly backed reserve instruments, settlement reliability, liquidity support and sovereign commitments."
       ],
       [
+        "the-unification-of-public-finance",
+        "GLOBAL FISCAL RISK SHARING",
+        "Investigates a common fiscal architecture for cross-border public obligations, risk sharing and crisis resilience."
+      ],
+      [
+        "establishing-a-global-pension-system",
+        "LONG-HORIZON SOCIAL INSURANCE",
+        "Studies internationally pooled retirement assets, progressive contributions and a purchasing-power-adjusted old-age floor."
+      ],
+      [
         "productivity-linked-purpose-bound-money-and-sovereign-debt-sustainability",
         "ORDINARY DEBT RELIEF",
         "Tests whether verified fiscal substitution can retire sovereign debt without concealing new obligations."
@@ -288,6 +333,11 @@
         "global-sovereign-debt-resets-and-fiscal-resilience",
         "EXCEPTIONAL DEBT STRESS",
         "Studies international creditor redemption, public balance sheets and inflation-constrained fiscal recovery."
+      ],
+      [
+        "rebalancing-global-resource-markets",
+        "RESOURCE SUPPLY SECURITY",
+        "Designs a unified bargaining institution with commodity-specific importer/exporter coalitions and stability safeguards."
       ],
       [
         "mechanism-design-for-countering-stagflation",
