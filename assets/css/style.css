@@ -178,3 +178,24 @@ img,svg{max-width:100%}h1,h2,h3,p,blockquote{margin:0}p{font-size:15px}.wrap{max
 .ai-route-lenses li a:hover{color:#a36c4b;}
 .ai-route-lenses li p{font-size:.8rem;line-height:1.55;color:#61756b;margin:.45rem 0 0;}
 @media(max-width:650px){.ai-route-lenses{padding:1rem 1.05rem;}.ai-route-lenses ul{grid-template-columns:1fr;}}
+
+/* Release 70, revision 2: quick routes, honest release indicator and keyboard accessibility. */
+.addition-pathways{margin:38px 0 24px;padding:30px 31px 33px;background:#eaf0e9;border:1px solid #d7e0d4;border-left:3px solid #819f8a}
+.addition-pathways-intro{max-width:790px;margin-bottom:24px}
+.addition-pathways-intro .eyebrow{color:#a0715b;font-size:9px;font-weight:800;letter-spacing:.13em}
+.addition-pathways-intro h3{font:400 clamp(29px,3vw,39px)/1.2 var(--serif);letter-spacing:-.035em;margin:10px 0 9px}
+.addition-pathways-intro p{font-size:12px;color:#627368;line-height:1.75}
+.addition-pathways-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.addition-pathway{background:#fffefa;border:1px solid #d9e0d7;padding:22px 19px 18px;display:flex;flex-direction:column;min-height:315px}
+.addition-pathway-eyebrow{font-size:9px;font-weight:800;color:#a16d54;letter-spacing:.09em}
+.addition-pathway h4{font:400 25px/1.19 var(--serif);letter-spacing:-.02em;margin:12px 0 9px}
+.addition-pathway>p{font-size:11.5px;color:#617268;line-height:1.68;margin:0 0 14px}
+.addition-pathway-links{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding:14px 0;border-top:1px solid #dce2d9}
+.addition-pathway-links a{font:400 12.5px/1.35 var(--serif);color:#355648;text-decoration:none}
+.addition-pathway-links a:hover,.addition-pathway-route:hover{color:#a46c4f;text-decoration:underline;text-underline-offset:3px}
+.addition-pathway-links span{color:#a46c4f}
+.addition-pathway-route{margin-top:6px;font-size:10px;text-transform:uppercase;color:#315d4b;font-weight:800;letter-spacing:.055em}
+.footer-release-link{color:#d7e1d7;text-decoration:underline;text-underline-offset:3px}
+.addition-pathways a:focus-visible,.footer-release-link:focus-visible{outline:2px solid #b47b60;outline-offset:4px}
+@media(max-width:980px){.addition-pathways-grid{grid-template-columns:1fr 1fr}.addition-pathway{min-height:0}}
+@media(max-width:650px){.addition-pathways{padding:23px 18px}.addition-pathways-grid{grid-template-columns:1fr}.addition-pathway{padding:19px 17px}.addition-pathway h4{font-size:24px}}

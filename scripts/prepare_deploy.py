@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parent.parent
 DEST=ROOT/'_site'
 if DEST.exists(): shutil.rmtree(DEST)
 DEST.mkdir()
-for name in ['index.html','research','papers','pdfs','assets','research.json','.nojekyll']:
+for name in ['index.html','site-version.html','site-version.json','research','papers','pdfs','assets','research.json','.nojekyll']:
  src=ROOT/name
  if src.is_dir():shutil.copytree(src,DEST/name)
  elif src.exists():shutil.copy2(src,DEST/name)

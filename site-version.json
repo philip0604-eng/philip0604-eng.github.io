@@ -1,0 +1,39 @@
+{
+  "release_id": "2026-11-30-r3",
+  "collection": "Donghyun Lee — Independent Research",
+  "total_papers": 70,
+  "new_papers": 10,
+  "research_question_counts": {
+    "Monetary Design & Inflation": 18,
+    "Persistent Inequality": 9,
+    "Institutions & Access": 18,
+    "Financial Resilience": 13,
+    "Market Guarantees & Innovation": 11,
+    "Democracy & Collective Choice": 1
+  },
+  "new_paper_slugs": [
+    "beyond-circuit-breakers",
+    "microfoundations-of-systemic-market-restoration",
+    "systemic-market-restoration-in-interconnected-financial-markets",
+    "the-unification-of-public-finance",
+    "rebalancing-global-resource-markets",
+    "establishing-a-global-pension-system",
+    "higher-education-as-public-infrastructure",
+    "architectures-of-flourishing",
+    "globalizing-public-education",
+    "redesigning-welfare-through-markets"
+  ],
+  "new_pdf_sha256": {
+    "beyond-circuit-breakers.pdf": "ff0ac517851f7095966789017361770d38860f91cf8147fe5d386714fae212c9",
+    "microfoundations-of-systemic-market-restoration.pdf": "225991d3e800625d0c642e0b6977949af053aff6385fb9547379cbf4ad125164",
+    "systemic-market-restoration-in-interconnected-financial-markets.pdf": "2b2f6c0f229aeb4d6f0e419119217976734ba7fd6e89404aa299fb34da0ddc2d",
+    "the-unification-of-public-finance.pdf": "50504d9f82e73bc966bbe71f1b7d058016afd985da5fc30b94be0d080eb1c59a",
+    "rebalancing-global-resource-markets.pdf": "dc1f24a898420941c57d8b4869b3ac2015822e7018d3a51dbd4392dcf76a21f0",
+    "establishing-a-global-pension-system.pdf": "5ba01f36ec0a6851ccad139feebe0f0269fb60b04d83d3a59bc9532667494d68",
+    "higher-education-as-public-infrastructure.pdf": "1f89e6af881aa5272cb2b26f554a4583721f5e4f054344cb8c9255e69ea9f367",
+    "architectures-of-flourishing.pdf": "67794719a5790c94376f335a529b14f1760bbc65244d7400315e9561e426ab29",
+    "globalizing-public-education.pdf": "06f7ca07dc539c5b65b80f2e445465c98a013dcfcc08bfea5e9fd4606d306fed",
+    "redesigning-welfare-through-markets.pdf": "8d4a9ce780d8ace92886bb2356a552ccace07d13ffc143236d330020fab44094"
+  },
+  "publication_note": "This manifest identifies files in the release. It is not confirmation that GitHub Pages has deployed them."
+}

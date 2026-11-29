@@ -2,7 +2,7 @@
   "monetary-inflation": {
     "label": "Monetary Design & Inflation",
     "title": "How can monetary design affect inflation?",
-    "intro": "Begin with competing theories of money and fungibility. Move through prices, idle capacity, household behavior and macroeconomic stability; then test institutional implementation, financing, and verifiable delivery.",
+    "intro": "Read theoretical arguments about fungibility and inflation alongside models of supply, household behavior and settlement. The key test is whether a proposed monetary instrument creates additional real capacity after all costs are counted.",
     "papers": [
       [
         "monetary-design-and-inflation",
@@ -99,7 +99,7 @@
   "persistent-inequality": {
     "label": "Persistent Inequality",
     "title": "What keeps inequality persistent?",
-    "intro": "Follow structural and intergenerational inequality, then compare labor-market, capital-access and market-mediated welfare mechanisms, including voluntary discounts and the conditions for additional real benefits.",
+    "intro": "Trace how inequality may reproduce itself across wealth, housing, health and education. Then compare capital endowments, labor institutions, transport access and welfare pricing as distinct, testable interventions.",
     "papers": [
       [
         "breaking-the-cycle-of-inequality",
@@ -151,7 +151,7 @@
   "institutional-access": {
     "label": "Institutions & Access",
     "title": "How do institutions expand access?",
-    "intro": "Move from nominal rights to actual access: global public services, food and housing, mobility, cultural opportunity, libraries, cross-border schooling, universities, scientific infrastructure and practical financing.",
+    "intro": "Move from nominal entitlements to usable opportunities: services, food, housing, education, mobility, culture and scientific resources. Compare institutions against feasible local alternatives and full operating costs.",
     "papers": [
       [
         "access-over-output",
@@ -248,7 +248,7 @@
   "financial-resilience": {
     "label": "Financial Resilience",
     "title": "What makes finance resilient?",
-    "intro": "Study the channels through which financial stress spreads and how institutions might absorb it: collateral and cash-flow spirals, executable market restoration, credit information, reserve liquidity, fiscal and pension risk sharing, sovereign debt and commodity shocks.",
+    "intro": "Begin with collateral and cash-flow amplification. Compare conditional market-reopening proposals with credit-information continuity, global liquidity, debt management, resource agreements and funded pension risk sharing. A reference price is never a guarantee of executable restoration.",
     "papers": [
       [
         "a-new-architecture-for-financial-stability",
@@ -320,7 +320,7 @@
   "innovation-guarantees": {
     "label": "Market Guarantees & Innovation",
     "title": "Can market guarantees accelerate innovation?",
-    "intro": "Start with enforceable future markets for climate technology; then compare AI demand assurance, shared compute infrastructure, national innovation networks and long-run capital allocation.",
+    "intro": "Start with credible future purchasing commitments for climate technologies and AI services. Compare shared computing and industrial networks, then turn to broader questions of innovation finance, platform power, institutional coordination and human welfare.",
     "papers": [
       [
         "transforming-climate-agreements",
@@ -382,7 +382,7 @@
   "collective-choice": {
     "label": "Democracy & Collective Choice",
     "title": "How should collective choices be made?",
-    "intro": "One author-selected manuscript addresses democratic choice directly. It connects Arrow’s impossibility theorem to preference diversity, information, lobbying, agenda setting and legitimate public consultation.",
+    "intro": "Examine democratic choice when citizens disagree and actors behave strategically. The paper accepts Arrow’s impossibility theorem while testing how consultation, agenda rules, lobbying and representative accountability might work together.",
     "papers": [
       [
         "the-economics-of-preference-diversity",
