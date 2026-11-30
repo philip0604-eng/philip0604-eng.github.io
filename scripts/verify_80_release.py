@@ -112,6 +112,10 @@ assert len(re.findall(r'class="selected-card focus-card',featured_html))==12, 'F
 assert 'RESEARCH IN FOCUS' in featured_html and 'Finance<span class="terminal-period">' in featured_html, 'Focus must be titled Finance'
 assert 'Selected research on monetary architecture, credit creation, sovereign debt, and financial resilience.' in featured_html, 'Finance introduction missing'
 assert 'focus-card--lead' not in featured_html, 'Finance spotlight cards must have equal design'
+assert html.count('class="selected-card focus-card finance-tile"') == 12, 'Not exactly twelve rendered finance cards'
+assert 'id="finance-focus-r9-critical"' in html and 'data-focus-release="2026-11-30-finance-12-visible-r9"' in html, 'Updated Finance design or source HTML missing'
+assert 'name="research-release" content="2026-11-30-finance-12-visible-r9"' in html, 'HTML still carries old release id'
+assert (root/'focus-check.html').is_file(), 'Public Focus check page is missing'
 assert release['focus_title']=='Finance' and focus['topic']=='Finance', 'Finance topic manifest missing'
 assert [card['slug'] for card in selected]==[
  'monetary-design-and-inflation','beyond-interest-rates','liquidity-segmentation-and-welfare-resilience',

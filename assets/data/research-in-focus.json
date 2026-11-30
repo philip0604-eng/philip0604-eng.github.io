@@ -1,10 +1,10 @@
 {
-  "selection_id": "2026-11-30-finance-focus12-author-selected-r8",
+  "selection_id": "2026-11-30-finance-12-visible-r9",
   "section": "Research in focus",
   "topic": "Finance",
   "introduction": "Selected research on monetary architecture, credit creation, sovereign debt, and financial resilience.",
   "selection_method": "Author-selected; order exactly as specified by the author",
-  "cards": "uniform editorial design, no featured lead cards",
+  "cards": "uniform ivory editorial cards with dark-green header line, 3 columns on desktop, 2 on tablet, 1 on mobile",
   "selection_may_change": true,
   "featured_papers": [
     {

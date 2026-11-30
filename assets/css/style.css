@@ -247,3 +247,7 @@ img,svg{max-width:100%}h1,h2,h3,p,blockquote{margin:0}p{font-size:15px}.wrap{max
 #featured .focus-card h3{font-size:clamp(21px,1.9vw,27px)}
 #featured .focus-card .focus-description{font-size:12px;line-height:1.77}
 @media(max-width:790px){#featured .focus-grid{grid-auto-rows:auto}#featured .focus-card{min-height:280px}#featured .focus-card h3{font-size:clamp(23px,5.8vw,30px)}}
+
+/* FINANCE FOCUS r9: external style companion to inline fallback. */
+#featured .finance-tile{border-top:4px solid #2b584b;background:#fffdf9;box-shadow:0 14px 32px rgba(31,53,42,.045)}
+#featured .focus-heading-stat span{letter-spacing:.1em}

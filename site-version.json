@@ -1,5 +1,5 @@
 {
-  "release": "2026-11-30-finance-focus12-author-selected-r8",
+  "release": "2026-11-30-finance-12-visible-r9",
   "total_papers": 80,
   "previous_papers": 70,
   "new_papers": 10,
@@ -23,7 +23,7 @@
     "innovation-guarantees": 11,
     "collective-choice": 2
   },
-  "note": "Author-selected Research in focus: Finance, twelve equal-design cards in user-specified order. All 80 papers, the newest 10, three new-paper threads and twelve earlier-archive threads preserved.",
+  "note": "Corrected visible author-selected Finance 12 paper spotlight. Contains independent public live-card checker and prominent uniform card style.",
   "new_pdf_sha256": {
     "aesthetic-capital.pdf": "9330cad9531ebe18bb312b80e3b105b18d58fa6f12ecdba9da2618abd1949864",
     "beyond-buildings.pdf": "6b56267305f883b64d0544316f573912aa37a7162ad6b2cd59125e1251ab7d86",
@@ -120,5 +120,6 @@
   ],
   "focus_selection_policy": "author-selected Finance spotlight; twelve identically styled cards; may be changed later",
   "focus_title": "Finance",
-  "focus_description": "Selected research on monetary architecture, credit creation, sovereign debt, and financial resilience."
+  "focus_description": "Selected research on monetary architecture, credit creation, sovereign debt, and financial resilience.",
+  "homepage_html_verification": "Finance section contains twelve actual static article nodes; no original three-card feature is retained."
 }
