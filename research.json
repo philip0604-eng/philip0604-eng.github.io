@@ -11,7 +11,8 @@
     "pages": 61,
     "bytes": 1444130,
     "year": "2026",
-    "number": 1
+    "number": 1,
+    "field_order": 1
   },
   {
     "title": "A New Architecture for Financial Stability",
@@ -25,7 +26,8 @@
     "pages": 93,
     "bytes": 1252236,
     "year": "2026",
-    "number": 41
+    "number": 41,
+    "field_order": 54
   },
   {
     "title": "Access Over Output",
@@ -39,7 +41,8 @@
     "pages": 111,
     "bytes": 804283,
     "year": "2026",
-    "number": 2
+    "number": 2,
+    "field_order": 21
   },
   {
     "title": "Aesthetic Capital",
@@ -62,7 +65,8 @@
     "pages": 100,
     "bytes": 924798,
     "year": 2026,
-    "number": 71
+    "number": 71,
+    "field_order": 22
   },
   {
     "title": "An Analysis of Demand and Supply under Purpose-Bound Money",
@@ -76,12 +80,13 @@
     "pages": 63,
     "bytes": 1429709,
     "year": "2026",
-    "number": 3
+    "number": 3,
+    "field_order": 2
   },
   {
     "title": "Architectures of Flourishing",
     "subtitle": "Beyond Income and Toward a Richer Human Experience",
-    "theme": "Welfare & Capabilities",
+    "theme": "Global Development",
     "slug": "architectures-of-flourishing",
     "abstract": "This paper develops a welfare-economic framework for a global network of publicly accessible cultural and educational campuses, combining cinema-quality licensed performances, libraries, quiet study rooms, landscaped gardens, lifelong learning, creative workshops, and voluntary social interaction. Its central distinction is between income and the feasible opportunities through which people convert time and resources into valued experiences. It defines constrained monotony as a limitation of choice rather than a dislike of routine, and argues that institutions can enable the discovery of meaning in ordinary life without prescribing citizens’ preferences. A dynamic household model connects experience-goods learning, cultural capital, time fragmentation, and heterogeneous generalized prices. The supply-side analysis derives conditions for economies of scope, congestion management, facility location, and collective content licensing. It compares integrated campuses with dispersed facilities, home access, adaptive reuse, and cash transfers under lifecycle financing and distributional constraints. Published time-use and arts-participation statistics provide descriptive benchmarks; existing library, greening, and cultural-engagement research is critically assessed. Original numerical exhibits include partial-identification calculations, demand and cultural-capital scenarios, fiscal sensitivity and Monte Carlo analysis, and synthetic randomized and staggered-adoption evaluations. These exercises identify thresholds and research requirements, not observed treatment effects of a new institution. The proposal is conditional on local priorities, intellectual-property rights, sustained operating capacity, and evidence of incremental welfare.",
     "keywords": "experiential opportunity; cultural capital; public infrastructure; time allocation; well-being; human development; cultural economics",
@@ -90,7 +95,8 @@
     "pages": 101,
     "bytes": 965142,
     "year": 2026,
-    "number": 68
+    "number": 68,
+    "field_order": 23
   },
   {
     "title": "Beyond Buildings",
@@ -112,7 +118,8 @@
     "pages": 100,
     "bytes": 951500,
     "year": 2026,
-    "number": 72
+    "number": 72,
+    "field_order": 24
   },
   {
     "title": "Beyond Circuit Breakers",
@@ -126,7 +133,8 @@
     "pages": 100,
     "bytes": 1474632,
     "year": 2026,
-    "number": 61
+    "number": 61,
+    "field_order": 55
   },
   {
     "title": "Beyond Interest Rates",
@@ -140,12 +148,13 @@
     "pages": 71,
     "bytes": 1457038,
     "year": "2026",
-    "number": 42
+    "number": 42,
+    "field_order": 3
   },
   {
     "title": "Beyond Universal Basic Income: Can Purpose-Bound Transfers Deliver More Welfare with Less Inflation?",
     "subtitle": "Monetary Financing, Endogenous Supply, and Social Welfare",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "beyond-universal-basic-income-can-purpose-bound-transfers-deliver-more-welfare-with-less-inflation",
     "abstract": "Universal basic income (UBI) and purpose-bound money (PoC) are often compared as alternative instruments for redistributing purchasing power. That comparison is incomplete without examining financing, settlement, behavioral responses, endogenous supply, and the consolidated balance sheet of the state. This paper develops a fiscal–monetary framework in which unconditional transfers and purpose-restricted transfers can be financed either by taxes, public debt, or money creation; recipients optimize across eligible and ineligible goods; suppliers endogenously adjust capacity, quality, and prices; and central-bank liabilities change composition as restricted claims are redeemed. The central analytical result is conditional rather than categorical. Restricted transfers may generate more targeted consumption and lower sectoral inflation than unrestricted cash when procurement, competition, and elastic supply jointly offset the additional demand concentration. Without credible supply expansion, however, earmarking can intensify rather than alleviate sector-specific inflation. Furthermore, denomination in noninterest-bearing digital claims does not by itself avoid interest-bearing reserve liabilities after redemption; expiration reduces only outstanding claims that have genuinely lapsed, while taxoffset redemption may substitute foregone public revenue for monetary liabilities. We examine these propositions alongside randomized evidence from cash and voucher programs in Ecuador, Mexico, Kenya, Malawi, and the United States, and construct an independent descriptive series from U.S. SNAP fiscal data for 1990–2025. A transparent structural sensitivity exercise exhibits an explicit supply-response threshold at which PoC’s target-sector price effect becomes smaller than that of cash, together with conditional reserve-remuneration trajectories. The evidence Beyond Universal Basic Income · 1 establishes neither unconditional superiority of PoC nor the equivalence of restricted digital claims to conventional in-kind transfers. Instead, it identifies testable design conditions under which the coupling of purchasing power with verifiable supply commitments may improve welfare per unit of consolidated fiscal–monetary cost.",
     "keywords": "purpose-bound money; basic income; earmarked transfers; central-bank balance sheet; reserve remuneration; endogenous supply; cash transfers; vouchers; monetary financing; social welfare; market design.",
@@ -154,12 +163,13 @@
     "pages": 38,
     "bytes": 1225527,
     "year": "2026",
-    "number": 4
+    "number": 4,
+    "field_order": 40
   },
   {
     "title": "Breaking the Cycle of Inequality",
     "subtitle": "A Theory of Cross-Domain Economic Transmission",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "breaking-the-cycle-of-inequality",
     "abstract": "This paper develops a theory of inequality as a dynamic system of mutually reinforcing economic disadvantages rather than as a scalar distribution of income or wealth. Financial resources influence access to housing, health care, education and other inputs into human capability; the resulting disparities influence earnings, savings and the resources available to the next generation. The relevant object for policy is therefore not merely the magnitude of each gap but the structure of transmission among them. A multidimensional state-space model distinguishes persistent inequality within a domain from the propagation of disadvantage across domains. Under a nonnegative linear approximation, the spectral radius characterizes asymptotic amplification, while a resolvent measures the cumulative consequences of a transitory shock. A separate analysis of heterogeneous households, constrained service markets and intergenerational transitions clarifies when these aggregate representations are defensible. The framework derives conditions under which interventions targeting transmission edges dominate policies addressing only current gaps, while allowing cash transfers, public provision and purpose-bound purchasing rights to outperform one another under different constraints. A descriptive analysis of published PISA 2022 statistics and a synthesis of causal evidence from housing, health insurance, nutrition, schooling and cash-transfer reforms establish empirical motivation; they do not identify the full transmission matrix. Reproducible numerical experiments quantify dynamic amplification, sensitivity to institutional leakage and the consequences of policy allocation under explicitly hypothetical parameters. The paper provides a feasible identification and replication protocol for estimating the structural model with longitudinal data. The central implication is that an economy can preserve meaningful differences in financial rewards while reducing the extent to which those differences determine access to essential capabilities. This proposition is conditional on resource feasibility, institutional quality and credible evidence rather than on a presumed superiority of any particular monetary architecture.",
     "keywords": "multidimensional inequality; cumulative advantage; economic mobility; human capital; dynamic networks; public economics; policy design; purpose-bound transfers",
@@ -168,7 +178,8 @@
     "pages": 56,
     "bytes": 1128426,
     "year": "2026",
-    "number": 43
+    "number": 43,
+    "field_order": 41
   },
   {
     "title": "Countercyclical Credit Creation",
@@ -191,12 +202,13 @@
     "pages": 100,
     "bytes": 2249199,
     "year": 2026,
-    "number": 73
+    "number": 73,
+    "field_order": 56
   },
   {
     "title": "Democratizing International Travel",
     "subtitle": "A New Institutional Architecture for Affordable Air Transportation",
-    "theme": "Global Development",
+    "theme": "Inequality",
     "slug": "democratizing-international-travel",
     "abstract": "This paper develops a voluntary procurement architecture for expanding international air travel through the aggregation of dispersed household demand. An independent nonprofit institution collects contingent travel intentions, negotiates route- and date-specific whole-aircraft charter contracts with licensed carriers, and transfers contractual transportation receipts in full to the airline. The institution may also purchase seat blocks on existing scheduled services. The mechanism is designed to reduce matched all-in fares without requiring an airline to sacrifice incremental economic contribution. Its feasibility depends on demand density, capacity availability, distribution expense, risk allocation, alternative aircraft deployment, and the net economics of loyalty programs. A formal participation condition accommodates cannibalization and distinguishes the avoided marginal cost of mileage awards from the value of co-brand revenue and customer retention. A bargaining interval, stochastic confirmation model, and network feasibility constraints establish conditions for accepting or declining contracts. Public data from IATA, Delta Air Lines, and UN Tourism document the empirical context; numerical experiments examine contract feasibility, correlated cancellations, fuel shocks, consumer affordability, and institutional financing. An identification strategy specifies how a randomized or staggered pilot could estimate incremental travel and airline contribution. The analysis rejects the presumption that an empty seat necessarily implies a low-cost charter. It instead characterizes a set of states in which reorganized contracting can generate a genuine joint surplus. The proposal is evaluated as an access mechanism, not as a subsidy entitlement or a replacement for commercial airline revenue management. The extended theory derives diversion from a structural choice model, characterizes a nonlinear feasible fare set, values loyalty through dynamic customer states, and solves risk sharing, procurement and optimal stopping problems. A separate structural experiment evaluates deterministic and stochastic price feasibility. Research question. Under what observable conditions can a demand-first procurement institution lower the generalized price of international mobility while preserving the economic return of participating airlines? Principal result. A contract is viable only when collectible demand at the target fare covers the independently determined carrier participation floor, with separately funded institutional costs, legal clearance, and operational feasibility.",
     "keywords": "airline capacity; demand aggregation; public charter; loyalty economics; consumer welfare; revenue management; risk allocation; international mobility",
@@ -205,12 +217,13 @@
     "pages": 118,
     "bytes": 1360992,
     "year": "2026",
-    "number": 51
+    "number": 51,
+    "field_order": 42
   },
   {
     "title": "Designing an AI-Enabled Global Central Bank",
     "subtitle": "Dual-Layer Monetary Protocols, Sovereign Autonomy, and Computational Coordination",
-    "theme": "Global Development",
+    "theme": "Monetary Architecture",
     "slug": "designing-an-ai-enabled-global-central-bank",
     "abstract": "This paper develops a theory of a Global Central Bank (GCB) that coordinates purpose-bound service finance through common international protocols and autonomous national policy. The proposed institution combines shared rules for issuance, verification, settlement, and interoperability with national control of eligibility, welfare priorities, and funding. Artificial intelligence enters as a costly information technology for demand estimation, supply assessment, dynamic issuance planning, matching, anomaly detection, and policy simulation. Its contribution is conditional: learning can make large-scale, timely, heterogeneous coordination economically feasible when it reduces decision and interaction costs sufficiently, but conventional methods remain the appropriate benchmark. The framework separates consumer entitlements, provider receivables, real capacity, and payment resources. Twelve propositions across explicitly delimited submodels characterize institutional subsidiarity, funded issuance, participation, information value, pathwise commitment coverage, robust control, a scale threshold for AI adoption, decentralized convex allocation, and feedback stability. A deterministic funding invariant can preserve coverage despite arbitrary forecasting errors under stated accounting and execution assumptions; it does not guarantee service quality or useful targeting. A trained synthetic experiment compares fixed rules, linear and quadratic regression, and gradient boosting under identical budgets and capacities. Flexible learning lowers allocation loss in a stable nonlinear environment but performs worse after a specified structural break. Federated estimation, privacy, strategic reporting, human review capacity, model concentration, and sovereign consent are treated as economic constraints. The paper proposes a modular empirical agenda that separately identifies the effects of interoperability and AI. The case for a separate GCB depends on measurable gains over national programs and treaty networks, rather than on a claim of costless issuance, universal participation, or unconditional algorithmic superiority.",
     "keywords": "global central bank; purpose-bound money; fiscal federalism; sovereign participation; institutional design; artificial intelligence; matching; coalition formation; monetary settlement; computational economics; public-private platforms.",
@@ -219,12 +232,13 @@
     "pages": 81,
     "bytes": 1900373,
     "year": "2026",
-    "number": 5
+    "number": 5,
+    "field_order": 5
   },
   {
     "title": "Designing Dignity",
     "subtitle": "Architecture, Scale, and the Future of Affordable Living",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "designing-dignity",
     "abstract": "This paper develops a theory and institutional proposal for affordable, high-quality residential living through an international design and delivery network. The objective is not to reproduce a minimum dwelling standard, but to maximize the quality of everyday life within a resource constraint. International architecture and design studios, working with local practitioners, would develop reusable exterior, interior and component systems; regional producers would manufacture compatible elements; local operators would provide furnished homes, attractive shared lounges and gardens, and resident-facing hospitality. Residents could choose long or interim tenure and request voluntary transfers across facilities when employment or circumstances change. The financing architecture combines domestic fiscal commitments, contributions and donations from wealthier countries, and an optional negotiated assessment on persistent trade surpluses or estimated excess current-account balances. Formal models examine the quantity–quality frontier, reusable design capital, manufacturing learning and utilization, shared amenities, reception queues, tenure portability, stochastic vacancy buffers and lifecycle funding. Published randomized evidence and architectural and administrative cases are assessed according to their identification and scope. Synthetic sensitivity analyses and stress tests illustrate the conditions for feasibility, without claiming original causal estimates of the unimplemented institution. The proposal’s distinctive contribution is to treat architectural excellence, service quality and residential mobility as jointly produced sources of welfare, subject to enforceable rights and fiscal sustainability.",
     "keywords": "affordable housing; architectural quality; economies of scale; residential hospitality; labor mobility; international public finance; welfare economics",
@@ -233,7 +247,8 @@
     "pages": 111,
     "bytes": 1070572,
     "year": "2026",
-    "number": 52
+    "number": 52,
+    "field_order": 43
   },
   {
     "title": "Designing Money",
@@ -247,7 +262,8 @@
     "pages": 140,
     "bytes": 1446356,
     "year": "2026",
-    "number": 6
+    "number": 6,
+    "field_order": 4
   },
   {
     "title": "Embassies of Welfare",
@@ -261,7 +277,8 @@
     "pages": 41,
     "bytes": 384487,
     "year": "2026",
-    "number": 7
+    "number": 7,
+    "field_order": 26
   },
   {
     "title": "Empirical Foundations of a Purpose-Bound Economy",
@@ -275,12 +292,13 @@
     "pages": 58,
     "bytes": 2041471,
     "year": "2026",
-    "number": 8
+    "number": 8,
+    "field_order": 6
   },
   {
     "title": "Ending Hunger Through Market Design",
     "subtitle": "The Economics of Universal Meal Rights",
-    "theme": "Welfare & Capabilities",
+    "theme": "Global Development",
     "slug": "ending-hunger-through-market-design",
     "abstract": "Hunger persists despite unprecedented levels of global food production. In many modern economies, food insecurity is increasingly a problem of access rather than supply. Millions of individuals struggle to secure reliable meals, while restaurants and other food-service providers frequently operate below capacity. This coexistence of unmet nutritional needs and underutilized productive resources suggests a structural market coordination failure. This paper introduces Universal Meal Rights (UMR) and proposes Universal Meal Insurance (UMI) as a new institutional framework for guaranteeing access to ordinary daily meals. Unlike conventional welfare programs based on means-testing, UMI treats meal access as a universal social right. The system is implemented through Meal-Specific Purpose-Oriented Currency (Meal-PoC), a non-transferable, non-accumulable, and automatically expiring monetary instrument redeemable exclusively for ordinary meals. The paper further develops a model of capacity-constrained monetary issuance, in which Meal- PoC creation is linked to the productive capacity of restaurants, cafeterias, and food supply networks. By connecting purchasing power directly to available meal-producing capacity, the framework seeks to expand access while limiting inflationary pressures. More broadly, the paper reframes meals as a form of economic infrastructure rather than a welfare benefit. By combining universal rights, purpose-oriented currency, market-based delivery, and capacity-constrained issuance, it proposes a new market-design approach to food security capable of reducing hunger, improving affordability, and strengthening local food economies in an age of abundance.",
     "keywords": "",
@@ -289,12 +307,13 @@
     "pages": 167,
     "bytes": 1429688,
     "year": "2026",
-    "number": 9
+    "number": 9,
+    "field_order": 25
   },
   {
     "title": "Establishing a Global Pension System",
     "subtitle": "Capital Accumulation, Purchasing Power, and Old-Age Security",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "establishing-a-global-pension-system",
     "abstract": "This paper develops an institutional framework for establishing a global pension system that pools retirement finance across countries, assesses contributions progressively according to individual economic capacity, and provides a minimum old-age income denominated in dollars but adjusted to the cost of a locally attainable retirement basket. The institution is designed as a long-horizon fiduciary investor rather than a conventional aid agency: its portfolio combines liquid reserves, global securities, and risk-priced productive investments. A common entitlement authority is distinguished from distributed asset management and settlement. The analysis formalizes the cost of equal real entitlements, the incidence and collection of progressive contributions, overlappinggenerations finance, actuarial liabilities, asset-liability management, the covariance of fiscal shocks, and the participation constraints of sovereign members. It further investigates price feedback, exchange-rate exposure, investment additionality, and the transition from existing national obligations. Descriptive calculations based on ILO, OECD and UNJSPF publications document substantial coverage gaps and the scale of existing pension finance. A four-region synthetic economy compares decentralized, partially pooled and fully pooled arrangements under common stochastic shocks. In the central calibration, international pooling can dramatically improve protected payments because it relaxes geographic financing constraints; this improvement cannot be attributed solely to financial diversification. Robustness tests vary crisis frequency, portfolio risk, initial resources, overhead and the growth of obligations. The simulations show that neither large assets nor favorable average returns guarantee adequate financing under adverse demographic or market conditions. The proposed path is a ring-fenced international floor, a dual-layer transition protecting vested national rights, and conditional convergence where verified gains justify further integration. The principal finding is conditional: equalizing measured purchasing power can economize on nominal resources, but sustainable old-age security requires credible recurrent financing, productive supply, and enforceable governance.",
     "keywords": "global pensions; purchasing power; old-age security; asset-liability management; progressive contributions; international risk sharing; social insurance",
@@ -303,12 +322,13 @@
     "pages": 100,
     "bytes": 880893,
     "year": 2026,
-    "number": 66
+    "number": 66,
+    "field_order": 44
   },
   {
     "title": "Financing Universal Basic Income through Global Sovereign Debt Markets",
     "subtitle": "",
-    "theme": "Fiscal & Financial Stability",
+    "theme": "Global Development",
     "slug": "financing-universal-basic-income-through-global-sovereign-debt-markets",
     "abstract": "Can developing economies turn the demand for reserve-currency sovereign debt into a new and durable source of unconditional household income? This paper develops the original conjecture that a coordinated acquisition of United States Treasury securities can increase the value of previously acquired claims. Rather than relying on recurring sales of those securities, the proposed framework introduces a Sovereign Funding Partnership: an externally capitalized consortium commits verified incremental long-horizon demand, potentially compresses maturity-specific risk premia, and bargains for a legally authorized share of the resulting sovereign financing advantage. A preferred-habitat equilibrium with endogenous supply, cohort-based debt-service valuation, bilateral bargaining, competition among reserve-asset issuers, cooperative allocation, private-information incentives and dynamic reserve safeguards characterize conditions for voluntary participation. An open-economy model links ordinary domestic-currency payments, commercial activity, productive capacity, the external balance and price stability. A liability-matched sovereign ladder, separate liquidity buffer and protected earned-payment schedule stabilize the distributable cash flow without depending on unrealized portfolio marks. Observed Treasury, COFER, EU-Bond and African macroeconomic data and published empirical research provide scale anchors; finite-horizon numerical feasibility calculations and a 20,000-path cash-flow simulation examine the consequences of alternative contractual terms and adverse states. The implementation architecture separates asset ownership from welfare rights and introduces three contingent legal routes: restricted dedicated issuance, an appropriated development matching window and liquidity insurance. Segregated senior mandates, funded first-loss capital, Brady-style debt swaps and legally eligible SDR channels are assessed through participation constraints, cash waterfalls and deterministic stress cases. The accounting and symmetric market-impact impossibility results provide safeguards. The central conclusion is conditional: a genuinely incremental and enforceable funding service can supply external welfare revenue only when its issuer-side value exceeds the coalition’s full opportunity cost and the contract respects external and fiscal constraints. The proposal is an architecture for gradually increasing stable universal income, not a claim that sovereign bond demand alone can permanently finance subsistence at no resource cost.",
     "keywords": "universal basic income; sovereign debt; preferred habitat; term premium; reserve assets; international bargaining; social dividends; developing economies",
@@ -317,12 +337,13 @@
     "pages": 115,
     "bytes": 2009719,
     "year": "2026",
-    "number": 53
+    "number": 53,
+    "field_order": 37
   },
   {
     "title": "From Coercion to Design",
     "subtitle": "Labor Markets, Subsistence, and the Transition Problem",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "from-coercion-to-design",
     "abstract": "This paper reexamines labor supply and welfare through the lens of subsistence constraints and develops a theory of economic transitions when such constraints are removed. In standard models, labor supply is treated as a continuous choice governed by marginal trade-offs. We show that this framework breaks down once baseline consumption is guaranteed: labor supply becomes a participation problem characterized by a threshold condition, and the observed equilibrium reflects a distorted outcome sustained by implicit coercion. Specifically, when subsistence binds, the equilibrium wage lies below the true reservation wage, generating a gap that is not priced in market outcomes. Eliminating subsistence constraints does not lead to a smooth adjustment to a new equilibrium. Instead, it creates a discontinuity: participation collapses if compensation remains below the reservation threshold. We formalize this as a transition problem and show that standard policy responses—such as full internalization or static subsidies—either induce collapse or generate persistent distortions. We propose a state-contingent, self-extinguishing policy rule that bridges this gap. The rule ensures participation by guaranteeing that effective compensation meets the reservation threshold, while preserving incentives for wage adjustment and technological change. We prove that the resulting dynamics are monotone and convergent: wages and productivity increase, the gap shrinks, and subsidies vanish endogenously. The mechanism is robust to heterogeneity, multi-sector environments, and automation, and can be embedded in a DSGE framework with non-convex labor supply. The main contribution of the paper is to shift the focus of economic analysis from equilibrium selection to path design. Labor markets are not neutral outcomes of preferences and technology but are shaped by institutional constraints. Once these constraints change, equilibrium becomes a function of the transition path. This paper provides a framework for designing such paths, transforming labor supply from a coercion-based equilibrium into a system governed by explicit design.",
     "keywords": "",
@@ -331,12 +352,13 @@
     "pages": 109,
     "bytes": 1612068,
     "year": "2026",
-    "number": 10
+    "number": 10,
+    "field_order": 45
   },
   {
     "title": "From Credentials to Competence",
     "subtitle": "Redesigning Professional Education: Modular Learning, University Certification, and Labor Market Matching",
-    "theme": "Innovation & Industry",
+    "theme": "Inequality",
     "slug": "from-credentials-to-competence",
     "abstract": "Professional employment is often allocated through educational pipelines in which access to advanced instruction, assessment, social networks, and employer recognition is bundled with admission to a degree program. This bundling offers benefits—coherent curricula, peer effects, intensive supervision, and credible accreditation—but it also creates an economically consequential exclusion margin. A worker who does not enter a selective university may be unable to obtain externally credible proof of skill even when she can acquire the relevant knowledge. The expansion of massive open online courses and micro-credentials has not eliminated this problem, because access to content is not equivalent to progression through foundational prerequisites, trustworthy evaluation, or recognition by employers. This paper develops a federated Global University Skills Network (GUSN) that separates selected instructional and assessment functions from degree admission while preserving academic autonomy and the distinctive purposes of full degrees. Participating universities offer sequenced, non-degree modules with common competency metadata; independent or jointly governed examinations verify achievement; employers participate in task specification and supervised work samples; and public authorities may finance access and completion support without guaranteeing jobs or substituting for regulated licenses. The analysis integrates a multidimensional human-capital production function, a Bayesian model of employer screening, a sequential learner decision problem, a two-sided adoption equilibrium, an assignment model with finite vacancies, and a planner’s problem with equity, fiscal, and quality constraints. It derives conditions under which modular provision expands feasible occupational choice, improves posterior precision, stimulates training supply, and yields welfare improvements—and equally specifies circumstances in which credential inflation, displaced hires, fixed educational bottlenecks, or market power defeat those gains. Empirically, the manuscript distinguishes published causal evidence from illustrative Monte Carlo experiments and develops a multi-arm randomized evaluation, employer audit, staggered-adoption design, data dictionary, cost-effectiveness framework, and preregistration protocol. The principal claim is conditional rather than utopian: university-grade professional learning can be widened substantially without universal degree admission, but employment effects require independently verified competence, practical experience, employer recognition, and sufficient demand for trained labor.",
     "keywords": "human capital; education economics; skills-first hiring; micro-credentials; online learning; skill certification; labor-market matching; information economics; vocational training; Donghyun Lee • November 2026 | 2 FROM CREDENTIALS TO COMPETENCE | RESEARCH MANUSCRIPT higher education; university networks; industrial policy; lifelong learning; workforce development; purpose-bound education support.",
@@ -345,7 +367,8 @@
     "pages": 100,
     "bytes": 1393943,
     "year": "2026",
-    "number": 11
+    "number": 11,
+    "field_order": 46
   },
   {
     "title": "From Fragility to Design",
@@ -359,12 +382,13 @@
     "pages": 99,
     "bytes": 1108741,
     "year": "2026",
-    "number": 12
+    "number": 12,
+    "field_order": 57
   },
   {
     "title": "From Redistribution to Design",
     "subtitle": "Capital at Birth and the Global Investment System",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "from-redistribution-to-design",
     "abstract": "This paper proposes a structural alternative to redistribution by redefining the initial conditions of economic participation. In standard frameworks, inequality is treated as an outcome to be corrected through taxation and transfers, leaving the distribution of capital at entry unchanged. We argue that this approach is inherently limited. We introduce a system of Capital at Birth (CaB), in which all individuals receive an equal allocation of investment-bound capital at birth. This capital is non-consumable and is managed within a globally coordinated investment architecture. Rather than distributing income, the system generates and allocates returns through a purpose-bound consumption framework, separating capital accumulation from consumption. The proposed Global Investment System combines centralized issuance with decentralized asset management, leveraging existing financial institutions to allocate capital efficiently at scale. By decoupling capital allocation from national fiscal capacity, the system avoids sovereign debt constraints and enables universal participation. We show that this framework transforms the foundations of economic distribution, shifting from ex-post redistribution to ex-ante design. It preserves incentives for labor, supports longterm capital accumulation, and reduces structural inequality by equalizing initial capital endowments. The model also generates distinct implications for growth, labor supply, and financial stability. More broadly, the paper demonstrates that inequality can be addressed not only through redistribution, but through the design of economic systems that shape outcomes at their origin.",
     "keywords": "",
@@ -373,7 +397,8 @@
     "pages": 175,
     "bytes": 1645807,
     "year": "2026",
-    "number": 13
+    "number": 13,
+    "field_order": 47
   },
   {
     "title": "From Triffin to a Global Reserve Currency",
@@ -387,7 +412,8 @@
     "pages": 69,
     "bytes": 1148425,
     "year": "2026",
-    "number": 14
+    "number": 14,
+    "field_order": 58
   },
   {
     "title": "Fungibility, Not Quantity",
@@ -401,7 +427,8 @@
     "pages": 176,
     "bytes": 2117822,
     "year": "2026",
-    "number": 15
+    "number": 15,
+    "field_order": 7
   },
   {
     "title": "Global Sovereign Debt Resets and Fiscal Resilience",
@@ -415,12 +442,13 @@
     "pages": 96,
     "bytes": 1132539,
     "year": "2026",
-    "number": 16
+    "number": 16,
+    "field_order": 59
   },
   {
     "title": "Globalizing Access to Homeownership",
     "subtitle": "An International Collateral Guarantee Architecture",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "globalizing-access-to-homeownership",
     "abstract": "This paper develops an international institutional architecture for expanding access to owner-occupied housing through contingent collateral support rather than unconditional purchase grants. The proposed International Housing Guarantee Institution (IHGI) supplements collateral capacity for households with adequate repayment ability but insufficient accumulated wealth, while domestic regulated lenders retain responsibility for origination, servicing and a positive share of loss. A household model separates liquidity and income constraints; a capped indemnity contract defines the allocation of verified losses; a spatial equilibrium model identifies conditions under which credit expansion is capitalized into housing prices; and a multilateral portfolio model characterizes the limits of diversification under correlated shocks. The empirical benchmark reconstructs descriptive measures from the United Kingdom’s 2021 Mortgage Guarantee Scheme administrative statistics, covering 58,856 completions through June 2025, and relates them to published quasi-experimental evidence on housing credit and supply. A reproducible synthetic population and correlated-default simulation examine access, affordability and tail capital sensitivity. The analysis argues for supply-linked commitments, independent affordability tests, lender risk retention, local-currency loans, transparent fiscal concessions and an evaluation design centered on durable incremental ownership. The proposed institution’s effects remain unestimated: administrative counts are not causal effects and simulations are conditional illustrations rather than observed outcomes.",
     "keywords": "housing finance; collateral constraints; mortgage guarantees; wealth inequality; international financial institutions; financial stability; housing supply",
@@ -429,7 +457,8 @@
     "pages": 93,
     "bytes": 1292496,
     "year": "2026",
-    "number": 54
+    "number": 54,
+    "field_order": 48
   },
   {
     "title": "Globalizing Agricultural Entrepreneurship",
@@ -451,7 +480,8 @@
     "pages": 100,
     "bytes": 1146706,
     "year": 2026,
-    "number": 74
+    "number": 74,
+    "field_order": 28
   },
   {
     "title": "Globalizing Public Education",
@@ -465,7 +495,8 @@
     "pages": 99,
     "bytes": 1520025,
     "year": 2026,
-    "number": 69
+    "number": 69,
+    "field_order": 29
   },
   {
     "title": "Globalizing Scientific Opportunity",
@@ -479,12 +510,13 @@
     "pages": 87,
     "bytes": "1461918",
     "year": "2026",
-    "number": 17
+    "number": 17,
+    "field_order": 27
   },
   {
     "title": "Higher Education as Public Infrastructure",
     "subtitle": "Human Capital, Inequality, and Economic Growth",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "higher-education-as-public-infrastructure",
     "abstract": "This study develops a framework for treating higher education as distributed public infrastructure rather than primarily as a mechanism for allocating scarce positions among already advantaged applicants. It proposes a globally adaptable network of locally governed comprehensive public universities with population-sensitive physical campuses, competitive faculty appointments, accessible preparatory pathways, rigorous academic standards, and postgraduate research capacity. Academic interoperability is addressed through recognizable disciplinary names, common core learning outcomes, transparent qualifications, and portable credits, while preserving academic autonomy and local intellectual diversity. The analysis distinguishes admission, human-capital formation, and the deployment of acquired capabilities in the labor market. Because educational supply alone may not eliminate institutional-prestige and recruitment barriers, the framework incorporates a demand-side employer compact comprising structured assessments, paid internships, comparable professional opportunities, and, where justified and lawful, temporary competence-constrained hiring floors. Formal models examine participation under liquidity and spatial constraints, learning and congestion, Bayesian screening, quota feasibility and displacement, reputation dynamics, occupational allocation, knowledge production, and regional diffusion. Comparative evidence from North America, Europe, Latin America, Africa, and India is synthesized with published research on marginal college admission, persistence, recruitment, and innovation. Descriptive calculations use reported international indicators and study outcomes; a separate synthetic cohort model, sensitivity analyses, and 20,000-draw uncertainty exercise investigate the conditions under which education and hiring interventions complement one another. The paper emphasizes that equality and innovation may be mutually reinforcing when previously constrained talent is productively deployed, but that these gains depend on additional learning, labor demand, adequate staffing, and sustainable financing. It sets out an empirical agenda for evaluating the integrated system against feasible alternatives without assuming that observed effects of individual interventions establish the causal impact of the full proposal.",
     "keywords": "higher education; public infrastructure; equality of opportunity; human capital; labor-market matching; hiring floors; regional development; innovation; academic standards",
@@ -493,12 +525,13 @@
     "pages": 100,
     "bytes": 1006062,
     "year": 2026,
-    "number": 67
+    "number": 67,
+    "field_order": 49
   },
   {
     "title": "Invisible Welfare",
     "subtitle": "Protecting Dignity through Privacy-Preserving, Predictive, and Scalable Social Protection",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "invisible-welfare",
     "abstract": "Welfare institutions often require people to reveal their poverty in order to obtain relief from it. This paper develops a privacy-preserving, predictive, and scalable alternative that identifies legally eligible needs, minimizes repeated disclosure, and delivers support through ordinary transactions without marking recipients to merchants or bystanders. The proposal shares Banerjee and Duflo’s normative commitment to dignity, agency, and the lived circumstances of the poor, while distinguishing intensive human-centered learning and care from the routine delivery technology appropriate for millions. A formal model combines heterogeneous take-up, stigma, disclosure risk, targeting error, choice, supply responses, and economies of scale. It derives conditions favoring invisible automatic provision and conditions favoring personintensive or universal alternatives. Verified findings are separated from a transparent synthetic simulation. The empirical agenda specifies factorial trials, quasi-experimental rollouts, market spillover analysis, and independent privacy audits. Rather than assuming that algorithmic prediction is benign, the paper treats wrongful exclusion, digital disadvantage, surveillance, and loss of agency as binding constraints. The contribution is a testable institutional framework, not a claim that automation has already been shown to outperform existing social protection.",
     "keywords": "",
@@ -507,7 +540,8 @@
     "pages": 62,
     "bytes": 685534,
     "year": "2026",
-    "number": 18
+    "number": 18,
+    "field_order": 50
   },
   {
     "title": "Land, Power, and Access",
@@ -521,12 +555,13 @@
     "pages": 115,
     "bytes": 1915071,
     "year": "2026",
-    "number": 19
+    "number": 19,
+    "field_order": 30
   },
   {
     "title": "Life Beyond Monetary Scarcity",
     "subtitle": "Purpose-Bound Money, Human Freedom, and the Transformation of Everyday Life",
-    "theme": "Political Economy & Ideas",
+    "theme": "Political Economy",
     "slug": "life-beyond-monetary-scarcity",
     "abstract": "What would change in human life if access to essential goods and services no longer depended as extensively on the capacity to acquire unrestricted money? This essay considers a possible future in which purpose-bound monetary instruments, understood as enforceable but restricted claims on specified services, become an ordinary feature of social institutions. Its question is philosophical rather than narrowly monetary. The proposed transformation concerns the conditions under which people are able to plan, refuse, care, work, associate, and pursue experiences that give their lives significance. Drawing on the purpose-oriented architecture developed in Reframing Global Fiscal Architecture, the essay distinguishes the removal of particular purchasing-power barriers from the abolition of scarcity itself. It develops an account of economic freedom as the secure possession of genuinely usable options, rather than either nominal wealth or the mere enumeration of authorized purchases. It argues that predictable access to care, food, education, legal assistance, and cultural participation could change the temporal structure of agency, the moral character of labor contracts, the distribution of social esteem, and the meaning of aspiration. Yet the same technology could establish an unprecedented architecture of permission: classifications of legitimate need, automated exclusions, behavioral surveillance, and private gatekeeping over publicly supported choices. The normative question is therefore not whether programmable entitlements are technologically possible or economically expansive in the abstract, but whether their institutional design can enlarge human capabilities without making persons dependent on unaccountable judgment. The essay proposes a standard of contestable security: entitlements must be reliable enough to support long-term agency, plural enough to respect reasonable differences in conceptions of the good, and governed so that no public or private actor may arbitrarily determine the permissible shape of a life. Purpose-bound money is consequently treated neither as a substitute for justice nor as its enemy, but as one possible instrument whose value must be judged by the freedoms, relationships, and practices of human flourishing it makes possible.",
     "keywords": "purpose-bound money; human flourishing; capabilities; freedom; non-domination; work; care; aesthetic justice; democratic legitimacy; programmable entitlements; social philosophy. Author's Scope and Method This is a normative and interpretive essay grounded in Donghyun Lee's proposed system of purposeoriented currencies (PoC), luxury-purpose currencies (LPC), capital-at-birth (CaB), Embassies of Welfare (EoW), and a proposed Global Central Bank (GCB). These institutions are proposals, not descriptions of an existing worldwide monetary system. Th",
@@ -535,7 +570,8 @@
     "pages": 54,
     "bytes": 509235,
     "year": "2026",
-    "number": 20
+    "number": 20,
+    "field_order": 78
   },
   {
     "title": "Liquidity Segmentation and Welfare Resilience",
@@ -549,12 +585,13 @@
     "pages": 92,
     "bytes": 2182001,
     "year": "2026",
-    "number": 44
+    "number": 44,
+    "field_order": 8
   },
   {
     "title": "Market Design for a Federated Purpose-Bound Monetary System",
     "subtitle": "Sovereign Participation, Corporate Coalitions, and Credible Settlement",
-    "theme": "Global Development",
+    "theme": "Monetary Architecture",
     "slug": "market-design-for-a-federated-purpose-bound-monetary-system",
     "abstract": "This paper studies the implementation of a federated system of purpose oriented currencies in which a limited mandate Global Central Bank, participating sovereigns, and competing corporate coalitions jointly organize access to designated goods and services. A purpose restriction is modeled as a constraint on the exercise of an entitlement, not as an exemption from resource scarcity or a substitute for settlement funding. The framework distinguishes beneficiary balances, verified merchant receivables, and the funding commitments that discharge those receivables. It integrates household expenditure substitution, differentiated service competition, supplier screening, investment in delivery capacity, sovereign participation, and contingent loss allocation. Conditional implementation results establish when funded entitlement portfolios can be supported by incentive compatible supply contracts and individually rational participation transfers. Separate results characterize the gains from an expanded choice set, the financing and informational limits of those gains, and the conditions under which withdrawal remains credible without undermining outstanding claims. A network formulation connects sectoral demand to common production inputs, while a stochastic control problem makes issuance depend jointly on available capacity, fiscal backing, and verification quality. The extended analysis develops recursive household choice, a small general equilibrium closure, multiproduct competition, coalition bargaining and investment, sovereign private information and limited commitment, network clearing, constrained dynamic issuance, multitask verification, and congested service assignment. Reproducible numerical exercises characterize changes in binding constraints, sustainable insurance, settlement propagation, and timing dependent feedback stability. The central contribution is an integrated implementability frontier: public and private participation can be mutually reinforcing, but a hybrid system dominates feasible alternatives only when its gains from coordination, innovation, and preference matching exceed its real operating costs, financing distortions, informational rents, and settlement risks.",
     "keywords": "purpose oriented currency; market design; sovereign participation; corporate coalitions; programmable payments; fiscal settlement; differentiated products; mechanism design.",
@@ -563,12 +600,13 @@
     "pages": 89,
     "bytes": 1868415,
     "year": "2026",
-    "number": 21
+    "number": 21,
+    "field_order": 9
   },
   {
     "title": "Market Design for Shared AI Infrastructure",
     "subtitle": "Investment Incentives, Allocation, and Competition",
-    "theme": "Innovation & Industry",
+    "theme": "Innovation",
     "slug": "market-design-for-shared-ai-infrastructure",
     "abstract": "This paper studies when a neutral federation of heterogeneous AI computing assets can improve welfare relative to proprietary infrastructure and existing commercial cloud markets. The proposed institution separates residual ownership, contracted service rights, and operational control, while permitting voluntary asset contributions and a competitive market for implementation expertise. A sequence of linked models examines strategic capacity investment with innovation spillovers, reliability pooling under comparable service standards, constrained network allocation, incentive-compatible bidding, fixed-cost recovery, coalition stability, and governance. The analysis identifies conditions under which cooperation creates additional feasible service and conditions under which market power, incomplete contracts, common failure, or financing requirements absorb those gains. An endogenous adoption model links lower compute and implementation costs to both entry and usage; a dynamic framework studies investment timing and hardware reuse; and an energy-market model characterizes rebound when electricity prices respond to demand. The resulting predictions are deliberately conditional. Federation can reduce duplicated reserves while increasing total investment and electricity use, and efficient dispatch need not imply truthful, self-financing, or stable institutional implementation. Analytical proofs, reproducible hypothetical calculations, and an empirical design with congestion spillovers specify how the proposal can be evaluated. The contribution is a testable architecture for selective infrastructure cooperation that preserves competition over models and applications, rather than a presumption in favor of universal ownership consolidation.",
     "keywords": "AI infrastructure; industrial organization; capacity investment; mechanism design; stochastic optimization; coalition formation; incomplete contracts; technology adoption; real options; energy rebound.",
@@ -577,7 +615,8 @@
     "pages": 68,
     "bytes": 1493420,
     "year": "2026",
-    "number": 22
+    "number": 22,
+    "field_order": 69
   },
   {
     "title": "Mechanism Design for Countering Stagflation",
@@ -591,12 +630,13 @@
     "pages": 157,
     "bytes": 1573849,
     "year": "2026",
-    "number": 23
+    "number": 23,
+    "field_order": 68
   },
   {
     "title": "Mechanisms of Inequality",
     "subtitle": "A Mathematical Architecture for Structural Containment",
-    "theme": "Political Economy & Ideas",
+    "theme": "Inequality",
     "slug": "mechanisms-of-inequality",
     "abstract": "Economic inequality has proven stubbornly resistant to institutional remedies. This paper argues that its persistence reflects not institutional failure alone but the mathematical structure of capital accumulation — the power-law dynamics of multiplicative returns, the Matthew Effect of compounding cross-domain advantage, and Piketty's 𝑟> 𝑔. These are mathematical attractors that institutional reform can slow but cannot redirect. If inequality is mathematical in its genesis, its containment must be mathematical in its design. We propose the Purpose-Bounded Currency System: a multi-domain economic architecture in which distinct exchange units serve distinct domains of human necessity and desire, crossdomain capital mobility is structurally severed, and constitutional inequality constraints are embedded directly in algorithmic governance across seven domains — nutrition, health, housing, education, legal services, mobility, and luxury. Three theorems establish the system's core properties: an unconditional Gini upper bound 𝐺∗= (𝑁0 −1)/(𝑁0 + 1) holding regardless of measurement error or governance failure; complete power-law tail truncation; and a welfare-maximizing trade-off frontier between incentive strength and distributional equality. A two-domain general equilibrium model confirms existence and uniqueness of equilibrium and Pareto superiority for below-floor households. A game-theoretic analysis demonstrates that participation is a dominant strategy for major economies when the fiscal dividend from constitutional floor provision exceeds net transition costs — a condition satisfied for the United States, China, the European Union, and India under empirically calibrated parameters. The system's distributional achievements are architectural rather than operational: they follow from mathematical structure rather than governance execution, making them robust to the measurement error, manipulation, and political capture that have historically eroded redistributive institutions. The mathematical forces generating inequality cannot be stopped. But within a sufficiently well-designed architecture, they cannot destroy what is most fundamental to human dignity.",
     "keywords": "",
@@ -605,7 +645,8 @@
     "pages": 210,
     "bytes": 2324166,
     "year": "2026",
-    "number": 24
+    "number": 24,
+    "field_order": 51
   },
   {
     "title": "Mobilizing Global Capital",
@@ -627,12 +668,13 @@
     "pages": 100,
     "bytes": 1084363,
     "year": 2026,
-    "number": 75
+    "number": 75,
+    "field_order": 31
   },
   {
     "title": "Monetary Autonomy for Global Cities",
     "subtitle": "State-Contingent Purchasing Power and Urban Economic Stabilization",
-    "theme": "Monetary Architecture",
+    "theme": "Innovation",
     "slug": "monetary-autonomy-for-global-cities",
     "abstract": "This paper develops a capacity-first architecture for limited urban stabilization within a common currency. National-money payments retain their face value; in demand-driven downturns, a nonredeemable, dated entitlement expands access to contracted services at unchanged nominal expenditure. The default payment rail is an existing card or regulated payment provider, not a municipal wallet. A separately branded, fully safeguarded balance is an optional institutional extension subject to an incremental welfare test. We derive discount equivalence, merchant participation, constrained feedback, risk-adjusted procurement and audit incentive conditions. Reverse procurement selects dated capacity on the basis of fulfillment cost, quality, counterfactual utilization and expected additional activity rather than advertised discounts. A national welfare criterion and a regional grant mechanism distinguish newly created trips, duration extensions, timing shifts and spatial diversion. Separate financial and service-commitment accounts protect redemption and fulfillment. Observed New York and Greater Paris tourism series and published empirical studies establish context; synthetic experiments illustrate the conditions under which the proposed procurement, payment and coordination modules may or may not outperform ordinary rebates. The policy is explicitly one-sided, inactive under binding physical or mobility constraints, and confined to sectors with verifiable spare capacity and favorable incremental economics. A staged experimental design tests the ordinary-payment protocol before considering a distinctive medium. The contribution is conditional institutional design rather than evidence of an already effective currency: where additional production cannot cover real resource, administrative, displacement and financing costs, the optimal intervention is zero.",
     "keywords": "complementary currency; state-contingent purchasing power; urban stabilization; spare capacity; revenue management; consumption incentives; tourism; payment systems; fiscal federalism",
@@ -641,7 +683,8 @@
     "pages": 97,
     "bytes": 1909689,
     "year": "2026",
-    "number": 55
+    "number": 55,
+    "field_order": 77
   },
   {
     "title": "Monetary Design and Inflation",
@@ -655,12 +698,13 @@
     "pages": 69,
     "bytes": 1494381,
     "year": "2026",
-    "number": 45
+    "number": 45,
+    "field_order": 10
   },
   {
     "title": "Optimal Inequality",
     "subtitle": "A Mathematical Theory of Distribution, Incentives, and Social Welfare",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "optimal-inequality",
     "abstract": "This paper develops a framework for evaluating inequality as a design constraint on economic allocation rather than as a single observed statistic to be minimized. The central distinction is between a mathematical guarantee on the dispersion of a specified allocation, the distribution actually generated by an incentive-compatible mechanism, and the distribution a social planner would prefer after accounting for resource costs, heterogeneity, and behavioral responses. A sharp population Gini bound is derived for positive allocations with a finite maximum-to-minimum ratio, together with fixed-mean refinements, top-share bounds, and related results for generalized entropy and the Atkinson index. A multidomain extension shows how protected service entitlements and unequal discretionary rewards can coexist, but also identifies conditions under which a monetary entitlement fails to secure a real service outcome. The paper embeds distributional bounds in a screening problem, a tractable labor-supply economy, an entrepreneurial choice model, and a capacity-constrained public-service economy. In the labor-supply economy, an explicit grid search compares balanced-budget linear redistribution with a capped reward schedule over 27 combinations of productivity dispersion, effort elasticity, and social inequality aversion. Under the specified preferences, a cap offers no detectable welfare improvement over the best linear schedule in this grid; binding ratio constraints instead impose measurable welfare costs. This negative result is informative: an upper bound should not be confused with a universally optimal intervention. Descriptive calculations using World Bank distribution statistics for eleven economies and U.S. Census household income shares illustrate the difference between observed inequality, grouped-data inequality, and hypothetical design guarantees. The paper concludes with a conditional policy framework that distinguishes minimum capabilities, incentive-compatible rewards, economic rents, and control rights. Its numerical experiments are reproducible model calculations, not causal estimates of an implemented cap.",
     "keywords": "inequality bounds; optimal redistribution; social welfare; incentive compatibility; distributional constraints; labor supply; public services; economic rents",
@@ -669,12 +713,13 @@
     "pages": 49,
     "bytes": 1244852,
     "year": "2026",
-    "number": 46
+    "number": 46,
+    "field_order": 52
   },
   {
     "title": "Optimal Price Stabilization with Purpose-Bound Money",
     "subtitle": "Endogenous Supply, State-Contingent Conversion Rates, and Protection of Real Purchasing Power",
-    "theme": "Fiscal & Financial Stability",
+    "theme": "Monetary Architecture",
     "slug": "optimal-price-stabilization-with-purpose-bound-money",
     "abstract": "This paper investigates whether a restricted purchasing claim, combined with credible prospective demand commitments and a transparent, bounded conversion-rate rule, can stabilize sectoral prices without sacrificing the productive investments and service access that the claim was designed to support. A Global Central Bank (GCB) announces eligible demand in advance, accredited suppliers choose capacity, recipients later spend purpose-bound money (PoC), and a prospective conversion factor determines the ordinary-currency purchasing and settlement value of claims under specified contracts. The new objective is explicitly intertemporal: temporary inflation may be socially tolerable when it accompanies capacity expansion and rising household real disposable income, while persistent price pressure, unanchored expectations, and distributional deterioration receive increasing penalties. The planner jointly considers prospective issuance, conversion corridors, claims vintages, minimum essential access, provider participation and fiscal settlement. The analysis also specifies its compatibility boundary with two independent policies. Routine productivity-backed PoC substitution may free treasury cash for sovereign bond retirement, but conversion changes must be reflected in verified net fiscal savings. Exceptional global sovereign debt resets concern conventional monetary liabilities and cannot be stabilized merely by adjusting PoC purchasing power. Existing historical regressions, transfer experiments and hypothetical numerical comparisons are explicitly distinguished from causal evidence of an unobserved global PoC institution. A dynamic supply and price-setting framework yields conditions under which flexible conversion is superior to fixed conversion, as well as precise counterexamples in which rationing, supplier exit, price spillovers or macroeconomic shocks defeat the rule.",
     "keywords": "purpose-bound money; programmable purchasing power; forward demand commitments; sectoral inflation; endogenous investment; dynamic monetary control; conversion rates; supply constraints; payment settlement; welfare; field experiments; sectoral market design.",
@@ -683,7 +728,8 @@
     "pages": 109,
     "bytes": 2597247,
     "year": "2026",
-    "number": 25
+    "number": 25,
+    "field_order": 11
   },
   {
     "title": "Organizing Healthcare Ecosystems for Developing Economies",
@@ -705,7 +751,8 @@
     "pages": 100,
     "bytes": 947869,
     "year": 2026,
-    "number": 76
+    "number": 76,
+    "field_order": 32
   },
   {
     "title": "Participation, Competition, and Commitment in Purpose-Bound Finance",
@@ -719,12 +766,13 @@
     "pages": 53,
     "bytes": 1265507,
     "year": "2026",
-    "number": 26
+    "number": 26,
+    "field_order": 12
   },
   {
     "title": "Precision Monetary Policy",
     "subtitle": "Differentiated Interest Rates and Economic Stability",
-    "theme": "Monetary Architecture",
+    "theme": "Fiscal & Financial Stability",
     "slug": "precision-monetary-policy",
     "abstract": "This paper develops an architecture for precision monetary policy in which a common nominal policy rate is supplemented by a limited vector of financing wedges attached to verifiable economic uses. The motivation is the mismatch between a scalar instrument and sectorally heterogeneous shocks, financial frictions and productive capacities. The paper distinguishes the risk-free monetary anchor from differentiated credit-contract costs and identifies the institutional conditions necessary for positive assessments and negative refinancing concessions. A multi-sector New Keynesian dynamic stochastic general equilibrium framework with credit frictions is specified at the level of economic primitives; a separate forward-looking linear approximation is solved under finite-horizon commitment. An analytical nesting result establishes weak dominance of a larger admissible control set under a common quadratic loss; strict gains depend on the rank, cost and integrity of differential transmission. A Cournot banking game characterizes incomplete pass-through and cross-portfolio substitution, while a principal-agent model identifies the incentive-compatibility conditions for truthful classification. Empirical motivation draws on published cross-country research and evidence from targeted lending schemes, supplemented by an original descriptive calculation using US Federal Reserve industrial production and effective federal funds rate data for 2021–2025. Eight synthetic shock experiments, parameter perturbations and a stochastic mixture of shocks evaluate the conditional performance of optimized scalar and differentiated paths. These experiments are not estimated DSGE impulse responses, historical policy counterfactuals, or causal estimates of the proposed institution. The main policy implication is conditional: differentiated financing can improve stabilization when sectoral disturbances are distinguishable, financing wedges are enforceable, and gains exceed fiscal, informational and administrative costs. A limited, independently evaluated pilot is preferable to a comprehensive system of administered retail rates.",
     "keywords": [
@@ -742,7 +790,8 @@
     "pages": 100,
     "bytes": 1786912,
     "year": 2026,
-    "number": 77
+    "number": 77,
+    "field_order": 61
   },
   {
     "title": "Productivity-Linked Purpose-Bound Money and Sovereign Debt Sustainability",
@@ -756,12 +805,13 @@
     "pages": 113,
     "bytes": 2208721,
     "year": "2026",
-    "number": 27
+    "number": 27,
+    "field_order": 62
   },
   {
     "title": "Programmable Demand and Innovation Investment",
     "subtitle": "AI Adoption under Uncertainty",
-    "theme": "Innovation & Industry",
+    "theme": "Innovation",
     "slug": "programmable-demand-and-innovation-investment",
     "abstract": "This paper extends the theory of advance market commitments to downstream investment in artificial-intelligence-enabled services. A purchasing promise can reduce the risk of irreversible organizational transformation only when it is enforceable, creditworthy, and conditional on verifiable delivery. The proposed programmable demand commitment is therefore a contract-design instrument, not a claim that blockchain or purpose-bound money independently creates resources. A model of heterogeneous firms combines uncertain service demand, risk aversion, financing constraints, complementary organizational capital, upstream capacity, and endogenous adoption spillovers. It derives the cost of a minimum-demand floor, the conditions for higher investment, an equilibrium uniqueness threshold, and cases in which procurement displaces private uses or increases market power. A transparent synthetic experiment compares demand commitments, integration grants, and hybrids at approximately equal expected expenditure. A Korean-won example translates normalized exposure into auditable quantities without claiming external calibration. Finally, a randomized procurement pilot design specifies outcomes and identification assumptions. Legal enforceability, verification errors, and risk allocation—not the payment technology—govern the intervention’s potential value.",
     "keywords": "AI adoption; advance market commitments; public procurement; irreversible investment; demand uncertainty; organizational capital; fiscal risk; technology diffusion",
@@ -770,7 +820,8 @@
     "pages": 60,
     "bytes": 1390658,
     "year": "2026",
-    "number": 47
+    "number": 47,
+    "field_order": 70
   },
   {
     "title": "Programmable Liquidity and Recursive Welfare Stabilization",
@@ -784,12 +835,13 @@
     "pages": 416,
     "bytes": 3621071,
     "year": "2026",
-    "number": 28
+    "number": 28,
+    "field_order": 13
   },
   {
     "title": "Protocol Humanism",
     "subtitle": "A New Architecture for Money, Capital, and Human Continuity",
-    "theme": "Political Economy & Ideas",
+    "theme": "Monetary Architecture",
     "slug": "protocol-humanism",
     "abstract": "This book examines how foundational human guarantees might be embedded in the protocols of economic coordination. Its institutional vision brings together purpose-oriented monetary arrangements, universal starting capital, intergenerational fairness, and governance of computational systems in an era of artificial intelligence. The argument begins from a tension between dynamic innovation and concentrated control over the economic rules through which people participate in markets. This editorial overview is based on the book’s preface; the full text is available in the PDF.",
     "keywords": "",
@@ -798,7 +850,8 @@
     "pages": 252,
     "bytes": 1895552,
     "year": "2026",
-    "number": 29
+    "number": 29,
+    "field_order": 15
   },
   {
     "title": "Public Spaces as Catalysts for Economic Development",
@@ -812,7 +865,8 @@
     "pages": 100,
     "bytes": 2236332,
     "year": "2026",
-    "number": 56
+    "number": 56,
+    "field_order": 33
   },
   {
     "title": "Purpose-Bound Finance for Global Crises",
@@ -826,12 +880,13 @@
     "pages": 74,
     "bytes": 1770340,
     "year": "2026",
-    "number": 30
+    "number": 30,
+    "field_order": 38
   },
   {
     "title": "Purpose-Bound Transfers, Idle Capacity, and Inflation",
     "subtitle": "A Theory of Welfare Provision",
-    "theme": "Welfare & Capabilities",
+    "theme": "Monetary Architecture",
     "slug": "purpose-bound-transfers-idle-capacity-and-inflation",
     "abstract": "This paper examines whether restricting public transfers to specified essential services can expand effective access without imposing an equivalent increase in sectoral inflation. It rejects the premise that nonfungibility, by itself, relaxes an economy’s real-resource constraint. Instead, the analysis identifies a narrower mechanism: a payment instrument tied to a particular service may alter the timing and composition of demand, the credibility of provider commitments, and the distribution of capacity investment. The economic case for such an arrangement therefore depends jointly on the household’s inframarginal expenditure, provider entry and spare capacity, the costs of fiscal settlement, and the pass-through of provider revenue into unrestricted money. A two-sector general-equilibrium economy is developed with heterogeneous households, capacity-constrained providers, imperfect competition, and a government that faces a consolidated intertemporal budget constraint. A restricted transfer is shown to be locally equivalent to cash whenever its categorical constraint is slack; when the constraint binds, it can increase desired consumption of the eligible good and raise its price. Under specified conditions, however, verifiable supply contracts and utilization-contingent allocation permit greater real service provision per unit of public expenditure. The paper derives thresholds for price containment, capacity expansion, optimal transfer design, provider rents, and household welfare, including counterexamples where restrictions fail. An explicitly illustrative computational experiment compares four fiscally comparable arrangements over stochastic demand shocks. It is supplemented by a critical synthesis of published evidence on food assistance, retail prices, and program administration, and by a preregistration-ready empirical identification agenda. No observational estimate or simulation is represented as a causal evaluation of the proposed institution. The contribution is a falsifiable theory of when supply-linked purpose-bound transfers may outperform, equal, or underperform conventional cash assistance.",
     "keywords": "purpose-bound transfers; in-kind provision; idle capacity; inflation; market power; supplier contracting; social insurance; public finance; empirical identification",
@@ -840,7 +895,8 @@
     "pages": 98,
     "bytes": 1943715,
     "year": "2026",
-    "number": 48
+    "number": 48,
+    "field_order": 14
   },
   {
     "title": "Rail Networks, Inequality, and Economic Development",
@@ -854,12 +910,13 @@
     "pages": 103,
     "bytes": 1428799,
     "year": "2026",
-    "number": 57
+    "number": 57,
+    "field_order": 34
   },
   {
     "title": "Rebalancing Global Resource Markets",
     "subtitle": "Collective Bargaining and Economic Stability",
-    "theme": "Global Development",
+    "theme": "Fiscal & Financial Stability",
     "slug": "rebalancing-global-resource-markets",
     "abstract": "This paper develops an institutional framework for collective negotiation in international resource markets. Rather than organizing states permanently as exporters or importers, a common international organization assigns bargaining roles at the commodity and processing-stage level on the basis of verified trade positions. The framework permits joint negotiation of prices, quantities, delivery options, and long-term capacity commitments, with limited cross-commodity linkage. A formal analysis compares competitive allocation, supplier monopoly, purchaser monopsony, and bilateral Nash bargaining. It characterizes the conditions under which collective negotiation can improve physical allocation rather than merely redistribute rents, and extends the analysis to coalition stability, scarcity, environmental costs, and financial risk. Historical World Bank price observations and documented IEA, USGS, and European Commission evidence motivate the institutional design; a distinct set of synthetic numerical experiments evaluates alternative market and contractual regimes. The proposed organization is not assumed to have been implemented, and causal effects are not claimed. The analysis emphasizes residual market access, state-contingent commitments, independent oversight, and protection against excessive market power on either side. The central result is that the economics of international resource bargaining depends on the structure of the feasible agreement and the credibility of commitments, not simply on which coalition possesses the greater nominal bargaining weight.",
     "keywords": "resource markets; collective procurement; bilateral bargaining; countervailing power; commodity agreements; price risk; supply security",
@@ -868,12 +925,13 @@
     "pages": 100,
     "bytes": 839021,
     "year": 2026,
-    "number": 65
+    "number": 65,
+    "field_order": 63
   },
   {
     "title": "Recursive Coordination Capitalism",
     "subtitle": "Programmable Demand Architectures and Innovation Governance in AI-Scale Economies",
-    "theme": "Political Economy & Ideas",
+    "theme": "Monetary Architecture",
     "slug": "recursive-coordination-capitalism",
     "abstract": "This paper develops a theoretical framework for understanding purpose-bound money (PBM) as a programmable coordination architecture for AI-scale economies. Unlike conventional monetary systems, which primarily function as generalized exchange and stabilization mechanisms, PBM systems can structure future demand, influence technological diffusion, reduce investment uncertainty, and coordinate long-term innovation dynamics. Building on endogenous growth theory, Schumpeterian creative destruction, capability theory, and computational governance, the paper introduces the concept of Recursive Coordination Capitalism: an emerging economic regime in which technological progress, human capability formation, corporate investment, and institutional adaptation become recursively aligned through programmable demand architectures. The analysis argues that AI-scale economies intensify coordination problems involving innovation timing, labor transition, adoption velocity, and market concentration. In this context, programmable monetary systems may function as adaptive coordination infrastructures capable of accelerating frontier-technology diffusion, stabilizing long-horizon investment, and partially governing technological transition dynamics. At the same time, the paper emphasizes the institutional risks of programmable economic systems, including surveillance expansion, algorithmic governance failure, and excessive centralization. It therefore proposes constitutional computational governance principles centered on democratic oversight, privacy-preserving computation, transparency, decentralization, reversibility, and institutional contestability. The paper concludes that purpose-bound money is not merely a welfare tool, digital currency, or industrial policy instrument, but a programmable coordination infrastructure capable of recursively aligning technological innovation, corporate growth, and human flourishing in increasingly complex AI-scale economies.",
     "keywords": "",
@@ -882,12 +940,13 @@
     "pages": 360,
     "bytes": 4523657,
     "year": "2026",
-    "number": 31
+    "number": 31,
+    "field_order": 16
   },
   {
     "title": "Redesigning Shareholder Capitalism",
     "subtitle": "A New Theory of Capital Allocation and Social Value",
-    "theme": "Innovation & Industry",
+    "theme": "Monetary Architecture",
     "slug": "redesigning-shareholder-capitalism",
     "abstract": "The paper develops a conditional theory of purpose-oriented capital allocation within a shareholder-based market economy. Conventional markets aggregate information about expected monetizable returns, but important external consequences of innovation remain outside firm cash flows. We model an auxiliary financing channel that combines commercial returns with independently estimated social contributions under a binding aggregate resource constraint. For a two-project economy, we derive an exact welfare comparison and show that the optimal weight on purpose information declines as measurement error increases. In a multiproject environment, strategic disclosure, audit costs, dynamic innovation spillovers, and correlated evaluation feedback can reverse the gains from purpose-directed investment. The framework separates contractual financial claims from verified social-outcome claims, emphasizing additional real capital formation, budget balance, and the legitimacy of heterogeneous welfare preferences. An observed-data exercise re-estimates standard investment equations using 220 historical firm-year observations from the Grunfeld panel; these data do not identify any purpose-finance effect. A distinct computational experiment simulates 450 economies of 120 projects and illustrates a model-dependent welfare gain of 6.20 percent under accurate signals, falling to a loss of 10.50 percent under severe noise. The central empirical agenda is an independently audited, preregistered experiment isolating information from financial subsidy effects. The proposal is neither a general rejection of shareholder capitalism nor a claim that social value can be reduced to an objective universal score. Its contribution is a set of falsifiable conditions under which social-purpose information may improve, or worsen, decentralized investment and innovation decisions.",
     "keywords": "Capital allocation; shareholder welfare; social externalities; directed innovation; sustainable finance; information design; mechanism design; evaluation; institutional economics",
@@ -896,12 +955,13 @@
     "pages": 101,
     "bytes": 1178200,
     "year": "2026",
-    "number": 49
+    "number": 49,
+    "field_order": 17
   },
   {
     "title": "Redesigning Welfare Through Markets",
     "subtitle": "Dynamic Pricing and Fiscal Incentives",
-    "theme": "Welfare & Capabilities",
+    "theme": "Inequality",
     "slug": "redesigning-welfare-through-markets",
     "abstract": "This paper develops a market-mediated architecture for redistributive pricing in which firms voluntarily offer eligibility-conditioned discounts on selected goods and services, while a public authority may finance a bounded purchase rebate or a credit for verified incremental concessions. Unlike an entitlement-delivery model in which merchants receive the full regular price, seller contributions, product selection, inventory opportunity costs and offer discovery are endogenous. A formal framework combines household liquidity, nonlinear participation incentives, capacity constraints, intertemporal pricing, information rents and fiscal additionality. A private offer registry transmits actionable effective prices before purchase through ordinary payment and shopping interfaces, without requiring public disclosure of eligibility. The empirical analysis distinguishes published causal and structural findings from original synthetic exercises that compare voluntary listing, hybrid financing and a budget-matched public rebate. Finite-horizon inventory models, sector-specific scenarios, and research designs expose both potential gains and failure conditions. The proposal complements rather than replaces baseline social protection and requires independent verification of prices, quality, fiscal costs and market displacement.",
     "keywords": "redistribution; dynamic pricing; tax expenditure; inventory; consumer search; additionality; social tariffs",
@@ -910,7 +970,8 @@
     "pages": 100,
     "bytes": 985471,
     "year": 2026,
-    "number": 70
+    "number": 70,
+    "field_order": 53
   },
   {
     "title": "Reframing Global Fiscal Architecture",
@@ -924,12 +985,13 @@
     "pages": 251,
     "bytes": 2130762,
     "year": "2026",
-    "number": 32
+    "number": 32,
+    "field_order": 18
   },
   {
     "title": "Reorganizing the National Economy",
     "subtitle": "Firms, Networks, and Collective Innovation",
-    "theme": "Innovation & Industry",
+    "theme": "Innovation",
     "slug": "reorganizing-the-national-economy",
     "abstract": "This paper develops a general theory of the National Industrial Federation (NIF): an institutional architecture that preserves private ownership, firm-level managerial autonomy, entry, exit, and product-market competition while coordinating selected complementary resources at the level of an industrial ecosystem. The motivating problem is not that all decentralization is inefficient. Rival experimentation and dispersed information are fundamental sources of discovery. Rather, when research facilities are indivisible, knowledge spillovers cannot be fully appropriated, specialized workers face search frictions, and supplychain investments exhibit complementarities, the individually rational organization of firms can leave socially valuable connections unrealized. Conversely, centralized industrial planning concentrates informational and political risk. The NIF is proposed as a third organizational arrangement: decentralized decisions connected through contestable, transparent, and limitedpurpose common institutions. Its main instruments are voluntary or rule-governed access to shared research infrastructure, interoperable training and credentials, industry-wide labor matching, jointly financed precompetitive innovation, publicly auditable innovation portfolios, and safeguards for market contestability. The paper builds a multi-layer general-equilibrium framework with heterogeneous firms and workers, network spillovers, endogenous participation, congestible collective facilities, public finance, and innovation under uncertainty. It derives conditions under which federation is welfare improving, shows why excessive concentration or an overbroad federation can reverse the result, and proposes empirically falsifiable predictions. A detailed research protocol combines staggered-adoption causal inference, network exposure mappings, quasi-experiments, randomized access lotteries, firmworker linked panels, patent citations, and structural counterfactuals. Cross-country institutions are discussed as partial comparators, not as evidence that the proposed comprehensive model already exists. No original causal estimate is claimed; the quantitative illustrations are hypothetical and are explicitly separated from observed evidence. The paper argues that the appropriate unit of industrial policy may sometimes be the network of complementary firms, rather than the subsidized firm or the state-owned champion, subject to strict competition, fiscal, and democratic-accountability constraints.",
     "keywords": "industrial organization; national industrial federation; innovation networks; industrial policy; labor mobility; research spillovers; shared infrastructure; market design; productivity; institutional economics.",
@@ -938,12 +1000,13 @@
     "pages": 94,
     "bytes": 1127691,
     "year": "2026",
-    "number": 33
+    "number": 33,
+    "field_order": 71
   },
   {
     "title": "Reprogramming Capitalism",
     "subtitle": "Purpose-Bound Money, Computational Governance, and the Future of Political Economy",
-    "theme": "Political Economy & Ideas",
+    "theme": "Monetary Architecture",
     "slug": "reprogramming-capitalism",
     "abstract": "This study develops a theoretical framework for layered monetary systems operating through Purpose-Bound Currency (PoC) architectures. It argues that generalized fungible money, while historically effective for industrial-era coordination, structurally transmits financial instability, speculative volatility, and inflationary pressures into capability-generating sectors such as healthcare, education, housing, and nutrition. The paper proposes a differentiated monetary architecture in which selected domains of socially foundational consumption operate through purpose-bound monetary layers partially insulated from speculative financial circulation. By embedding institutional constraints directly into monetary circulation, PoC systems potentially stabilize capability formation while attenuating inflationary and financial-instability transmission mechanisms. Integrating macroeconomics, monetary theory, financial instability theory, capability theory, computational governance, and systems analysis, the study develops dynamic models of segmented monetary circulation, cybernetic stabilization, programmable credit allocation, institutional learning, and computational coordination. It further argues that advances in computation, artificial intelligence, and real-time informational systems fundamentally expand the feasible frontier of institutional coordination beyond the generalized monetary architectures of industrial capitalism. The paper concludes that programmable monetary systems may represent not merely a monetary innovation, but part of a broader transition from industrial market civilization toward computationally coordinated political-economic systems centered on capability stabilization, adaptive governance, and differentiated institutional coordination.",
     "keywords": "",
@@ -952,7 +1015,8 @@
     "pages": 281,
     "bytes": 3272381,
     "year": "2026",
-    "number": 34
+    "number": 34,
+    "field_order": 19
   },
   {
     "title": "Retail Infrastructure, Purchasing Power, and Inclusive Economic Development",
@@ -975,12 +1039,13 @@
     "pages": 100,
     "bytes": 735861,
     "year": 2026,
-    "number": 78
+    "number": 78,
+    "field_order": 35
   },
   {
     "title": "Rethinking Microfinance",
     "subtitle": "Purpose-Bound Money, Microenterprise Development, and Social Welfare",
-    "theme": "Welfare & Capabilities",
+    "theme": "Global Development",
     "slug": "rethinking-microfinance",
     "abstract": "The economic case for microenterprise development is commonly judged by producer earnings, enterprise survival, productivity, and the extent to which small firms eventually scale into larger productive organizations. These are indispensable criteria, but they are not exhaustive measures of economic welfare. Entry by neighborhood firms can modify the choice set, local price dispersion, service convenience, quality differentiation, opening hours, spatial accessibility, and the allocation of expenditure across households with different income and mobility constraints. The claim that subsistence entrepreneurship cannot substitute for industrial transformation is therefore logically consistent with a separate claim that carefully selected small-firm entry can raise consumer welfare even when measured aggregate productivity changes little. This study formalizes that distinction and examines a policy instrument, Startup Purpose-Bound Money (Startup-PoC), that would reimburse an independently verified fraction of eligible startup investment through non-transferable, time-limited, auditable purchasing claims. Startup-PoC is distinguished from an unrestricted grant, a loan, and an unconditional increase in the money stock. The paper develops a differentiatedproducts model with heterogeneous households, endogenous entry and exit, spatial search costs, supplier capacity, endogenous capital formation, and fiscal-monetary settlement. It derives conditions under which entry subsidies increase or decrease total welfare, characterizes interactions with separately funded consumer-side transfers, and states fiscal and inflation constraints that prevent the treatment of restricted claims as costless resources. A prospective cluster-randomized factorial design and a transparent synthetic 400-market stress test show how to investigate entry, distribution, variety, and fiscal opportunity costs without mislabeling counterfactual calculations as causal evidence. The central proposition is conditional rather than universal: microenterprise entry may generate substantial consumer-side gains, but these gains justify public support only when they exceed business stealing, duplicated setup costs, congestion, administrative leakage, and the shadow cost of public finance.",
     "keywords": "purpose-bound money; entrepreneurship; microenterprise; consumer surplus; firm entry; differentiated products; development economics; local markets; monetary financing; fiscal incidence; program evaluation; general equilibrium.",
@@ -989,12 +1054,13 @@
     "pages": 93,
     "bytes": 1223394,
     "year": "2026",
-    "number": 35
+    "number": 35,
+    "field_order": 36
   },
   {
     "title": "Scaling Solidarity",
     "subtitle": "Programmable Money and the Economics of Global Welfare Networks",
-    "theme": "Welfare & Capabilities",
+    "theme": "Innovation",
     "slug": "scaling-solidarity",
     "abstract": "Purpose-bound purchasing power can connect households, service providers, investors, and governments through a common institutional infrastructure. Whether that infrastructure generates a socially valuable network, however, depends on more than the number of wallets or the precision of expenditure restrictions. This paper develops a theory of a federated welfare platform combining purpose-oriented currencies, Capital at Birth, and Embassies of Welfare. The central mechanism is a complementarity between effective household participation and credible, geographically accessible supply. A baseline participation model identifies the conditions for a unique equilibrium, local amplification, and coordination failure. Extensions incorporate capacity investment, endogenous quality, household cash displacement, redemption risk, spatial access, information incentives, international participation, and intergenerational asset ownership. We derive conditions under which restrictions can improve a second-best allocation, show why global participation does not establish fiscal neutrality, and distinguish financial diversification from the elimination of aggregate risk. A production-network formulation characterizes price spillovers outside eligible sectors; a robust issuance rule links commitments to conservative estimates of deliverable capacity and backing. Explicit counterexamples demonstrate that participation, measured transactions, and provider revenue can rise while welfare falls. The institutional implication is a conditional sequencing principle: establish backing, settlement credibility, contestable supply, and effective access before scaling entitlements. Numerical exercises illustrate the model rather than estimate policy effects. The paper concludes with a staged empirical design that distinguishes purchasing-power effects from administrative simplification, provider investment, and genuine network complementarities.",
     "keywords": "purpose-bound money; multisided platforms; welfare provision; network effects; market design; international cooperation; capital endowments; public finance.",
@@ -1003,12 +1069,13 @@
     "pages": 61,
     "bytes": 670660,
     "year": "2026",
-    "number": 36
+    "number": 36,
+    "field_order": 72
   },
   {
     "title": "Supply Before Spending",
     "subtitle": "Industrial Capacity, Entrepreneurial Entry, and Demand Commitments in a Purpose-Bound Economy",
-    "theme": "Innovation & Industry",
+    "theme": "Monetary Architecture",
     "slug": "supply-before-spending",
     "abstract": "This paper develops a theory of supply-first demand commitments: an institutional arrangement in which future purchasing power is credibly specified before it is spent, private productive capacity is built and verified before large-scale redemption occurs, and market access is subsequently activated in accordance with measured supply conditions. The mechanism is designed for a purpose-bound monetary system (PoC), in which transfers are restricted to specified goods or services, subject to eligibility, expiry, and audit rules, and ordinarily cannot be converted into unrestricted currency. The central innovation is not the proposition that productive capacity is desirable before expenditure. It is the design of an intertemporal coordination mechanism that joins credible demand commitments, endogenous scale investment by incumbent firms, venture entry and experimentation, complementarity across upstream and downstream industries, capacity-contingent transfer activation, and a consolidated public balance-sheet constraint. A dynamic heterogeneous-firm model nests fixed costs, endogenous product variety, financial frictions, quality investment, input-output dependencies, imperfect information about future demand, and an occasionally binding capacity constraint. We characterize the investment and entry margins, conditions under which commitments can select a higher-capacity equilibrium, and circumstances in which delayed activation reduces the price response to transfers. The principal propositions are conditional: investment requires commitment credibility; rivalry can erode inefficient markups only if contracting avoids foreclosure; supply investment itself can produce transitional inflation; and an erroneous forecast or an overly generous guarantee may generate overcapacity, fiscal losses, and concentration. A complementary empirical program specifies contract-level data construction, staggered-adoption difference-in-differences, event-study identification, regression discontinuity, randomized phase-in, structural estimation, and transparent counterfactual simulation. Existing evidence on advance market commitments and industrial policy motivates the framework but does not constitute causal proof that a PoC system would outperform unrestricted transfers. The paper concludes with an implementable policy architecture and explicitly testable rejection criteria.",
     "keywords": "purpose-bound money; supply-first sequencing; advance market commitments; industrial organization; endogenous entry; capacity investment; market design; industrial policy; contingent activation; inflation; welfare.",
@@ -1017,7 +1084,8 @@
     "pages": 98,
     "bytes": 1555741,
     "year": "2026",
-    "number": 37
+    "number": 37,
+    "field_order": 20
   },
   {
     "title": "Systemic Market Restoration in Interconnected Financial Markets",
@@ -1031,12 +1099,13 @@
     "pages": 100,
     "bytes": 1329560,
     "year": 2026,
-    "number": 63
+    "number": 63,
+    "field_order": 64
   },
   {
     "title": "Taxation by Participation",
     "subtitle": "Fiscal Agency, Social Recognition, and the Political Economy of Tax Compliance",
-    "theme": "Political Economy & Ideas",
+    "theme": "Political Economy",
     "slug": "taxation-by-participation",
     "abstract": "The contemporary debate over inequality, shaped by Thomas Piketty’s analysis of capital accumulation and the concentration of private wealth, has renewed interest in progressive taxation of exceptionally affluent households. Less attention has been devoted to the behavioral architecture required to sustain substantial taxation in the presence of legal avoidance, political opposition, and heterogeneous social preferences. This paper develops Taxation by Participation, a fiscal mechanism in which compulsory liabilities remain legally enforceable while taxpayers receive bounded, consequential expenditure-direction rights and optional recognition of verified public contributions. An additional voluntary contribution layer allows payments beyond legal obligations without conferring tax credits, political access, or privileged treatment. Drawing on reference dependence, psychological reactance, autonomy, mental accounting, warm-glow giving, identity, reputational signaling, social norms, and legacy motivation, the analysis derives conditions under which the mechanisms may improve ordinary compliance, reduce the behavioral response to higher rates, or induce positive excess contributions. A strategic model of peer recognition illustrates the possibility of multiple participation equilibria; a discontinuous recognition schedule yields threshold bunching. The paper emphasizes formal but restrained peer receptions and a consent-based Hall of Civic Legacy as hypotheses about social recognition, not as purchases of official access. Evidence from the United States and European designation systems is combined with prior behavioral studies and transparent numerical exercises, with observed statistics separated from synthetic scenarios. Fiscal additionality, displacement of philanthropy, privacy, equality before the law, and unrestricted budget capacity constrain the design. The analysis does not infer that a fifty-percent or higher marginal rate is sustainable from existing experiments. It instead specifies the empirical conditions and research designs required to evaluate that proposition.",
     "keywords": [
@@ -1053,12 +1122,13 @@
     "pages": 101,
     "bytes": 1091559,
     "year": 2026,
-    "number": 79
+    "number": 79,
+    "field_order": 79
   },
   {
     "title": "The Computational Organization of Innovation",
     "subtitle": "Capital Allocation, Platform Power, and Technological Governance in AI-Scale Economies",
-    "theme": "Innovation & Industry",
+    "theme": "Innovation",
     "slug": "the-computational-organization-of-innovation",
     "abstract": "This paper develops a Schumpeterian framework for innovation governance under AI-scale economies characterized by extreme technological scale, increasing returns to innovation, and growing concentration of computational and financial power. Building upon the concept of creative destruction, the paper argues that traditional industrial-era capital allocation mechanisms become increasingly insufficient as frontier technological systems require hyperscale compute infrastructure, large fixed costs, and platform-centered innovation ecosystems. To address this problem, the paper introduces Purpose-Bound Innovation Capital (PBIC): a programmable monetary and financial architecture designed to direct innovation financing toward scientifically and technologically productive activities rather than unrestricted speculative circulation. The framework formalizes how computational governance systems can recycle monopoly rents into future innovation capacity, mitigate excessive platform concentration, and sustain long-run innovative dynamism under AI-scale technological conditions. The paper further develops recursive models of innovation concentration, monopoly-rent recycling, computational coordination, and transition dynamics while proposing institutional mechanisms for global innovation governance in the age of artificial intelligence. Rather than rejecting capitalism or innovation-driven competition, the paper develops a framework for preserving Schumpeterian creative destruction under conditions where advanced technological economies increasingly exceed the coordination capacity of traditional industrial institutions.",
     "keywords": "",
@@ -1067,12 +1137,13 @@
     "pages": 195,
     "bytes": 2266105,
     "year": "2026",
-    "number": 38
+    "number": 38,
+    "field_order": 73
   },
   {
     "title": "The Economics of Aesthetic Experience",
     "subtitle": "Aesthetic Opportunity and the Design of Entitlements, Markets, and Institutions",
-    "theme": "Welfare & Capabilities",
+    "theme": "Innovation",
     "slug": "the-economics-of-aesthetic-experience",
     "abstract": "Access to aesthetic experience is shaped jointly by income, information, geography, scarce capacity, and the institutions through which consumers and suppliers meet. This paper develops a marketdesign framework for luxury-purpose currency and aesthetic basic income, interpreted as restricted purchasing rights embedded in a competitive system of experience provision. The analysis separates intrinsic enjoyment from positional value, nominal balances from attainable opportunities, and issuer authorization from credible settlement. It establishes a cash-dominance benchmark and then studies departures arising from distributional objectives, external effects, supply commitments, private information, and dynamic preference discovery. A sequence of tractable models characterizes subsidy incidence with universal and targeted eligibility, incentivecompatible procurement, the option value of learning, rollover, capacity choice under uncertain demand, spatial allocation, platform dependence, and correlated redemption risk. The results identify both the potential gains from integrating portable entitlements with verifiable supply and the conditions under which restrictions merely transfer rents or reduce household discretion. Formal propositions, proofs, numerical illustrations, and an evaluation design connect institutional choices to observable outcomes. The paper does not infer welfare from redemption or treat restricted issuance as a source of real resources. Its central conclusion is that experiential access is an implementability problem: a credible entitlement must jointly satisfy household choice, supplier incentives, physical feasibility, and fiscal coverage, and must outperform feasible alternatives under an explicit welfare criterion.",
     "keywords": "experiential welfare; aesthetic opportunity; in-kind transfers; market design; incentive compatibility; cultural participation; platform competition; fiscal risk.",
@@ -1081,12 +1152,13 @@
     "pages": 62,
     "bytes": 1197548,
     "year": "2026",
-    "number": 39
+    "number": 39,
+    "field_order": 74
   },
   {
     "title": "The Economics of Preference Diversity",
     "subtitle": "Democracy, Coordination, and Collective Choice",
-    "theme": "Political Economy & Ideas",
+    "theme": "Political Economy",
     "slug": "the-economics-of-preference-diversity",
     "abstract": "This paper develops a political-economic framework for democratic choice under irreducible preference diversity, combining combinatorial social-choice analysis with a strategically founded model of consultation, lobbying, information transmission, agenda control, and electoral accountability. It complements, rather than disputes, Arrow's impossibility theorem. Strict linear orders over n alternatives number n!, while directed circular arrangements modulo rotation number (n−1)!, independent of electorate size; neither count implies that actual pairwise majorities must cycle. Our normative claim is that pluralist democracy need not seek a unique complete public preference ordering as the output of every choice procedure. Its institutional task is to reconcile feasible concurrent policies and govern unavoidable conflicts through legitimate, contestable procedures. We propose regular election of representatives, transparent legislative votes, and recurring, primarily advisory online policy consultation with fiscal and constitutional safeguards. The central theoretical contribution endogenizes participation distortion previously treated as a fixed bias: citizens choose whether to participate, organized groups choose costly mobilization, an informed expert sends strategic cheap-talk messages, and a reelection-sensitive politician chooses agenda access and policy. In a tractable sequential game we characterize a perfect Bayesian equilibrium, establish uniqueness of organized mobilization under stated conditions, derive informative two-message communication cutoffs, and obtain an explicit agenda-inclusion threshold. The equilibrium online-public opinion gap arises from the interaction of mobilization technology and electoral incentives; population calibration removes this specific incentive under stringent observability and exclusion assumptions. Analytical counterfactuals, exact preference-profile enumeration, synthetic THE ECONOMICS OF PREFERENCE DIVERSITY • RESEARCH MANUSCRIPT simulations, and an external literature review clarify when additional consultation may improve information and when it may strengthen strategic capture. Empirical identification protocols are provided, but no causal effect of the full proposal is asserted without data. The contribution is an analytically disciplined framework for democratic coordination when disagreement persists and political agents behave strategically.",
     "keywords": "Arrow's impossibility theorem; circular permutations; preference diversity; perfect Bayesian equilibrium; cheap talk; lobbying; agenda control; political pandering; continuous policy consultation; procedural legitimacy",
@@ -1095,7 +1167,8 @@
     "pages": 111,
     "bytes": "1403746",
     "year": "2026",
-    "number": 50
+    "number": 50,
+    "field_order": 80
   },
   {
     "title": "The Global Credit Archive",
@@ -1109,12 +1182,13 @@
     "pages": 98,
     "bytes": 1693003,
     "year": "2026",
-    "number": 58
+    "number": 58,
+    "field_order": 65
   },
   {
     "title": "The Informational Transformation of Capitalism",
     "subtitle": "From Price Discovery to Purpose Discovery",
-    "theme": "Political Economy & Ideas",
+    "theme": "Innovation",
     "slug": "the-informational-transformation-of-capitalism",
     "abstract": "This paper proposes a theoretical framework for redesigning capital markets under conditions of increasingly recursive informational capitalism. It argues that advanced capitalism is transitioning from primarily price-mediated market coordination toward adaptive recursive coordination systems integrating informational infrastructures, AI-mediated governance, legitimacy dynamics, and purpose-oriented capital allocation mechanisms. Within this transformation, conventional capital markets increasingly encounter structural limitations in coordinating long-term innovation, social stability, and adaptive economic development. To address these limitations, the paper introduces the concept of purpose-oriented capital markets as institutional architectures capable of directing capital allocation toward recursively coordinated developmental objectives. The analysis develops a framework in which capital markets evolve from speculative exchange systems into adaptive coordination infrastructures integrating programmable incentives, innovation-oriented allocation mechanisms, recursive governance systems, and purpose-bound investment structures. The paper further develops formal models of recursive coordination, adaptive governance, legitimacy stabilization, and bounded institutional recursion while analyzing systemic risks associated with recursive capitalism, including governance concentration, informational monopolization, synchronization instability, and recursive amplification dynamics. In response, the paper argues that long-run systemic resilience increasingly depends upon distributed governance, institutional modularity, recursive transparency, and bounded recursive coordination. More broadly, the paper argues that recursive capitalism represents not merely technological modernization or financial innovation, but a transformation in the architecture of politicaleconomic coordination itself. The central challenge of future political economy therefore increasingly becomes not only how markets allocate resources, but how recursively adaptive societies stabilize recursive coordination under conditions of accelerating informational complexity.",
     "keywords": "",
@@ -1123,7 +1197,8 @@
     "pages": 867,
     "bytes": 9175322,
     "year": "2026",
-    "number": 40
+    "number": 40,
+    "field_order": 75
   },
   {
     "title": "The Microfoundations of Systemic Market Restoration",
@@ -1137,7 +1212,8 @@
     "pages": 100,
     "bytes": 1799689,
     "year": 2026,
-    "number": 62
+    "number": 62,
+    "field_order": 60
   },
   {
     "title": "The Unification of Public Finance",
@@ -1151,7 +1227,8 @@
     "pages": 96,
     "bytes": 1191412,
     "year": 2026,
-    "number": 64
+    "number": 64,
+    "field_order": 66
   },
   {
     "title": "Towards a Global Public Library Network",
@@ -1165,12 +1242,13 @@
     "pages": 100,
     "bytes": 1197655,
     "year": "2026",
-    "number": 59
+    "number": 59,
+    "field_order": 39
   },
   {
     "title": "Transforming Climate Agreements",
     "subtitle": "Innovation, Market Guarantees, and Economies of Scale",
-    "theme": "Innovation & Industry",
+    "theme": "Innovation",
     "slug": "transforming-climate-agreements",
     "abstract": "The central impediment to global environmental innovation is not merely the absence of a sufficiently high price on pollution. It is the absence, in a number of technologically demanding sectors, of a credible market against which an innovator can finance investment in technologies specifically suited to lower-income industrializing economies. This paper proposes a treaty-based market-making institution in which participating governments commit ex ante to procure and deploy eligible environmental technologies at preannounced quantities, prices, and dates, subject to technical validation and financial closure. Inventors that deliver superior solutions may receive substantial, potentially exclusive, commercial territories or contracted market tranches. Concentration is thus treated as an endogenous instrument of innovation policy rather than an outcome to be suppressed independently of the underlying economics. The institution combines competition for future markets, conditional purchase obligations, scale-sensitive price schedules, risk-sharing finance, and contestable renewal. A set of models characterizes research incentives, portfolio allocation, production economies, technology compatibility, supplier failure, intertemporal welfare, and sovereign participation. A descriptive empirical analysis combines International Renewable Energy Agency technology-level cost and capacity series with evidence on pneumococcal advance market commitments, the Montreal Protocol, and cross-country financing constraints. The data exhibit substantial but heterogeneous cost reductions; the results do not identify a causal effect of market concentration or establish the superiority of the proposed treaty. A transparent illustrative numerical model nevertheless shows why a dominant supplier can be preferable to either symmetric fragmentation or complete exclusivity, and why the ranking reverses as financing credibility, local fit, and supply disruption change. The appropriate policy comparison is between complete feasible institutional packages, not between an ideal competitive market and a legally protected monopoly in isolation. The proposed architecture makes verified deployment an enforceable commercial transaction while retaining the environmental target as a performance test, not as a substitute for the market commitment.",
     "keywords": "directed technical change; advance market commitments; environmental technology; dynamic efficiency; competition for the market; international procurement; economies of scale; developing economies; industrial decarbonization",
@@ -1179,7 +1257,8 @@
     "pages": 97,
     "bytes": 1604594,
     "year": "2026",
-    "number": 60
+    "number": 60,
+    "field_order": 76
   },
   {
     "title": "Unity in Diversity",
@@ -1201,6 +1280,7 @@
     "pages": 100,
     "bytes": 1215396,
     "year": 2026,
-    "number": 80
+    "number": 80,
+    "field_order": 67
   }
 ]

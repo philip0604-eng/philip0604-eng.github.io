@@ -1,5 +1,5 @@
 {
-  "release": "2026-11-30-finance-12-visible-r9",
+  "release": "2026-12-01-six-connected-fields-final-r10",
   "total_papers": 80,
   "previous_papers": 70,
   "new_papers": 10,
@@ -23,7 +23,7 @@
     "innovation-guarantees": 11,
     "collective-choice": 2
   },
-  "note": "Corrected visible author-selected Finance 12 paper spotlight. Contains independent public live-card checker and prominent uniform card style.",
+  "note": "Final six fields classified by author; Finance 12 focus and six curated reading routes retained from r9.",
   "new_pdf_sha256": {
     "aesthetic-capital.pdf": "9330cad9531ebe18bb312b80e3b105b18d58fa6f12ecdba9da2618abd1949864",
     "beyond-buildings.pdf": "6b56267305f883b64d0544316f573912aa37a7162ad6b2cd59125e1251ab7d86",
@@ -121,5 +121,108 @@
   "focus_selection_policy": "author-selected Finance spotlight; twelve identically styled cards; may be changed later",
   "focus_title": "Finance",
   "focus_description": "Selected research on monetary architecture, credit creation, sovereign debt, and financial resilience.",
-  "homepage_html_verification": "Finance section contains twelve actual static article nodes; no original three-card feature is retained."
+  "homepage_html_verification": "Finance section contains twelve actual static article nodes; no original three-card feature is retained.",
+  "six_connected_fields": {
+    "Monetary Architecture": 20,
+    "Global Development": 19,
+    "Inequality": 14,
+    "Fiscal & Financial Stability": 15,
+    "Innovation": 9,
+    "Political Economy": 3
+  },
+  "six_connected_fields_total": 80,
+  "author_selected_field_slugs": {
+    "Monetary Architecture": [
+      "a-dynamic-general-equilibrium-theory-of-purpose-bound-money",
+      "an-analysis-of-demand-and-supply-under-purpose-bound-money",
+      "beyond-interest-rates",
+      "designing-money",
+      "designing-an-ai-enabled-global-central-bank",
+      "empirical-foundations-of-a-purpose-bound-economy",
+      "fungibility-not-quantity",
+      "liquidity-segmentation-and-welfare-resilience",
+      "market-design-for-a-federated-purpose-bound-monetary-system",
+      "monetary-design-and-inflation",
+      "optimal-price-stabilization-with-purpose-bound-money",
+      "participation-competition-and-commitment-in-purpose-bound-finance",
+      "programmable-liquidity-and-recursive-welfare-stabilization",
+      "purpose-bound-transfers-idle-capacity-and-inflation",
+      "protocol-humanism",
+      "recursive-coordination-capitalism",
+      "redesigning-shareholder-capitalism",
+      "reframing-global-fiscal-architecture",
+      "reprogramming-capitalism",
+      "supply-before-spending"
+    ],
+    "Global Development": [
+      "access-over-output",
+      "aesthetic-capital",
+      "architectures-of-flourishing",
+      "beyond-buildings",
+      "ending-hunger-through-market-design",
+      "embassies-of-welfare",
+      "globalizing-scientific-opportunity",
+      "globalizing-agricultural-entrepreneurship",
+      "globalizing-public-education",
+      "land-power-and-access",
+      "mobilizing-global-capital",
+      "organizing-healthcare-ecosystems-for-developing-economies",
+      "public-spaces-as-catalysts-for-economic-development",
+      "rail-networks-inequality-and-economic-development",
+      "retail-infrastructure-purchasing-power-and-inclusive-economic-development",
+      "rethinking-microfinance",
+      "financing-universal-basic-income-through-global-sovereign-debt-markets",
+      "purpose-bound-finance-for-global-crises",
+      "towards-a-global-public-library-network"
+    ],
+    "Inequality": [
+      "beyond-universal-basic-income-can-purpose-bound-transfers-deliver-more-welfare-with-less-inflation",
+      "breaking-the-cycle-of-inequality",
+      "democratizing-international-travel",
+      "designing-dignity",
+      "establishing-a-global-pension-system",
+      "from-coercion-to-design",
+      "from-credentials-to-competence",
+      "from-redistribution-to-design",
+      "globalizing-access-to-homeownership",
+      "higher-education-as-public-infrastructure",
+      "invisible-welfare",
+      "mechanisms-of-inequality",
+      "optimal-inequality",
+      "redesigning-welfare-through-markets"
+    ],
+    "Fiscal & Financial Stability": [
+      "a-new-architecture-for-financial-stability",
+      "beyond-circuit-breakers",
+      "countercyclical-credit-creation",
+      "from-fragility-to-design",
+      "from-triffin-to-a-global-reserve-currency",
+      "global-sovereign-debt-resets-and-fiscal-resilience",
+      "microfoundations-of-systemic-market-restoration",
+      "precision-monetary-policy",
+      "productivity-linked-purpose-bound-money-and-sovereign-debt-sustainability",
+      "rebalancing-global-resource-markets",
+      "systemic-market-restoration-in-interconnected-financial-markets",
+      "the-global-credit-archive",
+      "the-unification-of-public-finance",
+      "unity-in-diversity",
+      "mechanism-design-for-countering-stagflation"
+    ],
+    "Innovation": [
+      "market-design-for-shared-ai-infrastructure",
+      "programmable-demand-and-innovation-investment",
+      "reorganizing-the-national-economy",
+      "scaling-solidarity",
+      "the-computational-organization-of-innovation",
+      "the-economics-of-aesthetic-experience",
+      "the-informational-transformation-of-capitalism",
+      "transforming-climate-agreements",
+      "monetary-autonomy-for-global-cities"
+    ],
+    "Political Economy": [
+      "life-beyond-monetary-scarcity",
+      "taxation-by-participation",
+      "the-economics-of-preference-diversity"
+    ]
+  }
 }

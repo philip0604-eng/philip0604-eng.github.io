@@ -487,6 +487,7 @@
     const rank = new Map(routeSlugs.map((slug, index) => [slug,index]));
     const ordered = [...cards].sort((a,b) => {
       if (method === 'curated' && activeRoute) return (rank.get(getSlug(a)) ?? 1000) - (rank.get(getSlug(b)) ?? 1000) || a.dataset.name.localeCompare(b.dataset.name);
+      if (method === 'field') return Number(a.dataset.authorOrder) - Number(b.dataset.authorOrder);
       if (method === 'pages') return Number.parseInt(b.querySelector('.muted-index').textContent) - Number.parseInt(a.querySelector('.muted-index').textContent);
       if (method === 'theme') return a.dataset.theme.localeCompare(b.dataset.theme) || a.dataset.name.localeCompare(b.dataset.name);
       return a.dataset.name.localeCompare(b.dataset.name);
@@ -568,13 +569,14 @@
   }
   // Searching or choosing a broad field returns to the full archive, preventing invisible route constraints.
   search.addEventListener('input',() => { resetRoute(); active='All'; refresh(); });
-  filters.forEach(btn => btn.addEventListener('click',() => { resetRoute(); search.value=''; active=btn.dataset.filter; refresh(); }));
+  filters.forEach(btn => btn.addEventListener('click',() => { resetRoute(); search.value=''; active=btn.dataset.filter; if (active !== 'All') { sort.value='field'; sortCards('field'); } else { sort.value='title'; sortCards('title'); } refresh(); }));
   sort.addEventListener('change',() => sortCards(sort.value));
   const clearEverything = () => { resetRoute();search.value='';active='All';refresh();search.focus(); };
   document.getElementById('clear-search')?.addEventListener('click',clearEverything);
   document.getElementById('clear-empty-results')?.addEventListener('click',clearEverything);
   routeClear?.addEventListener('click',clearEverything);
   decorateRouteCards();
+  if (!activeRoute && active !== 'All') { sort.value='field'; sortCards('field'); }
   refresh(false);
   document.addEventListener('keydown',(e) => {
     if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey && !['INPUT','TEXTAREA'].includes(document.activeElement?.tagName)) {

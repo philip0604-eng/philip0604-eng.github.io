@@ -1,0 +1,461 @@
+{
+  "release": "2026-12-01-six-connected-fields-final-r10",
+  "title": "Six connected fields — author-selected final classification",
+  "total_papers": 80,
+  "unique_papers": 80,
+  "field_counts": {
+    "Monetary Architecture": 20,
+    "Global Development": 19,
+    "Inequality": 14,
+    "Fiscal & Financial Stability": 15,
+    "Innovation": 9,
+    "Political Economy": 3
+  },
+  "fields": [
+    {
+      "field": "Monetary Architecture",
+      "count": 20,
+      "description": "Purpose-bound money, monetary institutions, inflation, and the architecture of economic coordination.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "a-dynamic-general-equilibrium-theory-of-purpose-bound-money",
+          "title": "A Dynamic General Equilibrium Theory of Purpose-Bound Money"
+        },
+        {
+          "order": 2,
+          "slug": "an-analysis-of-demand-and-supply-under-purpose-bound-money",
+          "title": "An Analysis of Demand and Supply under Purpose-Bound Money"
+        },
+        {
+          "order": 3,
+          "slug": "beyond-interest-rates",
+          "title": "Beyond Interest Rates"
+        },
+        {
+          "order": 4,
+          "slug": "designing-money",
+          "title": "Designing Money"
+        },
+        {
+          "order": 5,
+          "slug": "designing-an-ai-enabled-global-central-bank",
+          "title": "Designing an AI-Enabled Global Central Bank"
+        },
+        {
+          "order": 6,
+          "slug": "empirical-foundations-of-a-purpose-bound-economy",
+          "title": "Empirical Foundations of a Purpose-Bound Economy"
+        },
+        {
+          "order": 7,
+          "slug": "fungibility-not-quantity",
+          "title": "Fungibility, Not Quantity"
+        },
+        {
+          "order": 8,
+          "slug": "liquidity-segmentation-and-welfare-resilience",
+          "title": "Liquidity Segmentation and Welfare Resilience"
+        },
+        {
+          "order": 9,
+          "slug": "market-design-for-a-federated-purpose-bound-monetary-system",
+          "title": "Market Design for a Federated Purpose-Bound Monetary System"
+        },
+        {
+          "order": 10,
+          "slug": "monetary-design-and-inflation",
+          "title": "Monetary Design and Inflation"
+        },
+        {
+          "order": 11,
+          "slug": "optimal-price-stabilization-with-purpose-bound-money",
+          "title": "Optimal Price Stabilization with Purpose-Bound Money"
+        },
+        {
+          "order": 12,
+          "slug": "participation-competition-and-commitment-in-purpose-bound-finance",
+          "title": "Participation, Competition, and Commitment in Purpose-Bound Finance"
+        },
+        {
+          "order": 13,
+          "slug": "programmable-liquidity-and-recursive-welfare-stabilization",
+          "title": "Programmable Liquidity and Recursive Welfare Stabilization"
+        },
+        {
+          "order": 14,
+          "slug": "purpose-bound-transfers-idle-capacity-and-inflation",
+          "title": "Purpose-Bound Transfers, Idle Capacity, and Inflation"
+        },
+        {
+          "order": 15,
+          "slug": "protocol-humanism",
+          "title": "Protocol Humanism"
+        },
+        {
+          "order": 16,
+          "slug": "recursive-coordination-capitalism",
+          "title": "Recursive Coordination Capitalism"
+        },
+        {
+          "order": 17,
+          "slug": "redesigning-shareholder-capitalism",
+          "title": "Redesigning Shareholder Capitalism"
+        },
+        {
+          "order": 18,
+          "slug": "reframing-global-fiscal-architecture",
+          "title": "Reframing Global Fiscal Architecture"
+        },
+        {
+          "order": 19,
+          "slug": "reprogramming-capitalism",
+          "title": "Reprogramming Capitalism"
+        },
+        {
+          "order": 20,
+          "slug": "supply-before-spending",
+          "title": "Supply Before Spending"
+        }
+      ]
+    },
+    {
+      "field": "Global Development",
+      "count": 19,
+      "description": "Global access, productive opportunity, public infrastructure, and economic development.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "access-over-output",
+          "title": "Access Over Output"
+        },
+        {
+          "order": 2,
+          "slug": "aesthetic-capital",
+          "title": "Aesthetic Capital"
+        },
+        {
+          "order": 3,
+          "slug": "architectures-of-flourishing",
+          "title": "Architectures of Flourishing"
+        },
+        {
+          "order": 4,
+          "slug": "beyond-buildings",
+          "title": "Beyond Buildings"
+        },
+        {
+          "order": 5,
+          "slug": "ending-hunger-through-market-design",
+          "title": "Ending Hunger Through Market Design"
+        },
+        {
+          "order": 6,
+          "slug": "embassies-of-welfare",
+          "title": "Embassies of Welfare"
+        },
+        {
+          "order": 7,
+          "slug": "globalizing-scientific-opportunity",
+          "title": "Globalizing Scientific Opportunity"
+        },
+        {
+          "order": 8,
+          "slug": "globalizing-agricultural-entrepreneurship",
+          "title": "Globalizing Agricultural Entrepreneurship"
+        },
+        {
+          "order": 9,
+          "slug": "globalizing-public-education",
+          "title": "Globalizing Public Education"
+        },
+        {
+          "order": 10,
+          "slug": "land-power-and-access",
+          "title": "Land, Power, and Access"
+        },
+        {
+          "order": 11,
+          "slug": "mobilizing-global-capital",
+          "title": "Mobilizing Global Capital"
+        },
+        {
+          "order": 12,
+          "slug": "organizing-healthcare-ecosystems-for-developing-economies",
+          "title": "Organizing Healthcare Ecosystems for Developing Economies"
+        },
+        {
+          "order": 13,
+          "slug": "public-spaces-as-catalysts-for-economic-development",
+          "title": "Public Spaces as Catalysts for Economic Development"
+        },
+        {
+          "order": 14,
+          "slug": "rail-networks-inequality-and-economic-development",
+          "title": "Rail Networks, Inequality, and Economic Development"
+        },
+        {
+          "order": 15,
+          "slug": "retail-infrastructure-purchasing-power-and-inclusive-economic-development",
+          "title": "Retail Infrastructure, Purchasing Power, and Inclusive Economic Development"
+        },
+        {
+          "order": 16,
+          "slug": "rethinking-microfinance",
+          "title": "Rethinking Microfinance"
+        },
+        {
+          "order": 17,
+          "slug": "financing-universal-basic-income-through-global-sovereign-debt-markets",
+          "title": "Financing Universal Basic Income through Global Sovereign Debt Markets"
+        },
+        {
+          "order": 18,
+          "slug": "purpose-bound-finance-for-global-crises",
+          "title": "Purpose-Bound Finance for Global Crises"
+        },
+        {
+          "order": 19,
+          "slug": "towards-a-global-public-library-network",
+          "title": "Towards a Global Public Library Network"
+        }
+      ]
+    },
+    {
+      "field": "Inequality",
+      "count": 14,
+      "description": "Wealth, opportunity, human dignity, labor, and the institutions of redistribution.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-universal-basic-income-can-purpose-bound-transfers-deliver-more-welfare-with-less-inflation",
+          "title": "Beyond Universal Basic Income: Can Purpose-Bound Transfers Deliver More Welfare with Less Inflation?"
+        },
+        {
+          "order": 2,
+          "slug": "breaking-the-cycle-of-inequality",
+          "title": "Breaking the Cycle of Inequality"
+        },
+        {
+          "order": 3,
+          "slug": "democratizing-international-travel",
+          "title": "Democratizing International Travel"
+        },
+        {
+          "order": 4,
+          "slug": "designing-dignity",
+          "title": "Designing Dignity"
+        },
+        {
+          "order": 5,
+          "slug": "establishing-a-global-pension-system",
+          "title": "Establishing a Global Pension System"
+        },
+        {
+          "order": 6,
+          "slug": "from-coercion-to-design",
+          "title": "From Coercion to Design"
+        },
+        {
+          "order": 7,
+          "slug": "from-credentials-to-competence",
+          "title": "From Credentials to Competence"
+        },
+        {
+          "order": 8,
+          "slug": "from-redistribution-to-design",
+          "title": "From Redistribution to Design"
+        },
+        {
+          "order": 9,
+          "slug": "globalizing-access-to-homeownership",
+          "title": "Globalizing Access to Homeownership"
+        },
+        {
+          "order": 10,
+          "slug": "higher-education-as-public-infrastructure",
+          "title": "Higher Education as Public Infrastructure"
+        },
+        {
+          "order": 11,
+          "slug": "invisible-welfare",
+          "title": "Invisible Welfare"
+        },
+        {
+          "order": 12,
+          "slug": "mechanisms-of-inequality",
+          "title": "Mechanisms of Inequality"
+        },
+        {
+          "order": 13,
+          "slug": "optimal-inequality",
+          "title": "Optimal Inequality"
+        },
+        {
+          "order": 14,
+          "slug": "redesigning-welfare-through-markets",
+          "title": "Redesigning Welfare Through Markets"
+        }
+      ]
+    },
+    {
+      "field": "Fiscal & Financial Stability",
+      "count": 15,
+      "description": "Sovereign finance, banking resilience, credit markets, and systemic stabilization.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "a-new-architecture-for-financial-stability",
+          "title": "A New Architecture for Financial Stability"
+        },
+        {
+          "order": 2,
+          "slug": "beyond-circuit-breakers",
+          "title": "Beyond Circuit Breakers"
+        },
+        {
+          "order": 3,
+          "slug": "countercyclical-credit-creation",
+          "title": "Countercyclical Credit Creation"
+        },
+        {
+          "order": 4,
+          "slug": "from-fragility-to-design",
+          "title": "From Fragility to Design"
+        },
+        {
+          "order": 5,
+          "slug": "from-triffin-to-a-global-reserve-currency",
+          "title": "From Triffin to a Global Reserve Currency"
+        },
+        {
+          "order": 6,
+          "slug": "global-sovereign-debt-resets-and-fiscal-resilience",
+          "title": "Global Sovereign Debt Resets and Fiscal Resilience"
+        },
+        {
+          "order": 7,
+          "slug": "microfoundations-of-systemic-market-restoration",
+          "title": "The Microfoundations of Systemic Market Restoration"
+        },
+        {
+          "order": 8,
+          "slug": "precision-monetary-policy",
+          "title": "Precision Monetary Policy"
+        },
+        {
+          "order": 9,
+          "slug": "productivity-linked-purpose-bound-money-and-sovereign-debt-sustainability",
+          "title": "Productivity-Linked Purpose-Bound Money and Sovereign Debt Sustainability"
+        },
+        {
+          "order": 10,
+          "slug": "rebalancing-global-resource-markets",
+          "title": "Rebalancing Global Resource Markets"
+        },
+        {
+          "order": 11,
+          "slug": "systemic-market-restoration-in-interconnected-financial-markets",
+          "title": "Systemic Market Restoration in Interconnected Financial Markets"
+        },
+        {
+          "order": 12,
+          "slug": "the-global-credit-archive",
+          "title": "The Global Credit Archive"
+        },
+        {
+          "order": 13,
+          "slug": "the-unification-of-public-finance",
+          "title": "The Unification of Public Finance"
+        },
+        {
+          "order": 14,
+          "slug": "unity-in-diversity",
+          "title": "Unity in Diversity"
+        },
+        {
+          "order": 15,
+          "slug": "mechanism-design-for-countering-stagflation",
+          "title": "Mechanism Design for Countering Stagflation"
+        }
+      ]
+    },
+    {
+      "field": "Innovation",
+      "count": 9,
+      "description": "Technology, market design, industrial coordination, and new forms of productive investment.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "market-design-for-shared-ai-infrastructure",
+          "title": "Market Design for Shared AI Infrastructure"
+        },
+        {
+          "order": 2,
+          "slug": "programmable-demand-and-innovation-investment",
+          "title": "Programmable Demand and Innovation Investment"
+        },
+        {
+          "order": 3,
+          "slug": "reorganizing-the-national-economy",
+          "title": "Reorganizing the National Economy"
+        },
+        {
+          "order": 4,
+          "slug": "scaling-solidarity",
+          "title": "Scaling Solidarity"
+        },
+        {
+          "order": 5,
+          "slug": "the-computational-organization-of-innovation",
+          "title": "The Computational Organization of Innovation"
+        },
+        {
+          "order": 6,
+          "slug": "the-economics-of-aesthetic-experience",
+          "title": "The Economics of Aesthetic Experience"
+        },
+        {
+          "order": 7,
+          "slug": "the-informational-transformation-of-capitalism",
+          "title": "The Informational Transformation of Capitalism"
+        },
+        {
+          "order": 8,
+          "slug": "transforming-climate-agreements",
+          "title": "Transforming Climate Agreements"
+        },
+        {
+          "order": 9,
+          "slug": "monetary-autonomy-for-global-cities",
+          "title": "Monetary Autonomy for Global Cities"
+        }
+      ]
+    },
+    {
+      "field": "Political Economy",
+      "count": 3,
+      "description": "Political institutions, collective choice, taxation, and the social purpose of economic systems.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "life-beyond-monetary-scarcity",
+          "title": "Life Beyond Monetary Scarcity"
+        },
+        {
+          "order": 2,
+          "slug": "taxation-by-participation",
+          "title": "Taxation by Participation"
+        },
+        {
+          "order": 3,
+          "slug": "the-economics-of-preference-diversity",
+          "title": "The Economics of Preference Diversity"
+        }
+      ]
+    }
+  ],
+  "special_note": "Globalizing Access to Homeownership is assigned to Inequality only.",
+  "unchanged": "Finance research focus (12), newest 10, reading routes and thread sections, PDF and other article text",
+  "base_release": "2026-11-30-finance-12-visible-r9"
+}
