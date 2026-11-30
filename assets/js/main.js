@@ -456,7 +456,7 @@
   "collective-choice": {
     "label": "Democracy & Collective Choice",
     "title": "How should collective choices be made?",
-    "intro": "Examine democratic choice when citizens disagree and actors behave strategically. The paper accepts Arrow’s impossibility theorem while testing how consultation, agenda rules, lobbying and representative accountability might work together.",
+    "intro": "Read two complementary approaches to collective choice: one studies preference diversity, strategic consultation and representative accountability; the other examines tax participation, fiscal agency and civic recognition. Both propose testable institutions rather than established policy effects.",
     "papers": [
       [
         "the-economics-of-preference-diversity",
