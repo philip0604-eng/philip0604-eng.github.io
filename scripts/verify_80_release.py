@@ -96,4 +96,30 @@ listing=(root/'research/index.html').read_text(encoding='utf-8')
 assert len(re.findall(r'class="paper-card"',listing))==80
 for paper in new:assert f'../papers/{paper["slug"]}.html' in listing
 assert (root/'.github/workflows/pages.yml').is_file()
-print('PASS — 80 manuscripts, six homepage counts (Democracy: 2), recent 10, three new threads, twelve earlier-only highlights; no external Python dependency')
+
+# Author-selected Finance focus: 12 equal cards in exact order; selection may change.
+focus=json.loads((root/'assets/data/research-in-focus.json').read_text(encoding='utf-8'))
+selected=focus['featured_papers']
+assert len(selected)==12 and len({p['slug'] for p in selected})==12, 'Focus should include 12 unique papers'
+assert all(p['slug'] in {q['slug'] for q in items} for p in selected), 'Focus contains unknown paper'
+assert release['focus_selection_slugs']==[p['slug'] for p in selected], 'Focus version manifest mismatch'
+start=html.index('id="featured"')
+end=html.index('</section>',start)
+featured_html=html[start:end]
+links=re.findall(r'<h3 id="focus-title-\d{2}"><a href="papers/([^"/]+)\.html"',featured_html)
+assert links==[p['slug'] for p in selected], 'Focus cards differ from curation manifest'
+assert len(re.findall(r'class="selected-card focus-card',featured_html))==12, 'Focus card count mismatch'
+assert 'RESEARCH IN FOCUS' in featured_html and 'Finance<span class="terminal-period">' in featured_html, 'Focus must be titled Finance'
+assert 'Selected research on monetary architecture, credit creation, sovereign debt, and financial resilience.' in featured_html, 'Finance introduction missing'
+assert 'focus-card--lead' not in featured_html, 'Finance spotlight cards must have equal design'
+assert release['focus_title']=='Finance' and focus['topic']=='Finance', 'Finance topic manifest missing'
+assert [card['slug'] for card in selected]==[
+ 'monetary-design-and-inflation','beyond-interest-rates','liquidity-segmentation-and-welfare-resilience',
+ 'precision-monetary-policy','global-sovereign-debt-resets-and-fiscal-resilience',
+ 'productivity-linked-purpose-bound-money-and-sovereign-debt-sustainability',
+ 'countercyclical-credit-creation','a-new-architecture-for-financial-stability',
+ 'microfoundations-of-systemic-market-restoration','unity-in-diversity',
+ 'the-global-credit-archive','the-unification-of-public-finance'], 'Author-selected Finance order changed'
+assert 'papers/monetary-design-and-inflation.html' in html.split('</section>',1)[0], 'Hero should match first selected Finance paper'
+
+print('PASS — 80 manuscripts, Democracy: 2, recent 10, new threads: 3, archive threads: 12, Finance focus: 12 equal cards in author order')

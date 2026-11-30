@@ -1,5 +1,5 @@
 {
-  "release": "2026-11-30-r5-democracy-two-papers-multifile",
+  "release": "2026-11-30-finance-focus12-author-selected-r8",
   "total_papers": 80,
   "previous_papers": 70,
   "new_papers": 10,
@@ -23,7 +23,7 @@
     "innovation-guarantees": 11,
     "collective-choice": 2
   },
-  "note": "Homepage Democracy & Collective Choice card corrected to two papers. Research Library route guidance and archive section navigation clarified. 80-paper inventory, latest 10, three new threads and twelve earlier-archive highlights are unchanged.",
+  "note": "Author-selected Research in focus: Finance, twelve equal-design cards in user-specified order. All 80 papers, the newest 10, three new-paper threads and twelve earlier-archive threads preserved.",
   "new_pdf_sha256": {
     "aesthetic-capital.pdf": "9330cad9531ebe18bb312b80e3b105b18d58fa6f12ecdba9da2618abd1949864",
     "beyond-buildings.pdf": "6b56267305f883b64d0544316f573912aa37a7162ad6b2cd59125e1251ab7d86",
@@ -102,5 +102,23 @@
     "protocol-humanism",
     "reprogramming-capitalism"
   ],
-  "homepage_collective_choice_caption": "Democracy & Collective Choice · 2 selected papers"
+  "homepage_collective_choice_caption": "Democracy & Collective Choice · 2 selected papers",
+  "focus_selection_count": 12,
+  "focus_selection_slugs": [
+    "monetary-design-and-inflation",
+    "beyond-interest-rates",
+    "liquidity-segmentation-and-welfare-resilience",
+    "precision-monetary-policy",
+    "global-sovereign-debt-resets-and-fiscal-resilience",
+    "productivity-linked-purpose-bound-money-and-sovereign-debt-sustainability",
+    "countercyclical-credit-creation",
+    "a-new-architecture-for-financial-stability",
+    "microfoundations-of-systemic-market-restoration",
+    "unity-in-diversity",
+    "the-global-credit-archive",
+    "the-unification-of-public-finance"
+  ],
+  "focus_selection_policy": "author-selected Finance spotlight; twelve identically styled cards; may be changed later",
+  "focus_title": "Finance",
+  "focus_description": "Selected research on monetary architecture, credit creation, sovereign debt, and financial resilience."
 }
