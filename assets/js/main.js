@@ -271,6 +271,36 @@
         "financing-universal-basic-income-through-global-sovereign-debt-markets",
         "UNIVERSAL INCOME FINANCE",
         "Investigates a sovereign-funding partnership that could support household payments through independently funded and enforceable revenue streams."
+      ],
+      [
+        "aesthetic-capital",
+        "NEW IN THE ARCHIVE",
+        "Studies a locally authored architectural platform as accessible, durable urban infrastructure."
+      ],
+      [
+        "beyond-buildings",
+        "NEW IN THE ARCHIVE",
+        "Shows how distributed outdoor spaces, evening lighting, and safe access may increase usable public opportunity."
+      ],
+      [
+        "globalizing-agricultural-entrepreneurship",
+        "NEW IN THE ARCHIVE",
+        "Connects agricultural knowledge diffusion, lawful land access, local employment, and food-market participation."
+      ],
+      [
+        "mobilizing-global-capital",
+        "NEW IN THE ARCHIVE",
+        "Proposes cross-border access to regulated investment claims while retaining domestic property and regulatory authority."
+      ],
+      [
+        "organizing-healthcare-ecosystems-for-developing-economies",
+        "NEW IN THE ARCHIVE",
+        "Models primary-care nodes and referral hubs as a coordinated system for expanding effective health-care access."
+      ],
+      [
+        "retail-infrastructure-purchasing-power-and-inclusive-economic-development",
+        "NEW IN THE ARCHIVE",
+        "Links shared retail and delivery infrastructure to affordable consumption and market participation."
       ]
     ]
   },
@@ -343,6 +373,21 @@
         "mechanism-design-for-countering-stagflation",
         "COST-SHOCK RESILIENCE",
         "Explores input allocation under commodity scarcity as a way to limit simultaneous price increases and output loss."
+      ],
+      [
+        "countercyclical-credit-creation",
+        "NEW IN THE ARCHIVE",
+        "Develops a banking game in which additional credit can be accompanied by verifiable systemic-risk mitigation."
+      ],
+      [
+        "precision-monetary-policy",
+        "NEW IN THE ARCHIVE",
+        "Explores sector-specific financing incentives, strategic intermediaries, and conditions for financial stabilization."
+      ],
+      [
+        "unity-in-diversity",
+        "NEW IN THE ARCHIVE",
+        "Assesses European resilience through national monetary autonomy, shared fiscal insurance and transition risk."
       ]
     ]
   },
@@ -417,6 +462,11 @@
         "the-economics-of-preference-diversity",
         "DIRECT MATCH",
         "Distinguishes linear rankings and directed circular orders; models strategic participation, lobbying and accountable policy consultation."
+      ],
+      [
+        "taxation-by-participation",
+        "NEW IN THE ARCHIVE",
+        "Treats tax compliance as a collective-choice problem shaped by limited budget participation and social incentives."
       ]
     ]
   }

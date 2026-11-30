@@ -42,6 +42,29 @@
     "number": 2
   },
   {
+    "title": "Aesthetic Capital",
+    "subtitle": "Architecture, Urban Identity, and Economic Development",
+    "theme": "Global Development",
+    "slug": "aesthetic-capital",
+    "abstract": "This paper proposes a development framework in which the shared architectural qualities of a city constitute a durable and collectively experienced stock of aesthetic capital. The policy innovation is a locally authored architectural platform: a coordinated grammar of public-facing building interfaces, reusable prototype families, interoperable components, and a system for maintaining and adapting the built environment. The historical durability of coordinated urban form in Paris and Barcelona motivates the proposal, but the framework rejects stylistic transplantation, coercive acquisition, and the assumption that architectural heritage can be manufactured on demand. The central question is whether architecture-specific coordination, introduced in otherwise viable and serviced urban expansion, yields additional welfare relative to feasible conventional development. A formal analysis distinguishes spatial complementarity from individual building quality, derives private and socially optimal investment under incomplete appropriation of neighborhood benefits, and models platform fixed costs, component learning, housing supply, renter incidence, and stock depreciation. The paper connects these mechanisms to urban identity, local enterprise development, affordability, climate adaptation, fiscal capacity, and the option value of adaptive reuse. It reviews published empirical evidence from the Netherlands, the United States, New Zealand, and Tanzania, while emphasizing that neither capitalization estimates nor prior planning effects establish the causal return to a new architectural platform. A factorial and saturationbased field evaluation is proposed to identify production and coordination effects separately. A synthetic demonstration portfolio of 1,000 dwellings illustrates the incremental welfare ledger, break-even conditions, distributional effects, fiscal constraints, and sensitivity to occupancy and maintenance. A 50,000-draw Monte Carlo stress test exposes the implications of uncertain assumptions rather than claiming an observed probability of success. The institutional recommendation is staged, rights-respecting experimentation with locally controlled design and evidence-based expansion. Architecture becomes a potential instrument of development not when beauty is treated as an unconditional good, but when its social benefits, costs, durability and distribution can be subjected to disciplined economic assessment.",
+    "keywords": [
+      "aesthetic capital",
+      "architectural platforms",
+      "urban economics",
+      "development economics",
+      "spatial externalities",
+      "housing affordability",
+      "cultural identity",
+      "prospective heritage"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "aesthetic-capital.pdf",
+    "pages": 100,
+    "bytes": 924798,
+    "year": 2026,
+    "number": 71
+  },
+  {
     "title": "An Analysis of Demand and Supply under Purpose-Bound Money",
     "subtitle": "Consumer Welfare, Producer Incentives, and the Dynamics of Market Equilibrium",
     "theme": "Monetary Architecture",
@@ -68,6 +91,28 @@
     "bytes": 965142,
     "year": 2026,
     "number": 68
+  },
+  {
+    "title": "Beyond Buildings",
+    "subtitle": "Public Spaces, Social Capital, and Economic Development",
+    "theme": "Global Development",
+    "slug": "beyond-buildings",
+    "abstract": "This paper develops a public-economics framework for expanding access to recreation, civic interaction, and community life through distributed outdoor public spaces in developing economies, with particular attention to African cities and peri-urban settlements. Rather than taking monumental construction as the default form of development, the framework treats carefully selected land, modest engineering, maintenance, lighting, safe access, and inclusive operation as complementary inputs in the production of public services. The central analytical distinction is between the stock of physical assets and the flow of usable person-time. Evening operation can increase the utilization of existing land and relax temporal constraints, provided that service reliability and safety are secured. The paper develops models of spatial allocation, household participation, congestion, optimal hours, relational-capital accumulation, coordination equilibria, and discounted social welfare. Published evidence on urban access, African public-space initiatives, lighting and crime, vacant-land greening, and structured intergroup contact is examined with explicit attention to external validity. A synthetic cost-benefit comparison, spatial optimization, sensitivity analysis, Monte Carlo stress exercise, and experimental power calculation illustrate the proposed decision rules. None is represented as a new causal estimate from African field data. A factorial evaluation design specifies how to measure the marginal contribution of physical upgrades and enhanced evening operation. The paper concludes that low-capital public-space investment merits consideration when it produces inclusive, reliable services at competitive life-cycle cost without displacing legitimate existing land uses or essential public expenditure.",
+    "keywords": [
+      "public capital",
+      "public space",
+      "social capital",
+      "urban development",
+      "evening access",
+      "safety",
+      "cost-benefit analysis"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "beyond-buildings.pdf",
+    "pages": 100,
+    "bytes": 951500,
+    "year": 2026,
+    "number": 72
   },
   {
     "title": "Beyond Circuit Breakers",
@@ -124,6 +169,29 @@
     "bytes": 1128426,
     "year": "2026",
     "number": 43
+  },
+  {
+    "title": "Countercyclical Credit Creation",
+    "subtitle": "A New Architecture for Financial Stability",
+    "theme": "Fiscal & Financial Stability",
+    "slug": "countercyclical-credit-creation",
+    "abstract": "Credit expansion and financial instability are often treated as opposing forces during booms. This paper examines conditions under which a marginal origination-and-mitigation bundle can increase credit while reducing residual systemic vulnerability under a common stress distribution. Banks are strategic actors that choose loan quantities, portfolio adjustments, and loss-bearing resources while anticipating rival choices and future opportunities. The architecture supplements conventional prudential requirements with verified systemic risk budgets, conditional origination, and a statedependent price on marginal risk contribution. It distinguishes genuine loss absorption from the migration of exposure and proposes robust scenario comparisons, location-sensitive capital accounting, and a nonduplicative ledger. A continuous model identifies minimum-cost mitigation and the boundaries of implementability. A finite-horizon two-bank stochastic game computes Markov perfect equilibria under four regulatory modes. In the reference synthetic case, a signed risk charge reduces the mean vulnerability index from 1.795 to 0.537 while increasing total origination from 40.395 to 41.492; a stricter gate reduces the index to 0.497 but lowers origination to 25.870. These are model results, not policy-effect estimates, and the price regime is not budget balanced. The empirical section analyzes 80 quarterly observations of U.S. FDIC-insured institutions from 2000 to 2019, showing horizon-dependent associations between loan growth and net charge-offs without identifying causal effects. The paper develops a prospective identification strategy, costmatched evaluation criteria, and institutional safeguards. It complements, rather than restates, the author’s collateral and cash-flow insurance architecture.",
+    "keywords": [
+      "credit creation",
+      "stochastic games",
+      "Markov perfect equilibrium",
+      "systemic risk",
+      "macroprudential policy",
+      "risk budgeting",
+      "bank competition",
+      "mechanism design"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "countercyclical-credit-creation.pdf",
+    "pages": 100,
+    "bytes": 2249199,
+    "year": 2026,
+    "number": 73
   },
   {
     "title": "Democratizing International Travel",
@@ -364,6 +432,28 @@
     "number": 54
   },
   {
+    "title": "Globalizing Agricultural Entrepreneurship",
+    "subtitle": "Technology Transfer, Food Security, and Economic Development",
+    "theme": "Global Development",
+    "slug": "globalizing-agricultural-entrepreneurship",
+    "abstract": "This paper develops an institutional and economic framework for transferring agricultural entrepreneurship across borders as a mechanism of development. It begins from the proposition that the scarcity underlying food insecurity in many land-abundant developing economies is not land alone but the complementary organization of capital, agronomy, management, labor, finance and market access. The proposed framework facilitates the entry of experienced agricultural entrepreneurs from diverse exporting economies through lawful purchases, leases, joint ventures, management agreements and contract farming. Commercial anchor farms operate as nodes of local production networks, providing opportunities for independent farmers and workers to acquire portable technical and managerial capabilities. The analysis integrates heterogeneous production technologies, knowledge diffusion, land opportunity costs, labor-market imperfections, product certification, logistics, food-market equilibrium, investment finance and ecological constraints. A partialequilibrium model derives a threshold under which domestic sales and spillovers outweigh displaced production and lower staple prices. Deterministic and stochastic counterfactuals illustrate why an export enclave may have little direct effect on local food availability, and why displaced farming capacity can reverse expected gains. Published evidence from Ghana, Zambia, Kenya, Malawi and Madagascar informs the mechanisms while revealing important limitations of extrapolation. The paper specifies safeguards, a matching institution, commercial contracts and a proposed field evaluation. Its central claim is conditional: international agricultural investment is developmentally valuable when it creates commercially durable production and transferable local capabilities without coercive land transfers, ecological degradation or persistent dependence on a single operator. The numerical experiments are synthetic and are not causal estimates or country forecasts.",
+    "keywords": [
+      "agricultural entrepreneurship",
+      "foreign direct investment",
+      "technology diffusion",
+      "food security",
+      "agricultural value chains",
+      "development economics",
+      "land governance"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "globalizing-agricultural-entrepreneurship.pdf",
+    "pages": 100,
+    "bytes": 1146706,
+    "year": 2026,
+    "number": 74
+  },
+  {
     "title": "Globalizing Public Education",
     "subtitle": "Human Capital, Equal Opportunity, and Economic Development",
     "theme": "Global Development",
@@ -518,6 +608,28 @@
     "number": 24
   },
   {
+    "title": "Mobilizing Global Capital",
+    "subtitle": "A New Financial Architecture for Developing Economies",
+    "theme": "Global Development",
+    "slug": "mobilizing-global-capital",
+    "abstract": "The international distribution of investable wealth is poorly aligned with the international distribution of opportunities for productive capital formation. The relevant scarcity in many developing economies is not simply a shortage of savings, but a shortage of legally enforceable, transparently priced, transferable claims on productive assets. This paper proposes a federated Global Development Exchange (GDX) through which firms, property-income vehicles, infrastructure projects, agricultural enterprises, and regulated resource concessions can issue securities under a common disclosure and supervisory architecture while retaining the jurisdiction of their host economies. It distinguishes primary issuance from secondary liquidity, financial mobilization from real additionality, and the ownership of income claims from sovereignty over underlying resources. The framework develops models of investment under financing frictions, screening, risk-sharing, currency exposure, governance, market microstructure, guarantee design, and welfare. Publicly reported evidence on foreign direct investment, enterprise financing gaps, external debt, infrastructure commitments, and regional exchange linkages motivates the proposal; none of these observations identifies the causal impact of the proposed institution. A reproducible synthetic experiment and sector-specific stress tests illustrate how participation, risk pricing, and welfare may change under alternative institutional configurations. The central result is conditional: capital-market integration can expand productive investment where enforceable rights, project preparation, credible safeguards, and real absorptive capacity jointly bind, but may instead amplify asset-price inflation, fiscal contingent liabilities, and capital flight when these conditions fail. The exchange is conceived as complementary to, rather than a replacement for, domestic markets, development banks, and public provision.",
+    "keywords": [
+      "development finance",
+      "equity issuance",
+      "capital allocation",
+      "market integration",
+      "infrastructure",
+      "financial additionality",
+      "political risk"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "mobilizing-global-capital.pdf",
+    "pages": 100,
+    "bytes": 1084363,
+    "year": 2026,
+    "number": 75
+  },
+  {
     "title": "Monetary Autonomy for Global Cities",
     "subtitle": "State-Contingent Purchasing Power and Urban Economic Stabilization",
     "theme": "Monetary Architecture",
@@ -574,6 +686,28 @@
     "number": 25
   },
   {
+    "title": "Organizing Healthcare Ecosystems for Developing Economies",
+    "subtitle": "Network Efficiency and Resource Allocation",
+    "theme": "Global Development",
+    "slug": "organizing-healthcare-ecosystems-for-developing-economies",
+    "abstract": "This paper develops an institutional and economic framework for organizing health-care ecosystems in developing economies, with particular attention to sub-Saharan Africa. Rather than equating health-system development with the replication of large hospitals, it models differentiated facilities as nodes in a multiplex network: geographically dispersed primary-care teams, district hospitals with essential emergency capability, and specialist hubs linked by patient transport, clinical information, supervision, procurement, and pooled financing. The central hypothesis is that reorganizing scarce capital and labor can increase effective coverage when gains from proximity, specialization, and coordination exceed their costs. A protected surgical purchasing and reinsurance layer, financed through domestic budgets and credible external commitments, is proposed to reduce catastrophic patient expenditure without assuming that surgical need is rare or fiscally negligible. The theoretical analysis integrates capacitated spatial allocation, task sharing, queueing, scale economies, household risk aversion, correlated claims risk, network resilience, and dynamic health capital. The empirical portion synthesizes published workforce and disease-burden estimates, randomized hypertension-care evidence from Ghana, surgical accessibility studies, and financialprotection research from Rwanda. A reproducible synthetic allocation exercise for 100,000 residents compares centralized, district-expansion, dense and sparse primary networks, redundant hubs, and weak links. Under its stipulated parameters, the dense network raises routine potential coverage from 25 to 100 percent relative to the centralized comparator, while increasing expenditure. Additional links and redundant facilities do not uniformly dominate less costly alternatives. A separate Monte Carlo experiment illustrates the effect of correlated surgical claims on reserves. These results are conditional model outputs, not national forecasts or causal estimates of the proposed system. A research and implementation agenda specifies safety constraints, data requirements, financing safeguards, and evaluation designs.",
+    "keywords": [
+      "health-care networks",
+      "primary care",
+      "surgical access",
+      "task sharing",
+      "spatial allocation",
+      "risk pooling",
+      "development economics"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "organizing-healthcare-ecosystems-for-developing-economies.pdf",
+    "pages": 100,
+    "bytes": 947869,
+    "year": 2026,
+    "number": 76
+  },
+  {
     "title": "Participation, Competition, and Commitment in Purpose-Bound Finance",
     "subtitle": "A Game-Theoretic Analysis of Sovereign Coordination and Corporate Coalitions",
     "theme": "Monetary Architecture",
@@ -586,6 +720,29 @@
     "bytes": 1265507,
     "year": "2026",
     "number": 26
+  },
+  {
+    "title": "Precision Monetary Policy",
+    "subtitle": "Differentiated Interest Rates and Economic Stability",
+    "theme": "Monetary Architecture",
+    "slug": "precision-monetary-policy",
+    "abstract": "This paper develops an architecture for precision monetary policy in which a common nominal policy rate is supplemented by a limited vector of financing wedges attached to verifiable economic uses. The motivation is the mismatch between a scalar instrument and sectorally heterogeneous shocks, financial frictions and productive capacities. The paper distinguishes the risk-free monetary anchor from differentiated credit-contract costs and identifies the institutional conditions necessary for positive assessments and negative refinancing concessions. A multi-sector New Keynesian dynamic stochastic general equilibrium framework with credit frictions is specified at the level of economic primitives; a separate forward-looking linear approximation is solved under finite-horizon commitment. An analytical nesting result establishes weak dominance of a larger admissible control set under a common quadratic loss; strict gains depend on the rank, cost and integrity of differential transmission. A Cournot banking game characterizes incomplete pass-through and cross-portfolio substitution, while a principal-agent model identifies the incentive-compatibility conditions for truthful classification. Empirical motivation draws on published cross-country research and evidence from targeted lending schemes, supplemented by an original descriptive calculation using US Federal Reserve industrial production and effective federal funds rate data for 2021–2025. Eight synthetic shock experiments, parameter perturbations and a stochastic mixture of shocks evaluate the conditional performance of optimized scalar and differentiated paths. These experiments are not estimated DSGE impulse responses, historical policy counterfactuals, or causal estimates of the proposed institution. The main policy implication is conditional: differentiated financing can improve stabilization when sectoral disturbances are distinguishable, financing wedges are enforceable, and gains exceed fiscal, informational and administrative costs. A limited, independently evaluated pilot is preferable to a comprehensive system of administered retail rates.",
+    "keywords": [
+      "monetary policy",
+      "sectoral heterogeneity",
+      "targeted refinancing",
+      "DSGE",
+      "bank competition",
+      "credit allocation",
+      "monetary transmission",
+      "financial stability"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "precision-monetary-policy.pdf",
+    "pages": 100,
+    "bytes": 1786912,
+    "year": 2026,
+    "number": 77
   },
   {
     "title": "Productivity-Linked Purpose-Bound Money and Sovereign Debt Sustainability",
@@ -798,6 +955,29 @@
     "number": 34
   },
   {
+    "title": "Retail Infrastructure, Purchasing Power, and Inclusive Economic Development",
+    "subtitle": "",
+    "theme": "Global Development",
+    "slug": "retail-infrastructure-purchasing-power-and-inclusive-economic-development",
+    "abstract": "This paper proposes an integrated development architecture in which modern retail, open digital marketplaces, all-weather roads, shared logistics, cold chains and supplier-development institutions jointly reduce the cost of essential consumption and enlarge the effective market available to domestic enterprises. The analytical framework distinguishes resource-cost reductions from price transmission, consumer welfare from nominal income, and gross job creation from net employment. It develops household-demand, spatial-access, facility-location, platform, heterogeneous-firm, labor, and public-finance models. Published evidence from Mexico, China, India and African food supply chains informs the design but does not establish the causal effect of the proposed package. Thirty-two numerical exhibits combine source-based descriptive arithmetic with transparent synthetic counterfactuals, including an illustrative 120district model. The model shows how supplier participation and labor displacement can determine whether improved access generates net employment gains. A phased international development compact, open-access governance, fair procurement and a prospective factorial evaluation are proposed. The core proposition is conditional: distribution infrastructure can raise real incomes and productive capacity when cost savings reach households, local producers can compete, and fiscal, labor, environmental and competition constraints are satisfied.",
+    "keywords": [
+      "retail infrastructure",
+      "real income",
+      "logistics",
+      "e-commerce",
+      "market access",
+      "SMEs",
+      "employment",
+      "development finance"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "retail-infrastructure-purchasing-power-and-inclusive-economic-development.pdf",
+    "pages": 100,
+    "bytes": 735861,
+    "year": 2026,
+    "number": 78
+  },
+  {
     "title": "Rethinking Microfinance",
     "subtitle": "Purpose-Bound Money, Microenterprise Development, and Social Welfare",
     "theme": "Welfare & Capabilities",
@@ -852,6 +1032,28 @@
     "bytes": 1329560,
     "year": 2026,
     "number": 63
+  },
+  {
+    "title": "Taxation by Participation",
+    "subtitle": "Fiscal Agency, Social Recognition, and the Political Economy of Tax Compliance",
+    "theme": "Political Economy & Ideas",
+    "slug": "taxation-by-participation",
+    "abstract": "The contemporary debate over inequality, shaped by Thomas Piketty’s analysis of capital accumulation and the concentration of private wealth, has renewed interest in progressive taxation of exceptionally affluent households. Less attention has been devoted to the behavioral architecture required to sustain substantial taxation in the presence of legal avoidance, political opposition, and heterogeneous social preferences. This paper develops Taxation by Participation, a fiscal mechanism in which compulsory liabilities remain legally enforceable while taxpayers receive bounded, consequential expenditure-direction rights and optional recognition of verified public contributions. An additional voluntary contribution layer allows payments beyond legal obligations without conferring tax credits, political access, or privileged treatment. Drawing on reference dependence, psychological reactance, autonomy, mental accounting, warm-glow giving, identity, reputational signaling, social norms, and legacy motivation, the analysis derives conditions under which the mechanisms may improve ordinary compliance, reduce the behavioral response to higher rates, or induce positive excess contributions. A strategic model of peer recognition illustrates the possibility of multiple participation equilibria; a discontinuous recognition schedule yields threshold bunching. The paper emphasizes formal but restrained peer receptions and a consent-based Hall of Civic Legacy as hypotheses about social recognition, not as purchases of official access. Evidence from the United States and European designation systems is combined with prior behavioral studies and transparent numerical exercises, with observed statistics separated from synthetic scenarios. Fiscal additionality, displacement of philanthropy, privacy, equality before the law, and unrestricted budget capacity constrain the design. The analysis does not infer that a fifty-percent or higher marginal rate is sustainable from existing experiments. It instead specifies the empirical conditions and research designs required to evaluate that proposition.",
+    "keywords": [
+      "inequality",
+      "progressive taxation",
+      "fiscal agency",
+      "tax morale",
+      "social recognition",
+      "voluntary fiscal contribution",
+      "behavioral public finance"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "taxation-by-participation.pdf",
+    "pages": 101,
+    "bytes": 1091559,
+    "year": 2026,
+    "number": 79
   },
   {
     "title": "The Computational Organization of Innovation",
@@ -978,5 +1180,27 @@
     "bytes": 1604594,
     "year": "2026",
     "number": 60
+  },
+  {
+    "title": "Unity in Diversity",
+    "subtitle": "A New Monetary and Fiscal Architecture for Europe",
+    "theme": "Fiscal & Financial Stability",
+    "slug": "unity-in-diversity",
+    "abstract": "This paper develops a counterfactual institutional architecture for Europe in which monetary autonomy is restored at the national level while fiscal integration is strengthened at the European level. It distinguishes the common market from a common currency and treats national economic diversity as a potential source of resilience rather than a deficiency to be eliminated. The proposed architecture combines independent monetary charters, a European treasury, automatic asymmetric-shock insurance, national fiscal responsibility, integrated supervision and interoperable payment infrastructure. A currency-basket accounting unit is optional, not a substitute for the shared economic institutions. A quadratic policy-assignment theorem relates the cost of a common monetary instrument to the dispersion of local ideal rates. A multi-country open-economy structural specification extends the analysis to import prices, exchange-rate risk, financial conditions and fiscal spillovers. Descriptive evidence from Eurostat covers twenty euro-area members and a six-country fiscal subset. A reproducible, illustrative linear-quadratic experiment evaluates four comparable regimes using 16,000 paired synthetic shocks. In the baseline, the fiscal-strengthened common currency generates mean model loss of 0.654, compared with 0.486 under national monetary autonomy and common fiscal insurance; the ranking reverses at sufficiently high assumed currency volatility. These are quadratic model units, not estimated welfare or GDP changes. The paper further examines sovereign debt, bank currency mismatch, reserve financing, contractual redenomination and treaty revision. It concludes that monetary discretion may improve stabilization under particular conditions, but currency restoration is not justified unless incremental gains over a fiscal-strengthened euro exceed recurring fragmentation and transition costs. The empirical analysis documents heterogeneity without claiming causal identification.",
+    "keywords": [
+      "monetary union",
+      "fiscal federalism",
+      "optimum currency areas",
+      "fiscal insurance",
+      "exchange rates",
+      "sovereign risk",
+      "European integration"
+    ],
+    "kind": "Research manuscript",
+    "pdf": "unity-in-diversity.pdf",
+    "pages": 100,
+    "bytes": 1215396,
+    "year": 2026,
+    "number": 80
   }
 ]

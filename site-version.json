@@ -1,46 +1,39 @@
 {
-  "release_id": "2026-11-30-r4",
-  "collection": "Donghyun Lee — Independent Research",
-  "total_papers": 70,
+  "release": "2026-11-30-80-minimal",
+  "total_papers": 80,
+  "previous_papers": 70,
   "new_papers": 10,
-  "research_question_counts": {
-    "Monetary Design & Inflation": 18,
-    "Persistent Inequality": 9,
-    "Institutions & Access": 18,
-    "Financial Resilience": 13,
-    "Market Guarantees & Innovation": 11,
-    "Democracy & Collective Choice": 1
-  },
   "new_paper_slugs": [
-    "beyond-circuit-breakers",
-    "microfoundations-of-systemic-market-restoration",
-    "systemic-market-restoration-in-interconnected-financial-markets",
-    "the-unification-of-public-finance",
-    "rebalancing-global-resource-markets",
-    "establishing-a-global-pension-system",
-    "higher-education-as-public-infrastructure",
-    "architectures-of-flourishing",
-    "globalizing-public-education",
-    "redesigning-welfare-through-markets"
+    "aesthetic-capital",
+    "beyond-buildings",
+    "countercyclical-credit-creation",
+    "globalizing-agricultural-entrepreneurship",
+    "mobilizing-global-capital",
+    "organizing-healthcare-ecosystems-for-developing-economies",
+    "precision-monetary-policy",
+    "retail-infrastructure-purchasing-power-and-inclusive-economic-development",
+    "taxation-by-participation",
+    "unity-in-diversity"
   ],
-  "new_pdf_sha256": {
-    "beyond-circuit-breakers.pdf": "ff0ac517851f7095966789017361770d38860f91cf8147fe5d386714fae212c9",
-    "microfoundations-of-systemic-market-restoration.pdf": "225991d3e800625d0c642e0b6977949af053aff6385fb9547379cbf4ad125164",
-    "systemic-market-restoration-in-interconnected-financial-markets.pdf": "2b2f6c0f229aeb4d6f0e419119217976734ba7fd6e89404aa299fb34da0ddc2d",
-    "the-unification-of-public-finance.pdf": "50504d9f82e73bc966bbe71f1b7d058016afd985da5fc30b94be0d080eb1c59a",
-    "rebalancing-global-resource-markets.pdf": "dc1f24a898420941c57d8b4869b3ac2015822e7018d3a51dbd4392dcf76a21f0",
-    "establishing-a-global-pension-system.pdf": "5ba01f36ec0a6851ccad139feebe0f0269fb60b04d83d3a59bc9532667494d68",
-    "higher-education-as-public-infrastructure.pdf": "1f89e6af881aa5272cb2b26f554a4583721f5e4f054344cb8c9255e69ea9f367",
-    "architectures-of-flourishing.pdf": "67794719a5790c94376f335a529b14f1760bbc65244d7400315e9561e426ab29",
-    "globalizing-public-education.pdf": "5488be29cb1a4f16885fc5db9e29a03468cf085d7607eb8ade35f33770d2d3a3",
-    "redesigning-welfare-through-markets.pdf": "8d4a9ce780d8ace92886bb2356a552ccace07d13ffc143236d330020fab44094"
+  "research_question_counts": {
+    "monetary-inflation": 18,
+    "persistent-inequality": 9,
+    "institutional-access": 24,
+    "financial-resilience": 16,
+    "innovation-guarantees": 11,
+    "collective-choice": 2
   },
-  "publication_note": "This manifest identifies files in the release. It is not confirmation that GitHub Pages has deployed them.",
-  "revised_pdf": {
-    "slug": "globalizing-public-education",
-    "path": "pdfs/globalizing-public-education.pdf",
-    "revision_date": "2026-11-30",
-    "sha256": "5488be29cb1a4f16885fc5db9e29a03468cf085d7607eb8ade35f33770d2d3a3",
-    "pages": 99
+  "note": "Existing homepage New to the archive and Three threads sections retained without changes.",
+  "new_pdf_sha256": {
+    "aesthetic-capital.pdf": "9330cad9531ebe18bb312b80e3b105b18d58fa6f12ecdba9da2618abd1949864",
+    "beyond-buildings.pdf": "6b56267305f883b64d0544316f573912aa37a7162ad6b2cd59125e1251ab7d86",
+    "countercyclical-credit-creation.pdf": "3d4d75d50cb913830cd22982ded058dc3fa60fc196f9efd4e88d3ac29326c149",
+    "globalizing-agricultural-entrepreneurship.pdf": "4940d1ebccf9b764b20d31ac8aed0bf319aa92bf43f55c8c99182a3c23916044",
+    "mobilizing-global-capital.pdf": "e4b20ffbe19068d2ab1ff8fe05f23bbe33beaf2f18c1e2ce5fa14f859becb181",
+    "organizing-healthcare-ecosystems-for-developing-economies.pdf": "6df61ccf90aadacd4c7fead1e5804cf5e1f770119c253cf56c1689a097e8ff98",
+    "precision-monetary-policy.pdf": "ab939b54a3438380bf362781586d12ff89552ad26070bf6fa5223d1a862e04b3",
+    "retail-infrastructure-purchasing-power-and-inclusive-economic-development.pdf": "bfe2eb91d53df43eff9bce8f142fdc10348c47d3c3009660fe14b6a3c06da94b",
+    "taxation-by-participation.pdf": "7b0be0a77a250f06245e6a8047ea563b869a3929459f0fb1d96aa4f7e702500e",
+    "unity-in-diversity.pdf": "6189648c7a55255b0b479263f40a8a0d062c642bf9b39d1ba55a5a682dad8e97"
   }
 }
