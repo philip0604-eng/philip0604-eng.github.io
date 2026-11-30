@@ -1,5 +1,5 @@
 {
-  "release": "2026-11-30-80-minimal",
+  "release": "2026-11-30-80-papers-12-threads-integrated-r1",
   "total_papers": 80,
   "previous_papers": 70,
   "new_papers": 10,
@@ -23,7 +23,7 @@
     "innovation-guarantees": 11,
     "collective-choice": 2
   },
-  "note": "Existing homepage New to the archive and Three threads sections retained without changes.",
+  "note": "Integrated release: ten additional papers (70 to 80) and 12 reading threads, including all three original cards. Unchanged site styling and research classification.",
   "new_pdf_sha256": {
     "aesthetic-capital.pdf": "9330cad9531ebe18bb312b80e3b105b18d58fa6f12ecdba9da2618abd1949864",
     "beyond-buildings.pdf": "6b56267305f883b64d0544316f573912aa37a7162ad6b2cd59125e1251ab7d86",
@@ -35,5 +35,7 @@
     "retail-infrastructure-purchasing-power-and-inclusive-economic-development.pdf": "bfe2eb91d53df43eff9bce8f142fdc10348c47d3c3009660fe14b6a3c06da94b",
     "taxation-by-participation.pdf": "7b0be0a77a250f06245e6a8047ea563b869a3929459f0fb1d96aa4f7e702500e",
     "unity-in-diversity.pdf": "6189648c7a55255b0b479263f40a8a0d062c642bf9b39d1ba55a5a682dad8e97"
-  }
+  },
+  "reading_threads": 12,
+  "original_threads_preserved": 3
 }

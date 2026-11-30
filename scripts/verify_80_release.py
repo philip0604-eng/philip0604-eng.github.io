@@ -24,7 +24,9 @@ home=(root/'index.html').read_text(encoding='utf8')
 listing=(root/'research/index.html').read_text(encoding='utf8')
 assert re.search(r'class="hero-stats".*?<strong>80</strong>',home,re.S),'Homepage count incorrect'
 assert len(re.findall(r'class="addition-entry"',home))==10,'The original ten recent paper cards must remain'
-assert 'Three threads, ten new papers' in home,'Original three threads missing'
+assert 'Twelve threads across the archive' in home, 'Twelve threads heading missing'
+assert len(re.findall(r'class="addition-pathway"', home))==12, 'Exactly 12 reading threads required'
+assert all(t in home for t in ['From a market pause to a clearing mechanism', 'Educational and cultural infrastructure', 'Welfare through prices and participation']), 'The original three threads must be retained'
 assert len(re.findall(r'class="paper-card"',listing))==80,'Research library must have 80 cards'
 for item in new:
  assert f'../papers/{item["slug"]}.html' in listing, 'Missing new catalog link'
