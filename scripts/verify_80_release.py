@@ -56,7 +56,7 @@ class ArchiveParser(HTMLParser):
   # Group state ends at a new section or after the end of archive block; handled by parsing both headings.
 
 txt=(root/'index.html').read_text(encoding='utf8')
-assert 'Three threads, ten new papers' in txt and 'Twelve highlighted threads from the archive' in txt
+assert 'Three threads, ten new papers' in txt and 'Twelve highlighted threads' in txt
 assert re.search(r'class="hero-stats".*?<strong>80</strong>',txt,re.S)
 from bs4 import BeautifulSoup
 s=BeautifulSoup(txt,'html.parser')
@@ -66,7 +66,9 @@ recent_links=[x['href'] for x in block.select('.additions-grid > a.addition-entr
 expected_recent=['papers/'+p['slug']+'.html' for p in new]
 assert recent_links==expected_recent,(recent_links,expected_recent)
 newbox=block.select_one('.addition-pathways[aria-labelledby="new-reading-threads-heading"]')
-archivebox=block.select_one('.addition-pathways[aria-labelledby="archive-highlights-heading"]')
+archive_section=s.select_one('section#from-the-archive')
+assert archive_section and archive_section.parent==block.parent and not block.select_one('[aria-labelledby="archive-highlights-heading"]')
+archivebox=archive_section.select_one('.addition-pathways[aria-labelledby="archive-highlights-heading"]')
 assert newbox and archivebox
 newcards=newbox.select('article.addition-pathway')
 oldcards=archivebox.select('article.addition-pathway')

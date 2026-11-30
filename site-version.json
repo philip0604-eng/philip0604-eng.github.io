@@ -1,5 +1,5 @@
 {
-  "release": "2026-11-30-80-papers-recent10-3-new-threads-12-archive-highlights-r2",
+  "release": "2026-11-30-r3-recent10-new3-independent-older12",
   "total_papers": 80,
   "previous_papers": 70,
   "new_papers": 10,
@@ -23,7 +23,7 @@
     "innovation-guarantees": 11,
     "collective-choice": 2
   },
-  "note": "Recent ten are exclusively manuscripts 71-80, grouped into three new-paper threads; twelve separate archive highlights use only manuscripts 1-70. Original site design and six-way classifications preserved.",
+  "note": "Independent From the archive section: 12 older-only threads are outside recent additions. New to the archive and three new threads exclusively feature manuscripts 71–80.",
   "new_pdf_sha256": {
     "aesthetic-capital.pdf": "9330cad9531ebe18bb312b80e3b105b18d58fa6f12ecdba9da2618abd1949864",
     "beyond-buildings.pdf": "6b56267305f883b64d0544316f573912aa37a7162ad6b2cd59125e1251ab7d86",
