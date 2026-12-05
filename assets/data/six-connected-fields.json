@@ -1,20 +1,20 @@
 {
-  "release": "2026-12-01-six-connected-fields-final-r10",
+  "release": "2026-12-06-six-research-series-110-r11",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 80,
-  "unique_papers": 80,
+  "total_papers": 110,
+  "unique_papers": 110,
   "field_counts": {
-    "Monetary Architecture": 20,
+    "Monetary Architecture": 30,
     "Global Development": 19,
     "Inequality": 14,
-    "Fiscal & Financial Stability": 15,
-    "Innovation": 9,
-    "Political Economy": 3
+    "Fiscal & Financial Stability": 25,
+    "Innovation": 14,
+    "Political Economy": 8
   },
   "fields": [
     {
       "field": "Monetary Architecture",
-      "count": 20,
+      "count": 30,
       "description": "Purpose-bound money, monetary institutions, inflation, and the architecture of economic coordination.",
       "papers": [
         {
@@ -116,6 +116,56 @@
           "order": 20,
           "slug": "supply-before-spending",
           "title": "Supply Before Spending"
+        },
+        {
+          "order": 21,
+          "slug": "monetary-architecture-and-labor-allocation",
+          "title": "Monetary Architecture and Labor Allocation"
+        },
+        {
+          "order": 22,
+          "slug": "monetary-design-and-market-competition",
+          "title": "Monetary Design and Market Competition"
+        },
+        {
+          "order": 23,
+          "slug": "optimal-monetary-issuance",
+          "title": "Optimal Monetary Issuance"
+        },
+        {
+          "order": 24,
+          "slug": "the-behavioral-economics-of-money",
+          "title": "The Behavioral Economics of Money"
+        },
+        {
+          "order": 25,
+          "slug": "the-transition-to-a-programmable-monetary-economy",
+          "title": "The Transition to a Programmable Monetary Economy"
+        },
+        {
+          "order": 26,
+          "slug": "monetary-policy-and-the-allocation-of-capital",
+          "title": "Monetary Policy and the Allocation of Capital"
+        },
+        {
+          "order": 27,
+          "slug": "monetary-policy-beyond-banking",
+          "title": "Monetary Policy Beyond Banking"
+        },
+        {
+          "order": 28,
+          "slug": "the-distributional-architecture-of-monetary-policy",
+          "title": "The Distributional Architecture of Monetary Policy"
+        },
+        {
+          "order": 29,
+          "slug": "the-informational-foundations-of-monetary-policy",
+          "title": "The Informational Foundations of Monetary Policy"
+        },
+        {
+          "order": 30,
+          "slug": "the-temporal-architecture-of-monetary-policy",
+          "title": "The Temporal Architecture of Monetary Policy"
         }
       ]
     },
@@ -300,7 +350,7 @@
     },
     {
       "field": "Fiscal & Financial Stability",
-      "count": 15,
+      "count": 25,
       "description": "Sovereign finance, banking resilience, credit markets, and systemic stabilization.",
       "papers": [
         {
@@ -377,12 +427,62 @@
           "order": 15,
           "slug": "mechanism-design-for-countering-stagflation",
           "title": "Mechanism Design for Countering Stagflation"
+        },
+        {
+          "order": 16,
+          "slug": "inflation-and-the-dynamics-of-real-purchasing-power",
+          "title": "Inflation and the Dynamics of Real Purchasing Power"
+        },
+        {
+          "order": 17,
+          "slug": "the-architecture-of-sovereign-fiscal-resilience",
+          "title": "The Architecture of Sovereign Fiscal Resilience"
+        },
+        {
+          "order": 18,
+          "slug": "the-international-allocation-of-monetary-issuance-rights",
+          "title": "The International Allocation of Monetary Issuance Rights"
+        },
+        {
+          "order": 19,
+          "slug": "the-political-economy-of-sovereign-debt-resets",
+          "title": "The Political Economy of Sovereign Debt Resets"
+        },
+        {
+          "order": 20,
+          "slug": "the-economics-of-sovereign-debt-redemption",
+          "title": "The Economics of Sovereign Debt Redemption"
+        },
+        {
+          "order": 21,
+          "slug": "beyond-the-lender-of-last-resort",
+          "title": "Beyond the Lender of Last Resort"
+        },
+        {
+          "order": 22,
+          "slug": "the-economics-of-systemic-financial-contagion",
+          "title": "The Economics of Systemic Financial Contagion"
+        },
+        {
+          "order": 23,
+          "slug": "the-economics-of-public-equity-intervention",
+          "title": "The Economics of Public Equity Intervention"
+        },
+        {
+          "order": 24,
+          "slug": "the-incentive-architecture-of-financial-rescues",
+          "title": "The Incentive Architecture of Financial Rescues"
+        },
+        {
+          "order": 25,
+          "slug": "the-monetary-architecture-of-public-ownership",
+          "title": "The Monetary Architecture of Public Ownership"
         }
       ]
     },
     {
       "field": "Innovation",
-      "count": 9,
+      "count": 14,
       "description": "Technology, market design, industrial coordination, and new forms of productive investment.",
       "papers": [
         {
@@ -429,12 +529,37 @@
           "order": 9,
           "slug": "monetary-autonomy-for-global-cities",
           "title": "Monetary Autonomy for Global Cities"
+        },
+        {
+          "order": 10,
+          "slug": "the-ai-portal-economy",
+          "title": "The AI Portal Economy"
+        },
+        {
+          "order": 11,
+          "slug": "the-global-subscription-economy",
+          "title": "The Global Subscription Economy"
+        },
+        {
+          "order": 12,
+          "slug": "the-ai-software-economy",
+          "title": "The AI Software Economy"
+        },
+        {
+          "order": 13,
+          "slug": "the-ai-finance-economy",
+          "title": "The AI Finance Economy"
+        },
+        {
+          "order": 14,
+          "slug": "the-ai-enterprise-economy",
+          "title": "The AI Enterprise Economy"
         }
       ]
     },
     {
       "field": "Political Economy",
-      "count": 3,
+      "count": 8,
       "description": "Political institutions, collective choice, taxation, and the social purpose of economic systems.",
       "papers": [
         {
@@ -451,6 +576,31 @@
           "order": 3,
           "slug": "the-economics-of-preference-diversity",
           "title": "The Economics of Preference Diversity"
+        },
+        {
+          "order": 4,
+          "slug": "the-expansive-self",
+          "title": "The Expansive Self"
+        },
+        {
+          "order": 5,
+          "slug": "the-economics-of-empathy",
+          "title": "The Economics of Empathy"
+        },
+        {
+          "order": 6,
+          "slug": "the-economics-of-human-purpose",
+          "title": "The Economics of Human Purpose"
+        },
+        {
+          "order": 7,
+          "slug": "the-evolution-of-human-cooperation",
+          "title": "The Evolution of Human Cooperation"
+        },
+        {
+          "order": 8,
+          "slug": "institutionalizing-human-goodness",
+          "title": "Institutionalizing Human Goodness"
         }
       ]
     }

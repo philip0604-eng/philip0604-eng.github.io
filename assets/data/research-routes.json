@@ -1,0 +1,594 @@
+{
+  "monetary-architecture": {
+    "label": "Monetary Architecture",
+    "title": "How does monetary architecture change economic outcomes?",
+    "intro": "This research field currently contains 30 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "papers": [
+      [
+        "a-dynamic-general-equilibrium-theory-of-purpose-bound-money",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a dynamic general-equilibrium research program for purpose-bound money (PoC), an enforceable and restricted purchasing…"
+      ],
+      [
+        "an-analysis-of-demand-and-supply-under-purpose-bound-money",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a demand-and-supply framework for purpose-bound money, defined as a capped purchasing entitlement tied to eligible…"
+      ],
+      [
+        "beyond-interest-rates",
+        "SELECTED MANUSCRIPT",
+        "Macroeconomic policy confronts a problem of assignment: an instrument that influences several outcomes at once cannot generally deliver…"
+      ],
+      [
+        "designing-money",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a new monetary framework in which allocation is embedded directly into the structure of money. In standard macroeconomic…"
+      ],
+      [
+        "designing-an-ai-enabled-global-central-bank",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of a Global Central Bank (GCB) that coordinates purpose-bound service finance through common international…"
+      ],
+      [
+        "empirical-foundations-of-a-purpose-bound-economy",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a disciplined empirical foundation for a broader research program in purposebound finance, universal meal rights,…"
+      ],
+      [
+        "fungibility-not-quantity",
+        "SELECTED MANUSCRIPT",
+        "Does monetary expansion necessarily generate inflation? Standard monetary theory—ranging from the Quantity Theory to modern DSGE…"
+      ],
+      [
+        "liquidity-segmentation-and-welfare-resilience",
+        "SELECTED MANUSCRIPT",
+        "This paper studies whether contingent restrictions on the use and conversion of public transfer claims can improve insurance against…"
+      ],
+      [
+        "market-design-for-a-federated-purpose-bound-monetary-system",
+        "SELECTED MANUSCRIPT",
+        "This paper studies the implementation of a federated system of purpose oriented currencies in which a limited mandate Global Central Bank,…"
+      ],
+      [
+        "monetary-design-and-inflation",
+        "SELECTED MANUSCRIPT",
+        "The price consequences of monetary expansion depend on the expenditure opportunities created by issuance and the capacity of the economy to meet…"
+      ],
+      [
+        "optimal-price-stabilization-with-purpose-bound-money",
+        "SELECTED MANUSCRIPT",
+        "This paper investigates whether a restricted purchasing claim, combined with credible prospective demand commitments and a transparent, bounded…"
+      ],
+      [
+        "participation-competition-and-commitment-in-purpose-bound-finance",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a game-theoretic theory of purpose-bound finance in which sovereign governments, a proposed Global Central Bank (GCB),…"
+      ],
+      [
+        "programmable-liquidity-and-recursive-welfare-stabilization",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theoretical framework for purpose-bound monetary systems in which liquidity is no longer treated as fully fungible, but…"
+      ],
+      [
+        "purpose-bound-transfers-idle-capacity-and-inflation",
+        "SELECTED MANUSCRIPT",
+        "This paper examines whether restricting public transfers to specified essential services can expand effective access without imposing an…"
+      ],
+      [
+        "protocol-humanism",
+        "SELECTED MANUSCRIPT",
+        "This book examines how foundational human guarantees might be embedded in the protocols of economic coordination. Its institutional vision…"
+      ],
+      [
+        "recursive-coordination-capitalism",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theoretical framework for understanding purpose-bound money (PBM) as a programmable coordination architecture for AI-scale…"
+      ],
+      [
+        "redesigning-shareholder-capitalism",
+        "SELECTED MANUSCRIPT",
+        "The paper develops a conditional theory of purpose-oriented capital allocation within a shareholder-based market economy. Conventional markets…"
+      ],
+      [
+        "reframing-global-fiscal-architecture",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes a comprehensive redesign of global public finance through the construction of a programmable and supranational fiscal…"
+      ],
+      [
+        "reprogramming-capitalism",
+        "SELECTED MANUSCRIPT",
+        "This study develops a theoretical framework for layered monetary systems operating through Purpose-Bound Currency (PoC) architectures. It argues…"
+      ],
+      [
+        "supply-before-spending",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of supply-first demand commitments: an institutional arrangement in which future purchasing power is credibly…"
+      ],
+      [
+        "monetary-architecture-and-labor-allocation",
+        "SELECTED MANUSCRIPT",
+        "Tracks how sector-specific purchasing power changes occupations, wage incidence, skill formation and worker mobility."
+      ],
+      [
+        "monetary-design-and-market-competition",
+        "SELECTED MANUSCRIPT",
+        "Explains merchant acceptance, firm entry, market power, product quality and access under restricted payment systems."
+      ],
+      [
+        "optimal-monetary-issuance",
+        "SELECTED MANUSCRIPT",
+        "Derives issuance principles from real capacity, network bottlenecks, uncertainty and public obligations."
+      ],
+      [
+        "the-behavioral-economics-of-money",
+        "SELECTED MANUSCRIPT",
+        "Examines mental accounts, attention, commitment and household control over restricted claims."
+      ],
+      [
+        "the-transition-to-a-programmable-monetary-economy",
+        "SELECTED MANUSCRIPT",
+        "Studies adoption incentives, compatibility, verification and risk during monetary-system transitions."
+      ],
+      [
+        "monetary-policy-and-the-allocation-of-capital",
+        "SELECTED MANUSCRIPT",
+        "Distinguishes productive investment from the valuation and transfer of existing assets."
+      ],
+      [
+        "monetary-policy-beyond-banking",
+        "SELECTED MANUSCRIPT",
+        "Studies credit substitution, shadow banking and monetary transmission across financial intermediaries."
+      ],
+      [
+        "the-distributional-architecture-of-monetary-policy",
+        "SELECTED MANUSCRIPT",
+        "Traces heterogeneous household balance-sheet exposures and distributional effects of policy."
+      ],
+      [
+        "the-informational-foundations-of-monetary-policy",
+        "SELECTED MANUSCRIPT",
+        "Analyzes when more precise data and signals are worth the cost of gathering and using them."
+      ],
+      [
+        "the-temporal-architecture-of-monetary-policy",
+        "SELECTED MANUSCRIPT",
+        "Examines delayed effects arising from contractual maturities, repricing and refinancing."
+      ]
+    ]
+  },
+  "global-development": {
+    "label": "Global Development",
+    "title": "What expands opportunity in developing economies?",
+    "intro": "This research field currently contains 19 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "papers": [
+      [
+        "access-over-output",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes a fundamental reorientation of development economics: in the contemporary global economy, the binding constraint on welfare…"
+      ],
+      [
+        "aesthetic-capital",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes a development framework in which the shared architectural qualities of a city constitute a durable and collectively…"
+      ],
+      [
+        "architectures-of-flourishing",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a welfare-economic framework for a global network of publicly accessible cultural and educational campuses, combining…"
+      ],
+      [
+        "beyond-buildings",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a public-economics framework for expanding access to recreation, civic interaction, and community life through distributed…"
+      ],
+      [
+        "ending-hunger-through-market-design",
+        "SELECTED MANUSCRIPT",
+        "Hunger persists despite unprecedented levels of global food production. In many modern economies, food insecurity is increasingly a problem of…"
+      ],
+      [
+        "embassies-of-welfare",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a comprehensive theoretical and institutional framework for what we term Embassies of Welfare (EoWs)—semi-sovereign,…"
+      ],
+      [
+        "globalizing-scientific-opportunity",
+        "SELECTED MANUSCRIPT",
+        "The international distribution of scientific capability is neither a neutral consequence of comparative advantage nor an immutable constraint on…"
+      ],
+      [
+        "globalizing-agricultural-entrepreneurship",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional and economic framework for transferring agricultural entrepreneurship across borders as a mechanism of…"
+      ],
+      [
+        "globalizing-public-education",
+        "SELECTED MANUSCRIPT",
+        "The international distribution of educational opportunity is governed not only by household income and national school budgets but also by the…"
+      ],
+      [
+        "land-power-and-access",
+        "SELECTED MANUSCRIPT",
+        "This paper develops and quantitatively disciplines a development strategy in which African countries monetize land-intensive renewable…"
+      ],
+      [
+        "mobilizing-global-capital",
+        "SELECTED MANUSCRIPT",
+        "The international distribution of investable wealth is poorly aligned with the international distribution of opportunities for productive…"
+      ],
+      [
+        "organizing-healthcare-ecosystems-for-developing-economies",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional and economic framework for organizing health-care ecosystems in developing economies, with particular…"
+      ],
+      [
+        "public-spaces-as-catalysts-for-economic-development",
+        "SELECTED MANUSCRIPT",
+        "Can a high-quality public realm be an input into economic development rather than merely a consequence of it? This paper develops a framework…"
+      ],
+      [
+        "rail-networks-inequality-and-economic-development",
+        "SELECTED MANUSCRIPT",
+        "This paper examines whether publicly accessible railway networks can weaken the dependence of economic opportunity on private wealth. The…"
+      ],
+      [
+        "retail-infrastructure-purchasing-power-and-inclusive-economic-development",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes an integrated development architecture in which modern retail, open digital marketplaces, all-weather roads, shared…"
+      ],
+      [
+        "rethinking-microfinance",
+        "SELECTED MANUSCRIPT",
+        "The economic case for microenterprise development is commonly judged by producer earnings, enterprise survival, productivity, and the extent to…"
+      ],
+      [
+        "financing-universal-basic-income-through-global-sovereign-debt-markets",
+        "SELECTED MANUSCRIPT",
+        "Can developing economies turn the demand for reserve-currency sovereign debt into a new and durable source of unconditional household income?…"
+      ],
+      [
+        "purpose-bound-finance-for-global-crises",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of purpose-bound finance for risks that cross borders, propagate through production networks, and overwhelm…"
+      ],
+      [
+        "towards-a-global-public-library-network",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a framework for a Global Public Library Network (GPLN) designed to reduce barriers to knowledge acquisition and support…"
+      ]
+    ]
+  },
+  "inequality": {
+    "label": "Inequality",
+    "title": "How can structural inequality be reduced?",
+    "intro": "This research field currently contains 14 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "papers": [
+      [
+        "beyond-universal-basic-income-can-purpose-bound-transfers-deliver-more-welfare-with-less-inflation",
+        "SELECTED MANUSCRIPT",
+        "Universal basic income (UBI) and purpose-bound money (PoC) are often compared as alternative instruments for redistributing purchasing power.…"
+      ],
+      [
+        "breaking-the-cycle-of-inequality",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of inequality as a dynamic system of mutually reinforcing economic disadvantages rather than as a scalar…"
+      ],
+      [
+        "democratizing-international-travel",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a voluntary procurement architecture for expanding international air travel through the aggregation of dispersed household…"
+      ],
+      [
+        "designing-dignity",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory and institutional proposal for affordable, high-quality residential living through an international design and…"
+      ],
+      [
+        "establishing-a-global-pension-system",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional framework for establishing a global pension system that pools retirement finance across countries, assesses…"
+      ],
+      [
+        "from-coercion-to-design",
+        "SELECTED MANUSCRIPT",
+        "This paper reexamines labor supply and welfare through the lens of subsistence constraints and develops a theory of economic transitions when…"
+      ],
+      [
+        "from-credentials-to-competence",
+        "SELECTED MANUSCRIPT",
+        "Professional employment is often allocated through educational pipelines in which access to advanced instruction, assessment, social networks,…"
+      ],
+      [
+        "from-redistribution-to-design",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes a structural alternative to redistribution by redefining the initial conditions of economic participation. In standard…"
+      ],
+      [
+        "globalizing-access-to-homeownership",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an international institutional architecture for expanding access to owner-occupied housing through contingent collateral…"
+      ],
+      [
+        "higher-education-as-public-infrastructure",
+        "SELECTED MANUSCRIPT",
+        "This study develops a framework for treating higher education as distributed public infrastructure rather than primarily as a mechanism for…"
+      ],
+      [
+        "invisible-welfare",
+        "SELECTED MANUSCRIPT",
+        "Welfare institutions often require people to reveal their poverty in order to obtain relief from it. This paper develops a privacy-preserving,…"
+      ],
+      [
+        "mechanisms-of-inequality",
+        "SELECTED MANUSCRIPT",
+        "Economic inequality has proven stubbornly resistant to institutional remedies. This paper argues that its persistence reflects not institutional…"
+      ],
+      [
+        "optimal-inequality",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a framework for evaluating inequality as a design constraint on economic allocation rather than as a single observed…"
+      ],
+      [
+        "redesigning-welfare-through-markets",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a market-mediated architecture for redistributive pricing in which firms voluntarily offer eligibility-conditioned discounts…"
+      ]
+    ]
+  },
+  "fiscal-financial-stability": {
+    "label": "Fiscal & Financial Stability",
+    "title": "What strengthens fiscal and financial resilience?",
+    "intro": "This research field currently contains 25 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "papers": [
+      [
+        "a-new-architecture-for-financial-stability",
+        "SELECTED MANUSCRIPT",
+        "Financial crises are often amplified by the interaction of deteriorating collateral values, impaired operating cash flows, creditor withdrawals,…"
+      ],
+      [
+        "beyond-circuit-breakers",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of systemic market restoration (SMR), an asymmetric market-design mechanism intended to mitigate severe,…"
+      ],
+      [
+        "countercyclical-credit-creation",
+        "SELECTED MANUSCRIPT",
+        "Credit expansion and financial instability are often treated as opposing forces during booms. This paper examines conditions under which a…"
+      ],
+      [
+        "from-fragility-to-design",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes a purpose-oriented monetary architecture that eliminates financial fragility at its structural source. In standard…"
+      ],
+      [
+        "from-triffin-to-a-global-reserve-currency",
+        "SELECTED MANUSCRIPT",
+        "International reserve demand is global, while the institutions supporting reserve assets remain predominantly national. This paper develops a…"
+      ],
+      [
+        "global-sovereign-debt-resets-and-fiscal-resilience",
+        "SELECTED MANUSCRIPT",
+        "This paper evaluates a treaty-based, exceptional international sovereign debt reset in which eligible creditor claims are redeemed in their…"
+      ],
+      [
+        "microfoundations-of-systemic-market-restoration",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a microeconomic foundation for systemic market restoration (SMR), a proposal for a preannounced, asymmetric reopening…"
+      ],
+      [
+        "precision-monetary-policy",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an architecture for precision monetary policy in which a common nominal policy rate is supplemented by a limited vector of…"
+      ],
+      [
+        "productivity-linked-purpose-bound-money-and-sovereign-debt-sustainability",
+        "SELECTED MANUSCRIPT",
+        "This paper examines whether productivity- and capacity-conditioned purpose-bound monetary claims (PoC) can displace verifiable portions of…"
+      ],
+      [
+        "rebalancing-global-resource-markets",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional framework for collective negotiation in international resource markets. Rather than organizing states…"
+      ],
+      [
+        "systemic-market-restoration-in-interconnected-financial-markets",
+        "SELECTED MANUSCRIPT",
+        "This study develops a network theory of systemic market restoration (SMR), a preannounced asymmetric reopening procedure for extraordinary…"
+      ],
+      [
+        "the-global-credit-archive",
+        "SELECTED MANUSCRIPT",
+        "The institutional architecture of modern credit markets makes a distinction between the failure of a financial intermediary and the preservation…"
+      ],
+      [
+        "the-unification-of-public-finance",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional and economic theory of the unification of public finance in a world characterized by integrated production,…"
+      ],
+      [
+        "unity-in-diversity",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a counterfactual institutional architecture for Europe in which monetary autonomy is restored at the national level while…"
+      ],
+      [
+        "mechanism-design-for-countering-stagflation",
+        "SELECTED MANUSCRIPT",
+        "This paper reinterprets stagflation as a problem of inefficient allocation under input scarcity rather than a conventional aggregate…"
+      ],
+      [
+        "inflation-and-the-dynamics-of-real-purchasing-power",
+        "SELECTED MANUSCRIPT",
+        "Evaluates inflation alongside real wages, output capacity and heterogeneous household consumption."
+      ],
+      [
+        "the-architecture-of-sovereign-fiscal-resilience",
+        "SELECTED MANUSCRIPT",
+        "Designs sovereign stabilization buffers, withdrawal rules and contingent public financing rights."
+      ],
+      [
+        "the-international-allocation-of-monetary-issuance-rights",
+        "SELECTED MANUSCRIPT",
+        "Separates equal membership rights from feasible issuance and international settlement capacities."
+      ],
+      [
+        "the-political-economy-of-sovereign-debt-resets",
+        "SELECTED MANUSCRIPT",
+        "Analyzes moral hazard, strategic borrowing and creditor coordination around exceptional support."
+      ],
+      [
+        "the-economics-of-sovereign-debt-redemption",
+        "SELECTED MANUSCRIPT",
+        "Examines bond-to-money conversions, interest-rate costs, collateral scarcity and real fiscal savings."
+      ],
+      [
+        "beyond-the-lender-of-last-resort",
+        "SELECTED MANUSCRIPT",
+        "Proposes state-contingent recapitalization alongside lending and resolution for systemic crises."
+      ],
+      [
+        "the-economics-of-systemic-financial-contagion",
+        "SELECTED MANUSCRIPT",
+        "Models financial contagion and the network-aware allocation of scarce public capital."
+      ],
+      [
+        "the-economics-of-public-equity-intervention",
+        "SELECTED MANUSCRIPT",
+        "Studies government acquisition pricing, recapitalization portfolios and eventual divestment."
+      ],
+      [
+        "the-incentive-architecture-of-financial-rescues",
+        "SELECTED MANUSCRIPT",
+        "Connects rescue credibility, ownership dilution and strategic risk-taking by banks."
+      ],
+      [
+        "the-monetary-architecture-of-public-ownership",
+        "SELECTED MANUSCRIPT",
+        "Separates the public ownership decision from the money-creation and fiscal-financing decisions."
+      ]
+    ]
+  },
+  "innovation": {
+    "label": "Innovation",
+    "title": "How can institutions accelerate innovation?",
+    "intro": "This research field currently contains 14 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "papers": [
+      [
+        "market-design-for-shared-ai-infrastructure",
+        "SELECTED MANUSCRIPT",
+        "This paper studies when a neutral federation of heterogeneous AI computing assets can improve welfare relative to proprietary infrastructure and…"
+      ],
+      [
+        "programmable-demand-and-innovation-investment",
+        "SELECTED MANUSCRIPT",
+        "This paper extends the theory of advance market commitments to downstream investment in artificial-intelligence-enabled services. A purchasing…"
+      ],
+      [
+        "reorganizing-the-national-economy",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a general theory of the National Industrial Federation (NIF): an institutional architecture that preserves private…"
+      ],
+      [
+        "scaling-solidarity",
+        "SELECTED MANUSCRIPT",
+        "Purpose-bound purchasing power can connect households, service providers, investors, and governments through a common institutional…"
+      ],
+      [
+        "the-computational-organization-of-innovation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a Schumpeterian framework for innovation governance under AI-scale economies characterized by extreme technological scale,…"
+      ],
+      [
+        "the-economics-of-aesthetic-experience",
+        "SELECTED MANUSCRIPT",
+        "Access to aesthetic experience is shaped jointly by income, information, geography, scarce capacity, and the institutions through which…"
+      ],
+      [
+        "the-informational-transformation-of-capitalism",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes a theoretical framework for redesigning capital markets under conditions of increasingly recursive informational capitalism.…"
+      ],
+      [
+        "transforming-climate-agreements",
+        "SELECTED MANUSCRIPT",
+        "The central impediment to global environmental innovation is not merely the absence of a sufficiently high price on pollution. It is the…"
+      ],
+      [
+        "monetary-autonomy-for-global-cities",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a capacity-first architecture for limited urban stabilization within a common currency. National-money payments retain their…"
+      ],
+      [
+        "the-ai-portal-economy",
+        "SELECTED MANUSCRIPT",
+        "A curated AI-native portal combining discovery, advertising, subscription tiers and transaction intermediation."
+      ],
+      [
+        "the-global-subscription-economy",
+        "SELECTED MANUSCRIPT",
+        "A multilingual licensed-content subscription business across journalism, performing arts and sports."
+      ],
+      [
+        "the-ai-software-economy",
+        "SELECTED MANUSCRIPT",
+        "AI-native software that produces verifiable documents and work artifacts under human approval."
+      ],
+      [
+        "the-ai-finance-economy",
+        "SELECTED MANUSCRIPT",
+        "A regulated, inspectable AI brokerage and financial research environment with optional delegated investment."
+      ],
+      [
+        "the-ai-enterprise-economy",
+        "SELECTED MANUSCRIPT",
+        "Enterprise-specific AI deployment using reusable modules, integration expertise and outcome-sensitive contracts."
+      ]
+    ]
+  },
+  "political-economy": {
+    "label": "Political Economy",
+    "title": "How should incentives and collective choices be organized?",
+    "intro": "This research field currently contains 8 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "papers": [
+      [
+        "life-beyond-monetary-scarcity",
+        "SELECTED MANUSCRIPT",
+        "What would change in human life if access to essential goods and services no longer depended as extensively on the capacity to acquire…"
+      ],
+      [
+        "taxation-by-participation",
+        "SELECTED MANUSCRIPT",
+        "The contemporary debate over inequality, shaped by Thomas Piketty’s analysis of capital accumulation and the concentration of private wealth,…"
+      ],
+      [
+        "the-economics-of-preference-diversity",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a political-economic framework for democratic choice under irreducible preference diversity, combining combinatorial…"
+      ],
+      [
+        "the-expansive-self",
+        "SELECTED MANUSCRIPT",
+        "Distinguishes latent concern from opportunities to act amid poverty, status competition and family obligations."
+      ],
+      [
+        "the-economics-of-empathy",
+        "SELECTED MANUSCRIPT",
+        "Explores social distance, attention, caregiving and the formation of concern beyond biological kinship."
+      ],
+      [
+        "the-economics-of-human-purpose",
+        "SELECTED MANUSCRIPT",
+        "Examines social-purpose occupations, meaningful work and how wages and security guide talent."
+      ],
+      [
+        "the-evolution-of-human-cooperation",
+        "SELECTED MANUSCRIPT",
+        "Develops evolutionary-game models of cooperation, insecurity, reciprocity and positional rivalry."
+      ],
+      [
+        "institutionalizing-human-goodness",
+        "SELECTED MANUSCRIPT",
+        "Designs accountable institutions that expand feasible prosocial activity without relying on generosity alone."
+      ]
+    ]
+  }
+}

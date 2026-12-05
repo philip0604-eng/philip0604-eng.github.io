@@ -251,3 +251,74 @@ img,svg{max-width:100%}h1,h2,h3,p,blockquote{margin:0}p{font-size:15px}.wrap{max
 /* FINANCE FOCUS r9: external style companion to inline fallback. */
 #featured .finance-tile{border-top:4px solid #2b584b;background:#fffdf9;box-shadow:0 14px 32px rgba(31,53,42,.045)}
 #featured .focus-heading-stat span{letter-spacing:.1em}
+
+/* R11 / six research series: approved editorial mockup faithfully adapted to responsive HTML. */
+.research-series-section{background:#faf8f4;border-top:1px solid #e5e3db;border-bottom:1px solid #e4e4dc;padding:92px 0 102px}
+.series-section-heading{display:flex;align-items:center;justify-content:space-between;gap:42px;margin-bottom:45px}
+.series-heading-copy{max-width:980px}
+.series-overline{display:block;color:#a76f4b;font-size:11px;line-height:1.5;letter-spacing:.21em;font-weight:750;margin-bottom:21px}
+.series-heading-copy h2,.series-heading-copy h1{font:400 clamp(36px,4.6vw,62px)/1.14 var(--serif);letter-spacing:-.036em;color:#132d29}
+.series-heading-copy>p{margin-top:17px;color:#687771;font-size:15px;line-height:1.75;max-width:880px}
+.series-heading-stats{border-left:2px solid #b67e57;padding-left:27px;flex:none;min-width:153px;display:flex;flex-direction:column;gap:12px}
+.series-heading-stats>div{display:flex;align-items:baseline;gap:13px}
+.series-heading-stats strong{font:400 35px/1 var(--serif);color:#15362f}
+.series-heading-stats span{font-weight:730;color:#456158;letter-spacing:.18em;font-size:11px}
+.research-series-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.research-series-card{display:flex;flex-direction:column;min-width:0;border:1px solid #e0ded7;border-radius:4px;background:linear-gradient(135deg,#fdfbf7,#f7f3ed);position:relative;overflow:hidden;box-shadow:0 5px 26px rgba(25,43,37,.025);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.research-series-card:hover{transform:translateY(-4px);border-color:#c9c7bb;box-shadow:0 18px 42px rgba(29,50,43,.075)}
+.research-series-card:focus-visible{outline:3px solid #a67b53;outline-offset:3px}
+.research-series-card:before{content:"";z-index:2;position:absolute;top:0;left:28px;background:#b57954;height:3px;width:34px}
+.series-art{overflow:hidden;height:116px;margin:10px 10px 0;background:#e6e6de;position:relative}
+.series-art img{display:block;object-fit:cover;object-position:center;width:100%;height:100%;filter:saturate(.75) sepia(.08);transition:transform .5s ease}
+.research-series-card:hover .series-art img{transform:scale(1.055)}
+.series-card-body{padding:18px 24px 22px;display:flex;flex:1;flex-direction:column}
+.series-card-index{display:flex;align-items:baseline;gap:13px;margin-bottom:13px;min-height:25px}
+.series-num{font:400 27px/1 var(--serif);color:#a66e4f}
+.series-slash{font:400 17px var(--serif);color:#aab4ac}
+.series-category{font-size:10px;line-height:1.4;color:#36584d;letter-spacing:.115em;font-weight:760}
+.research-series-card h3{font:400 clamp(23px,2.15vw,30px)/1.14 var(--serif);letter-spacing:-.032em;color:#1e3731;margin:0 0 10px}
+.research-series-card p{font-size:13.5px;line-height:1.65;color:#63726c;margin:0 0 17px;max-width:100%}
+.series-card-foot{border-top:1px solid #e0ded7;margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center}
+.series-card-foot>span:first-child{font:italic 15px var(--serif);color:#4d6258}
+.series-arrow{display:grid;place-items:center;border:1px solid #cdd3c9;color:#2e5247;width:34px;height:34px;line-height:1;border-radius:50%;font-size:22px;transition:background .2s ease,color .2s ease}
+.research-series-card:hover .series-arrow{background:#284b41;color:#fff}
+.series-section-footnote{color:#79827b;font-size:11.5px;line-height:1.6;margin-top:25px}
+.series-article-mark{display:block;letter-spacing:.16em;color:#aa7355;font-size:11px;font-weight:700;margin:10px 0 15px}
+.series-mini-related{display:flex;flex-direction:column;padding:24px;border:1px solid var(--line);background:#fffdf8;min-height:190px}
+.series-mini-related>span{color:#ae7959;font-size:11px;letter-spacing:.12em}
+.series-mini-related h3{font:400 22px/1.2 var(--serif);margin:13px 0 8px;color:var(--ink)}
+.series-mini-related p{color:#6f7871;font-size:12px;line-height:1.7;flex:1}
+.series-mini-related b{font-size:11px;color:#48675c;margin-top:14px}
+.series-index-page{min-height:75vh}
+.series-detail-hero{background:#f8f6f1;border-bottom:1px solid var(--line);padding:79px 0 70px}
+.series-detail-back{font-size:12px;display:flex;gap:12px;color:#65746d;margin-bottom:45px}
+.series-detail-overline{color:#ad7656;letter-spacing:.18em;font-size:11px;font-weight:750;margin-bottom:14px}
+.series-detail-hero h1{font:400 clamp(39px,5vw,70px)/1.08 var(--serif);letter-spacing:-.038em;color:#17322b;max-width:980px}
+.series-detail-deck{max-width:870px;color:#61716a;font-size:17px;margin:24px 0 30px;line-height:1.7}
+.series-detail-art{width:100%;height:175px;overflow:hidden;border:1px solid #d9ddd3;background:#e8e5de}
+.series-detail-art img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.75) sepia(.07)}
+.series-detail-intro{padding:85px 0;background:#fffdfa;border-bottom:1px solid #e8e8e0}
+.series-detail-intro-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:9%}
+.series-detail-intro h2{font:400 clamp(29px,3.5vw,43px)/1.17 var(--serif);letter-spacing:-.025em;color:#193b32;margin-top:17px}
+.series-detail-intro-grid>div:last-child p{font:400 17px/1.85 var(--serif);color:#4b5a53;margin-bottom:20px}
+.series-detail-all{display:inline-block;border-bottom:1px solid #bb855d;font-weight:700;font-size:12px;letter-spacing:.035em;margin-top:15px;color:#35594c}
+.series-detail-list{padding:88px 0 110px;background:#f9f8f3}
+.series-detail-list-heading{margin-bottom:35px}
+.series-detail-list-heading h2{font:400 46px/1.2 var(--serif);letter-spacing:-.03em;margin:12px 0;color:#183a31}
+.series-detail-list-heading p{font-size:13px;color:#748079}
+.series-detail-papers{border-top:1px solid #d6dbd2}
+.series-detail-paper{display:grid;grid-template-columns:100px minmax(0,1fr) 126px;gap:22px;align-items:start;padding:33px 12px;border-bottom:1px solid #d6dbd2}
+.series-detail-ordinal{font:400 31px var(--serif);color:#ac7858;white-space:nowrap}
+.series-detail-ordinal small{font-size:13px;color:#899589}
+.series-detail-paper-text h3{font:400 clamp(24px,2.5vw,33px)/1.14 var(--serif);color:#163b31;margin-bottom:5px}
+.series-detail-paper-text h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.series-paper-subtitle{font:italic 15px/1.65 var(--serif);color:#64766e;margin-bottom:12px!important}
+.series-detail-paper-text>p:not(.series-paper-subtitle){color:#576860;line-height:1.74;font-size:14px}
+.series-detail-paper-text>span{display:block;font-size:11px;letter-spacing:.04em;color:#879489;margin-top:14px}
+.series-detail-cta{display:flex;flex-direction:column;align-items:flex-start;gap:11px;padding-top:6px}
+.series-detail-cta a{font-weight:700;font-size:12px;color:#2b594b;white-space:nowrap;border-bottom:1px solid transparent}
+.series-detail-cta a:hover{border-color:#2b594b}
+.series-detail-bottom{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;margin-top:35px;font-size:13px;color:#41675a}
+@media(max-width:1100px){.research-series-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.series-section-heading{gap:25px}.series-art{height:136px}}
+@media(max-width:700px){.research-series-section{padding:70px 0}.series-section-heading{align-items:flex-start;flex-direction:column;margin-bottom:35px}.series-heading-copy h1,.series-heading-copy h2{font-size:43px}.series-heading-stats{flex-direction:row;gap:26px;border-left:none;border-top:2px solid #b67e57;padding:16px 0 0}.research-series-grid{grid-template-columns:1fr;gap:15px}.research-series-card h3{font-size:29px}.series-art{height:125px}.series-detail-hero{padding:55px 0}.series-detail-art{height:140px}.series-detail-intro{padding:54px 0}.series-detail-intro-grid{grid-template-columns:1fr;gap:25px}.series-detail-list{padding:55px 0}.series-detail-list-heading h2{font-size:37px}.series-detail-paper{grid-template-columns:1fr;gap:10px;padding:26px 0}.series-detail-ordinal{font-size:24px}.series-detail-cta{flex-direction:row;gap:22px}}
+@media(prefers-reduced-motion:reduce){.research-series-card,.series-art img{transition:none!important}}

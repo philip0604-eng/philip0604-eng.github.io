@@ -1,0 +1,284 @@
+{
+  "release": "2026-12-06-six-research-series-110-r11",
+  "total_series": 6,
+  "papers_per_series": 5,
+  "total_series_papers": 30,
+  "series": [
+    {
+      "slug": "purpose-bound-money",
+      "title": "Purpose-Bound Money",
+      "category": "MONETARY DESIGN",
+      "theme": "Monetary Architecture",
+      "desc": "How targeted purchasing rights reshape labor, competition, monetary issuance, and economic behavior.",
+      "intro": "This sequence examines money as a set of enforceable economic rights rather than solely a universally spendable balance. It moves from labor allocation and competitive markets through issuance discipline, behavioral decision-making and the practical transition to programmable claims.",
+      "angle": "The five papers ask whether more precise spending rights can increase real access without disguising fiscal liabilities or constraining choice unnecessarily. Their shared challenge is to connect institutional restrictions to productive capacity, market incentives and observable welfare.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "monetary-architecture-and-labor-allocation",
+          "title": "Monetary Architecture and Labor Allocation",
+          "subtitle": "Sectoral Demand, Wage Dynamics, and Occupational Mobility",
+          "description": "Tracks how sector-specific purchasing power changes occupations, wage incidence, skill formation and worker mobility."
+        },
+        {
+          "order": 2,
+          "slug": "monetary-design-and-market-competition",
+          "title": "Monetary Design and Market Competition",
+          "subtitle": "Demand Access, Firm Entry, and Industrial Organization",
+          "description": "Explains merchant acceptance, firm entry, market power, product quality and access under restricted payment systems."
+        },
+        {
+          "order": 3,
+          "slug": "optimal-monetary-issuance",
+          "title": "Optimal Monetary Issuance",
+          "subtitle": "Capacity Constraints, Production Networks, and State-Contingent Allocation",
+          "description": "Derives issuance principles from real capacity, network bottlenecks, uncertainty and public obligations."
+        },
+        {
+          "order": 4,
+          "slug": "the-behavioral-economics-of-money",
+          "title": "The Behavioral Economics of Money",
+          "subtitle": "Mental Accounting, Monetary Design, and Household Decisions",
+          "description": "Examines mental accounts, attention, commitment and household control over restricted claims."
+        },
+        {
+          "order": 5,
+          "slug": "the-transition-to-a-programmable-monetary-economy",
+          "title": "The Transition to a Programmable Monetary Economy",
+          "subtitle": "Adoption, Interoperability, and Institutional Sequencing",
+          "description": "Studies adoption incentives, compatibility, verification and risk during monetary-system transitions."
+        }
+      ]
+    },
+    {
+      "slug": "precision-monetary-policy",
+      "title": "Precision Monetary Policy",
+      "category": "MONETARY POLICY",
+      "theme": "Monetary Architecture",
+      "desc": "A more granular framework for capital allocation, nonbank finance, distribution, information, and policy timing.",
+      "intro": "A single policy rate reaches an economy through highly unequal balance sheets, markets and contracting horizons. These studies investigate how the monetary-policy toolkit can account for differences in the allocation of capital, nonbank credit supply, household exposure, policy information and the timing of rate transmission.",
+      "angle": "Together the papers distinguish useful policy granularity from institutional complexity for its own sake. Precision is justified only when better targeting produces measurable benefits after fiscal, informational and financial-stability costs.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "monetary-policy-and-the-allocation-of-capital",
+          "title": "Monetary Policy and the Allocation of Capital",
+          "subtitle": "Productive Investment, Asset Valuation, and Capital Misallocation",
+          "description": "Distinguishes productive investment from the valuation and transfer of existing assets."
+        },
+        {
+          "order": 2,
+          "slug": "monetary-policy-beyond-banking",
+          "title": "Monetary Policy Beyond Banking",
+          "subtitle": "Nonbank Finance, Credit Substitution, and Regulatory Arbitrage",
+          "description": "Studies credit substitution, shadow banking and monetary transmission across financial intermediaries."
+        },
+        {
+          "order": 3,
+          "slug": "the-distributional-architecture-of-monetary-policy",
+          "title": "The Distributional Architecture of Monetary Policy",
+          "subtitle": "Wealth Inequality, Financial Exposure, and Household Welfare",
+          "description": "Traces heterogeneous household balance-sheet exposures and distributional effects of policy."
+        },
+        {
+          "order": 4,
+          "slug": "the-informational-foundations-of-monetary-policy",
+          "title": "The Informational Foundations of Monetary Policy",
+          "subtitle": "Information Constraints, Policy Granularity, and Economic Stabilization",
+          "description": "Analyzes when more precise data and signals are worth the cost of gathering and using them."
+        },
+        {
+          "order": 5,
+          "slug": "the-temporal-architecture-of-monetary-policy",
+          "title": "The Temporal Architecture of Monetary Policy",
+          "subtitle": "Maturity, Duration, and Intertemporal Stabilization",
+          "description": "Examines delayed effects arising from contractual maturities, repricing and refinancing."
+        }
+      ]
+    },
+    {
+      "slug": "sovereign-debt-resets",
+      "title": "Sovereign Debt Resets",
+      "category": "SOVEREIGN DEBT",
+      "theme": "Fiscal & Financial Stability",
+      "desc": "New approaches to debt redemption, issuance rights, inflation control, and fiscal resilience.",
+      "intro": "Sovereign debt management is not simply a matter of reducing the reported stock of government bonds. Debt intervention changes the composition of public liabilities, the availability of safe collateral, monetary implementation and the incentives of creditors and governments.",
+      "angle": "This sequence builds from real purchasing-power safeguards to precautionary fiscal reserves, cross-country issuance rights, strategic debt restructuring and the accounting economics of redemption. It treats crisis programs as conditional instruments rather than promises of costless relief.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "inflation-and-the-dynamics-of-real-purchasing-power",
+          "title": "Inflation and the Dynamics of Real Purchasing Power",
+          "subtitle": "Monetary Expansion, Productive Capacity, and Household Welfare",
+          "description": "Evaluates inflation alongside real wages, output capacity and heterogeneous household consumption."
+        },
+        {
+          "order": 2,
+          "slug": "the-architecture-of-sovereign-fiscal-resilience",
+          "title": "The Architecture of Sovereign Fiscal Resilience",
+          "subtitle": "Contingent Monetary Rights, Strategic Reserves, and Intertemporal Public Finance",
+          "description": "Designs sovereign stabilization buffers, withdrawal rules and contingent public financing rights."
+        },
+        {
+          "order": 3,
+          "slug": "the-international-allocation-of-monetary-issuance-rights",
+          "title": "The International Allocation of Monetary Issuance Rights",
+          "subtitle": "Sovereign Equality, Economic Heterogeneity, and Global Financial Stability",
+          "description": "Separates equal membership rights from feasible issuance and international settlement capacities."
+        },
+        {
+          "order": 4,
+          "slug": "the-political-economy-of-sovereign-debt-resets",
+          "title": "The Political Economy of Sovereign Debt Resets",
+          "subtitle": "International Coordination, Strategic Borrowing, and Optimal Crisis Intervention",
+          "description": "Analyzes moral hazard, strategic borrowing and creditor coordination around exceptional support."
+        },
+        {
+          "order": 5,
+          "slug": "the-economics-of-sovereign-debt-redemption",
+          "title": "The Economics of Sovereign Debt Redemption",
+          "subtitle": "Monetary Conversion, Public Liabilities, and Fiscal Sustainability",
+          "description": "Examines bond-to-money conversions, interest-rate costs, collateral scarcity and real fiscal savings."
+        }
+      ]
+    },
+    {
+      "slug": "central-bank-equity-intervention",
+      "title": "Central Bank Equity Intervention",
+      "category": "FINANCIAL STABILITY",
+      "theme": "Fiscal & Financial Stability",
+      "desc": "From lender-of-last-resort functions to public equity support, contagion control, and rescue incentives.",
+      "intro": "Emergency liquidity provision cannot always repair the capital losses that threaten the continuity of banking and payment functions. This sequence treats temporary public equity participation as a distinct, fiscally accountable crisis instrument and studies its consequences across networks, incentives, ownership and monetary operations.",
+      "angle": "The five articles follow an intervention from initial diagnosis through systemic capital allocation, security valuation and exit, bank incentives, and the institutional division between central-bank liquidity and public fiscal risk-bearing.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-the-lender-of-last-resort",
+          "title": "Beyond the Lender of Last Resort",
+          "subtitle": "Central Bank Equity Intervention and Systemic Financial Stability",
+          "description": "Proposes state-contingent recapitalization alongside lending and resolution for systemic crises."
+        },
+        {
+          "order": 2,
+          "slug": "the-economics-of-systemic-financial-contagion",
+          "title": "The Economics of Systemic Financial Contagion",
+          "subtitle": "Asset Bubbles, Financial Networks, and Public Recapitalization",
+          "description": "Models financial contagion and the network-aware allocation of scarce public capital."
+        },
+        {
+          "order": 3,
+          "slug": "the-economics-of-public-equity-intervention",
+          "title": "The Economics of Public Equity Intervention",
+          "subtitle": "Optimal Ownership, Capital Allocation, and Exit Strategies",
+          "description": "Studies government acquisition pricing, recapitalization portfolios and eventual divestment."
+        },
+        {
+          "order": 4,
+          "slug": "the-incentive-architecture-of-financial-rescues",
+          "title": "The Incentive Architecture of Financial Rescues",
+          "subtitle": "Moral Hazard, Ownership Dilution, and Strategic Bank Behavior",
+          "description": "Connects rescue credibility, ownership dilution and strategic risk-taking by banks."
+        },
+        {
+          "order": 5,
+          "slug": "the-monetary-architecture-of-public-ownership",
+          "title": "The Monetary Architecture of Public Ownership",
+          "subtitle": "Money Creation, Central Bank Balance Sheets, and Macroeconomic Stability",
+          "description": "Separates the public ownership decision from the money-creation and fiscal-financing decisions."
+        }
+      ]
+    },
+    {
+      "slug": "economics-of-ai-monetization",
+      "title": "The Economics of AI Monetization",
+      "category": "AI ECONOMICS",
+      "theme": "Innovation",
+      "desc": "Portal economies, subscriptions, software, finance, and enterprise adoption in the age of AI.",
+      "intro": "As artificial intelligence becomes an expensive general-purpose input, its economic future depends on durable products and transactions through which users, suppliers and institutions capture genuine value. The series analyzes five different revenue architectures rather than treating model usage as a single undifferentiated market.",
+      "angle": "Each paper asks what the firm actually sells, who supplies complementary assets, how the contract captures incremental value, and what safeguards protect customers and competitive markets. The sequence moves from consumer discovery and cultural subscriptions to workspaces, financial intermediation and customized enterprise systems.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-ai-portal-economy",
+          "title": "The AI Portal Economy",
+          "subtitle": "Platform Architecture, Aesthetic Intelligence, and the Economics of Discovery",
+          "description": "A curated AI-native portal combining discovery, advertising, subscription tiers and transaction intermediation."
+        },
+        {
+          "order": 2,
+          "slug": "the-global-subscription-economy",
+          "title": "The Global Subscription Economy",
+          "subtitle": "Artificial Intelligence, Content Integration, and International Market Expansion",
+          "description": "A multilingual licensed-content subscription business across journalism, performing arts and sports."
+        },
+        {
+          "order": 3,
+          "slug": "the-ai-software-economy",
+          "title": "The AI Software Economy",
+          "subtitle": "Intelligent Workspaces, Knowledge Production, and Human Judgment",
+          "description": "AI-native software that produces verifiable documents and work artifacts under human approval."
+        },
+        {
+          "order": 4,
+          "slug": "the-ai-finance-economy",
+          "title": "The AI Finance Economy",
+          "subtitle": "Digital Brokerage, Financial Intelligence, and Automated Asset Management",
+          "description": "A regulated, inspectable AI brokerage and financial research environment with optional delegated investment."
+        },
+        {
+          "order": 5,
+          "slug": "the-ai-enterprise-economy",
+          "title": "The AI Enterprise Economy",
+          "subtitle": "Industry-Specific Intelligence, Customized Solutions, and Value-Based Monetization",
+          "description": "Enterprise-specific AI deployment using reusable modules, integration expertise and outcome-sensitive contracts."
+        }
+      ]
+    },
+    {
+      "slug": "economics-of-human-nature",
+      "title": "The Economics of Human Nature",
+      "category": "HUMAN NATURE",
+      "theme": "Political Economy",
+      "desc": "The expansive self, empathy, purpose, cooperation, and the institutionalization of human goodness.",
+      "intro": "Human economic behavior cannot be understood by reading self-interest directly from the observed allocation of money and effort. These studies distinguish latent concern for others from the scarcity, social distance, obligations and competitive institutions that shape how that concern is expressed.",
+      "angle": "The sequence builds an economic account of expansive preferences, empathy, meaningful contribution, the evolution of cooperation and institutional arrangements that make helping feasible without assuming universal benevolence. It combines social preferences and evolutionary games with household, labor and public economics.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-expansive-self",
+          "title": "The Expansive Self",
+          "subtitle": "Human Nature, Altruism, and the Foundations of Economic Behavior",
+          "description": "Distinguishes latent concern from opportunities to act amid poverty, status competition and family obligations."
+        },
+        {
+          "order": 2,
+          "slug": "the-economics-of-empathy",
+          "title": "The Economics of Empathy",
+          "subtitle": "Social Distance, Universalism, and the Boundaries of Human Concern",
+          "description": "Explores social distance, attention, caregiving and the formation of concern beyond biological kinship."
+        },
+        {
+          "order": 3,
+          "slug": "the-economics-of-human-purpose",
+          "title": "The Economics of Human Purpose",
+          "subtitle": "Meaning, Social Contribution, and the Allocation of Human Talent",
+          "description": "Examines social-purpose occupations, meaningful work and how wages and security guide talent."
+        },
+        {
+          "order": 4,
+          "slug": "the-evolution-of-human-cooperation",
+          "title": "The Evolution of Human Cooperation",
+          "subtitle": "Intrinsic Altruism, Strategic Interaction, and Social Equilibrium",
+          "description": "Develops evolutionary-game models of cooperation, insecurity, reciprocity and positional rivalry."
+        },
+        {
+          "order": 5,
+          "slug": "institutionalizing-human-goodness",
+          "title": "Institutionalizing Human Goodness",
+          "subtitle": "Economic Incentives, Institutional Design, and Collective Flourishing",
+          "description": "Designs accountable institutions that expand feasible prosocial activity without relying on generosity alone."
+        }
+      ]
+    }
+  ]
+}

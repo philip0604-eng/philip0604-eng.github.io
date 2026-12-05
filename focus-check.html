@@ -3,8 +3,8 @@ body{font:16px/1.65 system-ui,Arial,sans-serif;max-width:760px;margin:45px auto;
 (async()=>{const box=document.getElementById('status');try{
 const r=await fetch('/index.html?focus_verify='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);
 const raw=await r.text();const doc=new DOMParser().parseFromString(raw,'text/html');const section=doc.getElementById('featured');const cards=section?[...section.querySelectorAll('.finance-tile')]:[];const title=section?.querySelector('#focus-section-title')?.textContent.trim()||'Missing';const release=doc.querySelector('meta[name="research-release"]')?.content||'Missing';
-const ok=title==='Finance.'&&cards.length===12&&release==='2026-11-30-finance-12-visible-r9';
-box.className='result '+(ok?'good':'bad');box.innerHTML='<strong>'+ (ok?'PASS — Finance 12 papers are live.':'NOT YET LIVE — old homepage is still being served.')+'</strong><br>Section title: '+title+'<br>Visible Finance tiles: '+cards.length+' / 12<br>Homepage release: <code>'+release+'</code>';
+const ok=title==='Finance.'&&cards.length===12&&release==='2026-12-06-six-research-series-110-r11';
+box.className='result '+(ok?'good':'bad');box.innerHTML='<strong>'+ (ok?'PASS — Finance 12 papers are live in the 110-paper archive.':'NOT YET LIVE — old homepage is still being served.')+'</strong><br>Section title: '+title+'<br>Visible Finance tiles: '+cards.length+' / 12<br>Homepage release: <code>'+release+'</code>';
 if(cards.length){let ol=document.createElement('ol');for(let card of cards){let li=document.createElement('li');li.textContent=card.querySelector('h3')?.textContent.trim()||'Unknown paper';ol.appendChild(li)}document.getElementById('cards').appendChild(ol)}
 }catch(e){box.className='result bad';box.textContent='Could not check the homepage: '+e.message}
 })();

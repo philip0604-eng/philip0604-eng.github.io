@@ -13,14 +13,14 @@ try{
  const newLinks=links(newcards),oldLinks=links(oldcards),newSet=new Set(allRecent);
  const checks=[
  ['홈페이지 독립된 섹션',Boolean(recent&&old&&!recent.contains(old))],
- ['New to the archive: 신규 10편',allRecent.length===10 && newSet.size===10],
- ['신규 논문 스레드: 3개',newcards.length===3],
- ['신규 스레드에 신규 10편 모두 정확히 한 번',newLinks.length===10&&new Set(newLinks).size===10&&newLinks.every(x=>newSet.has(x))],
+ ['New to the archive: 이전 업데이트의 10편',allRecent.length===10 && newSet.size===10],
+ ['이전 논문 스레드: 3개',newcards.length===3],
+ ['신규 스레드에 이전 업데이트의 10편 모두 정확히 한 번',newLinks.length===10&&new Set(newLinks).size===10&&newLinks.every(x=>newSet.has(x))],
  ['기존 70편 하이라이트 스레드: 12개',oldcards.length===12],
  ['기존 하이라이트 링크에 최근 10편 혼입 없음',oldLinks.length===36&&oldLinks.every(x=>!newSet.has(x))],
- ['이번 수정본 r3 식별',s.querySelector('meta[name="research-release"]')?.content==='80papers-recent10-new3-older12-r3']
+ ['현재 110편 통합본 식별',s.querySelector('meta[name="research-release"]')?.content==='2026-12-06-six-research-series-110-r11']
  ];
- results.innerHTML=checks.map(([name,ok])=>`<div class="panel"><span class="${ok?'ok':'bad'}">${ok?'PASS':'FAIL'}</span> — ${name}</div>`).join('')+'<div class="panel"><h2>실제 신규 10편</h2><ol>'+allRecent.map(x=>'<li>'+x+'</li>').join('')+'</ol><p>기존 하이라이트 논문 링크: '+oldLinks.length+'개</p></div>';
+ results.innerHTML=checks.map(([name,ok])=>`<div class="panel"><span class="${ok?'ok':'bad'}">${ok?'PASS':'FAIL'}</span> — ${name}</div>`).join('')+'<div class="panel"><h2>실제 이전 업데이트의 10편</h2><ol>'+allRecent.map(x=>'<li>'+x+'</li>').join('')+'</ol><p>기존 하이라이트 논문 링크: '+oldLinks.length+'개</p></div>';
  const pass=checks.every(x=>x[1]);status.textContent=pass?'모든 항목 통과 — 홈페이지에 요청하신 구성이 실제로 배포되어 있습니다.':'일부 항목 미통과 — 현재 배포된 홈페이지가 최신 통합본이 아닙니다.';status.className=pass?'ok':'bad';
 }catch(e){status.textContent='홈페이지 확인 실패: '+e.message;status.className='bad';}
 })();</script></body></html>
