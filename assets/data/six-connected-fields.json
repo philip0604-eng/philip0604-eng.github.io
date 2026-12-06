@@ -1,15 +1,15 @@
 {
-  "release": "2026-12-06-six-research-series-110-r11",
+  "release": "2026-12-06-120-papers-archive-r12",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 110,
-  "unique_papers": 110,
+  "total_papers": 120,
+  "unique_papers": 120,
   "field_counts": {
     "Monetary Architecture": 30,
-    "Global Development": 19,
-    "Inequality": 14,
+    "Global Development": 20,
+    "Inequality": 16,
     "Fiscal & Financial Stability": 25,
-    "Innovation": 14,
-    "Political Economy": 8
+    "Innovation": 17,
+    "Political Economy": 12
   },
   "fields": [
     {
@@ -171,7 +171,7 @@
     },
     {
       "field": "Global Development",
-      "count": 19,
+      "count": 20,
       "description": "Global access, productive opportunity, public infrastructure, and economic development.",
       "papers": [
         {
@@ -268,12 +268,17 @@
           "order": 19,
           "slug": "towards-a-global-public-library-network",
           "title": "Towards a Global Public Library Network"
+        },
+        {
+          "order": 20,
+          "slug": "housing-as-a-lifetime-entitlement",
+          "title": "Housing as a Lifetime Entitlement"
         }
       ]
     },
     {
       "field": "Inequality",
-      "count": 14,
+      "count": 16,
       "description": "Wealth, opportunity, human dignity, labor, and the institutions of redistribution.",
       "papers": [
         {
@@ -345,6 +350,16 @@
           "order": 14,
           "slug": "redesigning-welfare-through-markets",
           "title": "Redesigning Welfare Through Markets"
+        },
+        {
+          "order": 15,
+          "slug": "the-economics-of-automatic-welfare",
+          "title": "The Economics of Automatic Welfare"
+        },
+        {
+          "order": 16,
+          "slug": "unequal-wealth-equal-humanity",
+          "title": "Unequal Wealth, Equal Humanity"
         }
       ]
     },
@@ -482,7 +497,7 @@
     },
     {
       "field": "Innovation",
-      "count": 14,
+      "count": 17,
       "description": "Technology, market design, industrial coordination, and new forms of productive investment.",
       "papers": [
         {
@@ -554,12 +569,27 @@
           "order": 14,
           "slug": "the-ai-enterprise-economy",
           "title": "The AI Enterprise Economy"
+        },
+        {
+          "order": 15,
+          "slug": "escaping-the-tariff-trap",
+          "title": "Escaping the Tariff Trap"
+        },
+        {
+          "order": 16,
+          "slug": "the-mechanism-design-of-global-resource-markets",
+          "title": "The Mechanism Design of Global Resource Markets"
+        },
+        {
+          "order": 17,
+          "slug": "the-paradox-of-robotic-abundance",
+          "title": "The Paradox of Robotic Abundance"
         }
       ]
     },
     {
       "field": "Political Economy",
-      "count": 8,
+      "count": 12,
       "description": "Political institutions, collective choice, taxation, and the social purpose of economic systems.",
       "papers": [
         {
@@ -601,11 +631,31 @@
           "order": 8,
           "slug": "institutionalizing-human-goodness",
           "title": "Institutionalizing Human Goodness"
+        },
+        {
+          "order": 9,
+          "slug": "preventing-war-in-the-taiwan-strait",
+          "title": "Preventing War in the Taiwan Strait"
+        },
+        {
+          "order": 10,
+          "slug": "the-game-theory-of-nuclear-peace",
+          "title": "The Game Theory of Nuclear Peace"
+        },
+        {
+          "order": 11,
+          "slug": "the-limits-of-social-welfare-maximization",
+          "title": "The Limits of Social Welfare Maximization"
+        },
+        {
+          "order": 12,
+          "slug": "the-theory-of-optimal-shared-sovereignty",
+          "title": "The Theory of Optimal Shared Sovereignty"
         }
       ]
     }
   ],
-  "special_note": "Globalizing Access to Homeownership is assigned to Inequality only.",
+  "special_note": "120 unique papers; six five-paper research series and 12 refreshed cross-archive threads; newest 10 highlighted separately.",
   "unchanged": "Finance research focus (12), newest 10, reading routes and thread sections, PDF and other article text",
-  "base_release": "2026-11-30-finance-12-visible-r9"
+  "base_release": "2026-12-06-six-research-series-110-r11"
 }

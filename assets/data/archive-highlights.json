@@ -1,0 +1,213 @@
+{
+  "release": "2026-12-06-120-papers-archive-r12",
+  "previous_archive_papers": 110,
+  "current_archive_papers": 120,
+  "new_papers": [
+    {
+      "slug": "escaping-the-tariff-trap",
+      "title": "Escaping the Tariff Trap",
+      "field": "Innovation",
+      "description": "A repeated-game framework for lower tariffs, compensated technology diffusion, quality upgrading and the distribution of gains from trade."
+    },
+    {
+      "slug": "housing-as-a-lifetime-entitlement",
+      "title": "Housing as a Lifetime Entitlement",
+      "field": "Global Development",
+      "description": "A development-finance model of publicly owned housing that grants secure rent-free occupancy for life while testing long-run fiscal sustainability."
+    },
+    {
+      "slug": "preventing-war-in-the-taiwan-strait",
+      "title": "Preventing War in the Taiwan Strait",
+      "field": "Political Economy",
+      "description": "Models economic sanctions as a conditional instrument for deterrence and crisis bargaining, accounting for escalation and civilian welfare."
+    },
+    {
+      "slug": "the-game-theory-of-nuclear-peace",
+      "title": "The Game Theory of Nuclear Peace",
+      "field": "Political Economy",
+      "description": "Uses Bayesian and repeated games to examine when credible nuclear restraint may reduce strategic uncertainty and catastrophic risk."
+    },
+    {
+      "slug": "the-economics-of-automatic-welfare",
+      "title": "The Economics of Automatic Welfare",
+      "field": "Inequality",
+      "description": "Proposes universal identity-linked payment access with automatic, income-sensitive benefits and protections against stigma and exclusion."
+    },
+    {
+      "slug": "the-limits-of-social-welfare-maximization",
+      "title": "The Limits of Social Welfare Maximization",
+      "field": "Political Economy",
+      "description": "Develops rights-constrained social choice, distinguishing welfare improvements from permissible means and the alienation of bodily autonomy."
+    },
+    {
+      "slug": "the-mechanism-design-of-global-resource-markets",
+      "title": "The Mechanism Design of Global Resource Markets",
+      "field": "Innovation",
+      "description": "Compares bilateral trade, double auctions and combinatorial clearing to align global resource allocation with incentives and physical feasibility."
+    },
+    {
+      "slug": "the-paradox-of-robotic-abundance",
+      "title": "The Paradox of Robotic Abundance",
+      "field": "Innovation",
+      "description": "Links recursive machine production with household demand, firm competition and the distribution of capital ownership in general equilibrium."
+    },
+    {
+      "slug": "the-theory-of-optimal-shared-sovereignty",
+      "title": "The Theory of Optimal Shared Sovereignty",
+      "field": "Political Economy",
+      "description": "Studies selective joint administration and negotiated sovereignty under legal rights, strategic incentives and international institutional constraints."
+    },
+    {
+      "slug": "unequal-wealth-equal-humanity",
+      "title": "Unequal Wealth, Equal Humanity",
+      "field": "Inequality",
+      "description": "Distinguishes legitimate paid cooperation from the sale of inalienable rights, combining a universal social floor with market incentives."
+    }
+  ],
+  "highlighted_threads": [
+    {
+      "number": 1,
+      "category": "INTERNATIONAL TRADE & INNOVATION",
+      "title": "Cooperation beyond the tariff trap",
+      "description": "See how lower trade barriers, voluntary technology exchange and incentive-compatible resource markets can reshape economic cooperation.",
+      "papers": [
+        "escaping-the-tariff-trap",
+        "the-mechanism-design-of-global-resource-markets",
+        "rebalancing-global-resource-markets"
+      ],
+      "field": "Innovation"
+    },
+    {
+      "number": 2,
+      "category": "HOUSING & HUMAN DEVELOPMENT",
+      "title": "From housing investment to a lifetime entitlement",
+      "description": "Compare enduring public housing rights with residential design and the financing constraints of broader housing access.",
+      "papers": [
+        "housing-as-a-lifetime-entitlement",
+        "designing-dignity",
+        "globalizing-access-to-homeownership"
+      ],
+      "field": "Global Development"
+    },
+    {
+      "number": 3,
+      "category": "PEACE & ECONOMIC STATECRAFT",
+      "title": "Economic sanctions, deterrence and restraint",
+      "description": "Different economic and strategic institutions address the prevention of violence, credible assurances and the risks of escalation.",
+      "papers": [
+        "preventing-war-in-the-taiwan-strait",
+        "the-game-theory-of-nuclear-peace",
+        "the-theory-of-optimal-shared-sovereignty"
+      ],
+      "field": "Political Economy"
+    },
+    {
+      "number": 4,
+      "category": "WELFARE SYSTEMS",
+      "title": "Making welfare automatic and dignified",
+      "description": "Move from universal access infrastructure to privacy-preserving transfers and market-based adjustments to effective purchasing power.",
+      "papers": [
+        "the-economics-of-automatic-welfare",
+        "invisible-welfare",
+        "redesigning-welfare-through-markets"
+      ],
+      "field": "Inequality"
+    },
+    {
+      "number": 5,
+      "category": "RIGHTS & EQUALITY",
+      "title": "Equal humanity and the limits of optimization",
+      "description": "Ask when market outcomes are compatible with non-transferable rights, equal standing and plural social preferences.",
+      "papers": [
+        "the-limits-of-social-welfare-maximization",
+        "unequal-wealth-equal-humanity",
+        "the-economics-of-preference-diversity"
+      ],
+      "field": "Political Economy"
+    },
+    {
+      "number": 6,
+      "category": "ROBOTICS & LABOR",
+      "title": "Why robotic abundance may not become shared abundance",
+      "description": "Connect self-replicating machinery to capital ownership, concentrated technological power and changing labor-market choices.",
+      "papers": [
+        "the-paradox-of-robotic-abundance",
+        "the-computational-organization-of-innovation",
+        "from-coercion-to-design"
+      ],
+      "field": "Innovation"
+    },
+    {
+      "number": 7,
+      "category": "SHARED SOVEREIGNTY",
+      "title": "Territory, fiscal authority and voluntary integration",
+      "description": "Examine what states can share without treating diverse political and monetary institutions as interchangeable.",
+      "papers": [
+        "the-theory-of-optimal-shared-sovereignty",
+        "the-unification-of-public-finance",
+        "unity-in-diversity"
+      ],
+      "field": "Political Economy"
+    },
+    {
+      "number": 8,
+      "category": "AI BUSINESS MODELS",
+      "title": "How AI becomes a sustainable commercial service",
+      "description": "Compare discovery portals, digital subscriptions and regulated financial services as distinct downstream sources of economic value.",
+      "papers": [
+        "the-ai-portal-economy",
+        "the-global-subscription-economy",
+        "the-ai-finance-economy"
+      ],
+      "field": "Innovation"
+    },
+    {
+      "number": 9,
+      "category": "PURPOSE-BOUND MONEY",
+      "title": "Designing purchasing rights around real capacity",
+      "description": "Three complementary studies compare optimal issuance, firm-level competition and the institutional transition to programmable money.",
+      "papers": [
+        "optimal-monetary-issuance",
+        "monetary-design-and-market-competition",
+        "the-transition-to-a-programmable-monetary-economy"
+      ],
+      "field": "Monetary Architecture"
+    },
+    {
+      "number": 10,
+      "category": "PRECISION MONETARY POLICY",
+      "title": "Money, information and the timing of policy",
+      "description": "Trace the transmission of financing conditions through productive capital, real-time information and contractual maturities.",
+      "papers": [
+        "monetary-policy-and-the-allocation-of-capital",
+        "the-informational-foundations-of-monetary-policy",
+        "the-temporal-architecture-of-monetary-policy"
+      ],
+      "field": "Monetary Architecture"
+    },
+    {
+      "number": 11,
+      "category": "FINANCIAL STABILITY",
+      "title": "From emergency lending to public equity",
+      "description": "Follow a systemic crisis from initial bank capital repair to risk transmission and incentive-compatible rescue contracts.",
+      "papers": [
+        "beyond-the-lender-of-last-resort",
+        "the-economics-of-systemic-financial-contagion",
+        "the-incentive-architecture-of-financial-rescues"
+      ],
+      "field": "Fiscal & Financial Stability"
+    },
+    {
+      "number": 12,
+      "category": "HUMAN NATURE & INSTITUTIONS",
+      "title": "From human empathy to durable cooperation",
+      "description": "Connect other-regarding preferences with evolutionary cooperation and institutions that turn goodwill into reliable public benefit.",
+      "papers": [
+        "the-economics-of-empathy",
+        "the-evolution-of-human-cooperation",
+        "institutionalizing-human-goodness"
+      ],
+      "field": "Political Economy"
+    }
+  ]
+}

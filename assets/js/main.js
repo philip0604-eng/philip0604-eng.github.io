@@ -630,7 +630,7 @@
   "global-development": {
     "label": "Global Development",
     "title": "What expands opportunity in developing economies?",
-    "intro": "This research field currently contains 19 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field currently contains 20 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
     "papers": [
       [
         "access-over-output",
@@ -726,13 +726,18 @@
         "towards-a-global-public-library-network",
         "SELECTED MANUSCRIPT",
         "This paper develops a framework for a Global Public Library Network (GPLN) designed to reduce barriers to knowledge acquisition and support…"
+      ],
+      [
+        "housing-as-a-lifetime-entitlement",
+        "NEW IN THE ARCHIVE",
+        "A development-finance model of publicly owned housing that grants secure rent-free occupancy for life while testing long-run fiscal sustainability."
       ]
     ]
   },
   "inequality": {
     "label": "Inequality",
     "title": "How can structural inequality be reduced?",
-    "intro": "This research field currently contains 14 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field currently contains 16 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
     "papers": [
       [
         "beyond-universal-basic-income-can-purpose-bound-transfers-deliver-more-welfare-with-less-inflation",
@@ -803,6 +808,16 @@
         "redesigning-welfare-through-markets",
         "SELECTED MANUSCRIPT",
         "This paper develops a market-mediated architecture for redistributive pricing in which firms voluntarily offer eligibility-conditioned discounts…"
+      ],
+      [
+        "the-economics-of-automatic-welfare",
+        "NEW IN THE ARCHIVE",
+        "Proposes universal identity-linked payment access with automatic, income-sensitive benefits and protections against stigma and exclusion."
+      ],
+      [
+        "unequal-wealth-equal-humanity",
+        "NEW IN THE ARCHIVE",
+        "Distinguishes legitimate paid cooperation from the sale of inalienable rights, combining a universal social floor with market incentives."
       ]
     ]
   },
@@ -941,7 +956,7 @@
   "innovation": {
     "label": "Innovation",
     "title": "How can institutions accelerate innovation?",
-    "intro": "This research field currently contains 14 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field currently contains 17 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
     "papers": [
       [
         "market-design-for-shared-ai-infrastructure",
@@ -1012,13 +1027,28 @@
         "the-ai-enterprise-economy",
         "SELECTED MANUSCRIPT",
         "Enterprise-specific AI deployment using reusable modules, integration expertise and outcome-sensitive contracts."
+      ],
+      [
+        "escaping-the-tariff-trap",
+        "NEW IN THE ARCHIVE",
+        "A repeated-game framework for lower tariffs, compensated technology diffusion, quality upgrading and the distribution of gains from trade."
+      ],
+      [
+        "the-mechanism-design-of-global-resource-markets",
+        "NEW IN THE ARCHIVE",
+        "Compares bilateral trade, double auctions and combinatorial clearing to align global resource allocation with incentives and physical feasibility."
+      ],
+      [
+        "the-paradox-of-robotic-abundance",
+        "NEW IN THE ARCHIVE",
+        "Links recursive machine production with household demand, firm competition and the distribution of capital ownership in general equilibrium."
       ]
     ]
   },
   "political-economy": {
     "label": "Political Economy",
     "title": "How should incentives and collective choices be organized?",
-    "intro": "This research field currently contains 8 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field currently contains 12 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
     "papers": [
       [
         "life-beyond-monetary-scarcity",
@@ -1059,6 +1089,26 @@
         "institutionalizing-human-goodness",
         "SELECTED MANUSCRIPT",
         "Designs accountable institutions that expand feasible prosocial activity without relying on generosity alone."
+      ],
+      [
+        "preventing-war-in-the-taiwan-strait",
+        "NEW IN THE ARCHIVE",
+        "Models economic sanctions as a conditional instrument for deterrence and crisis bargaining, accounting for escalation and civilian welfare."
+      ],
+      [
+        "the-game-theory-of-nuclear-peace",
+        "NEW IN THE ARCHIVE",
+        "Uses Bayesian and repeated games to examine when credible nuclear restraint may reduce strategic uncertainty and catastrophic risk."
+      ],
+      [
+        "the-limits-of-social-welfare-maximization",
+        "NEW IN THE ARCHIVE",
+        "Develops rights-constrained social choice, distinguishing welfare improvements from permissible means and the alienation of bodily autonomy."
+      ],
+      [
+        "the-theory-of-optimal-shared-sovereignty",
+        "NEW IN THE ARCHIVE",
+        "Studies selective joint administration and negotiated sovereignty under legal rights, strategic incentives and international institutional constraints."
       ]
     ]
   }
