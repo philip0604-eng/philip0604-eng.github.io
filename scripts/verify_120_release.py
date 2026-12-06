@@ -35,11 +35,17 @@ for x in p:
     assert pdf.exists() and pdf.stat().st_size == int(x['bytes']), x['slug']
     page_html = (root / 'papers' / (x['slug'] + '.html')).read_text(encoding='utf-8')
     assert '../pdfs/' + x['pdf'] in page_html, x['slug']
-    assert 'class="paper-access-actions"' in page_html, ('missing PDF access panel',x['slug'])
-    assert 'class="btn btn-primary paper-open-action"' in page_html, ('missing browser view',x['slug'])
-    assert 'class="btn btn-outline paper-download-action"' in page_html, ('missing download control',x['slug'])
-    assert 'class="btn btn-outline paper-download-inline"' in page_html, ('missing content download control',x['slug'])
-    assert page_html.count('../pdfs/' + x['pdf']) >= 3, ('broken PDF links',x['slug'])
+    assert page_html.count('class="article-aside"') == 1, ('missing or repeated sidebar',x['slug'])
+    assert page_html.count('class="aside-panel"') == 1, ('missing details panel',x['slug'])
+    assert 'DOCUMENT DETAILS' in page_html, ('missing title',x['slug'])
+    assert 'class="btn btn-dark btn-full"' in page_html, ('missing sidebar PDF download',x['slug'])
+    assert 'class="pdf-view"' in page_html, ('missing sidebar browser view',x['slug'])
+    assert page_html.count('../pdfs/' + x['pdf']) == 2, ('PDF access should be available only from sidebar',x['slug'])
+    assert 'class="paper-access-actions"' not in page_html, ('duplicate hero PDF panel',x['slug'])
+    assert 'class="document-callout"' not in page_html, ('duplicate content PDF panel',x['slug'])
+    assert '<dd>'+html.escape(x['theme'])+'</dd>' in page_html or '<dd>'+x['theme']+'</dd>' in page_html, ('category metadata mismatch',x['slug'])
+    assert '<dd>Working paper</dd>' in page_html, ('status mismatch',x['slug'])
+
 for x in n['new_papers']:
     filepath = root / 'pdfs' / (x['slug'] + '.pdf')
     assert hashlib.sha256(filepath.read_bytes()).hexdigest() == v['new_pdf_sha256'][filepath.name]
@@ -50,4 +56,4 @@ for key, count in [('All',120)] + list(expected.items()):
     button = re.search(r'<button\b[^>]*data-filter="'+re.escape(html.escape(key,quote=True))+r'"[^>]*>.*?<span>(\d+)</span>',r,re.S)
     assert button, key
     assert int(button.group(1)) == count, (key,button.group(1),count)
-print('PASS — 120 PDF view/download panels restored; 120 unique PDFs and article pages; categories 30/20/16/25/17/12; 10 newest, 12 updated threads; Finance 12 and six 5-paper series retained.')
+print('PASS — 120 uniform Document Details sidebars; unique PDF controls; 120 unique PDFs and article pages; categories 30/20/16/25/17/12; 10 newest, 12 updated threads; Finance 12 and six 5-paper series retained.')
