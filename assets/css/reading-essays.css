@@ -94,3 +94,27 @@
 .ideas-chapter-bottom {justify-content:flex-end;margin-top:35px;padding-top:24px;}
 .ideas-return-top {white-space:normal;}
 @media(max-width:750px){.ideas-essay-cluster{padding-top:29px;margin-top:32px;}.ideas-essay-cluster h3{font-size:27px;}.ideas-essay-prose .ideas-cluster-intro{font-size:17px;}}
+
+/* r17: scholarly paper links are red text only, with no highlights, underlines, or arrows. */
+.ideas-essay-prose a.ideas-paper-link,
+.ideas-essay-prose a.ideas-paper-link:visited {
+  color: #a32230 !important;
+  font-weight: 680;
+  text-decoration: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+.ideas-essay-prose a.ideas-paper-link:hover,
+.ideas-essay-prose a.ideas-paper-link:focus-visible {
+  color: #811927 !important;
+  text-decoration: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+.ideas-essay-prose a.ideas-paper-link:focus-visible {
+  outline: 2px solid #a32230;
+  outline-offset: 3px;
+}
