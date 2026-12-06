@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-06-120-papers-archive-r12",
+  "release": "2026-12-06-120-papers-pdf-access-r13",
   "total_papers": 120,
   "previous_papers": 110,
   "new_papers": 10,
@@ -23,7 +23,7 @@
     "innovation": 17,
     "political-economy": 12
   },
-  "note": "120 unique manuscripts. New to the archive now highlights ten newly supplied manuscripts; twelve highlighted cross-archive threads refreshed. Six five-paper series and twelve Finance papers preserved.",
+  "note": "PDF reader and download controls harmonized for all 120 paper pages; original 120-paper content and classifications preserved.",
   "new_pdf_sha256": {
     "escaping-the-tariff-trap.pdf": "6ae8785b47e3cfcc1cbd902c0504aafe0cc8e52696ab1425b8ae80fb41488738",
     "housing-as-a-lifetime-entitlement.pdf": "5d23b8f82108e37e14ebb0cbf92914641aa1580deef5a31a3d4bab5206945638",

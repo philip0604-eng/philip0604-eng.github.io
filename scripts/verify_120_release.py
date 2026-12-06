@@ -19,6 +19,7 @@ assert f['field_counts'] == expected
 assert [g['count'] for g in f['fields']] == list(expected.values())
 assert len(n['new_papers']) == v['new_papers'] == 10
 assert len(n['highlighted_threads']) == 12
+assert (root / 'pdf-access-check.html').exists()
 assert len(s['series']) == 6 and s['total_series_papers'] == 30
 h = (root / 'index.html').read_text(encoding='utf-8')
 r = (root / 'research/index.html').read_text(encoding='utf-8')
@@ -32,7 +33,13 @@ for x in p:
     assert (root / 'papers' / (x['slug'] + '.html')).exists(), x['slug']
     pdf = root / 'pdfs' / x['pdf']
     assert pdf.exists() and pdf.stat().st_size == int(x['bytes']), x['slug']
-    assert '../pdfs/' + x['pdf'] in (root / 'papers' / (x['slug'] + '.html')).read_text(encoding='utf-8'), x['slug']
+    page_html = (root / 'papers' / (x['slug'] + '.html')).read_text(encoding='utf-8')
+    assert '../pdfs/' + x['pdf'] in page_html, x['slug']
+    assert 'class="paper-access-actions"' in page_html, ('missing PDF access panel',x['slug'])
+    assert 'class="btn btn-primary paper-open-action"' in page_html, ('missing browser view',x['slug'])
+    assert 'class="btn btn-outline paper-download-action"' in page_html, ('missing download control',x['slug'])
+    assert 'class="btn btn-outline paper-download-inline"' in page_html, ('missing content download control',x['slug'])
+    assert page_html.count('../pdfs/' + x['pdf']) >= 3, ('broken PDF links',x['slug'])
 for x in n['new_papers']:
     filepath = root / 'pdfs' / (x['slug'] + '.pdf')
     assert hashlib.sha256(filepath.read_bytes()).hexdigest() == v['new_pdf_sha256'][filepath.name]
@@ -43,4 +50,4 @@ for key, count in [('All',120)] + list(expected.items()):
     button = re.search(r'<button\b[^>]*data-filter="'+re.escape(html.escape(key,quote=True))+r'"[^>]*>.*?<span>(\d+)</span>',r,re.S)
     assert button, key
     assert int(button.group(1)) == count, (key,button.group(1),count)
-print('PASS — 120 unique PDFs and article pages; categories 30/20/16/25/17/12; 10 newest, 12 updated threads; Finance 12 and six 5-paper series retained.')
+print('PASS — 120 PDF view/download panels restored; 120 unique PDFs and article pages; categories 30/20/16/25/17/12; 10 newest, 12 updated threads; Finance 12 and six 5-paper series retained.')

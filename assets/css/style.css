@@ -322,3 +322,12 @@ img,svg{max-width:100%}h1,h2,h3,p,blockquote{margin:0}p{font-size:15px}.wrap{max
 @media(max-width:1100px){.research-series-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.series-section-heading{gap:25px}.series-art{height:136px}}
 @media(max-width:700px){.research-series-section{padding:70px 0}.series-section-heading{align-items:flex-start;flex-direction:column;margin-bottom:35px}.series-heading-copy h1,.series-heading-copy h2{font-size:43px}.series-heading-stats{flex-direction:row;gap:26px;border-left:none;border-top:2px solid #b67e57;padding:16px 0 0}.research-series-grid{grid-template-columns:1fr;gap:15px}.research-series-card h3{font-size:29px}.series-art{height:125px}.series-detail-hero{padding:55px 0}.series-detail-art{height:140px}.series-detail-intro{padding:54px 0}.series-detail-intro-grid{grid-template-columns:1fr;gap:25px}.series-detail-list{padding:55px 0}.series-detail-list-heading h2{font-size:37px}.series-detail-paper{grid-template-columns:1fr;gap:10px;padding:26px 0}.series-detail-ordinal{font-size:24px}.series-detail-cta{flex-direction:row;gap:22px}}
 @media(prefers-reduced-motion:reduce){.research-series-card,.series-art img{transition:none!important}}
+
+/* Release r13: universal article PDF access, consistent across all 120 papers */
+.paper-access-actions{margin-top:30px;display:flex;flex-direction:column;gap:12px;max-width:720px}
+.paper-access-label{font-size:10px;line-height:1.4;font-weight:750;letter-spacing:.16em;color:#916f56}
+.paper-access-buttons{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.paper-access-buttons .btn{min-height:47px;padding:12px 19px;display:inline-flex;align-items:center;justify-content:center;gap:14px;text-align:center;white-space:normal;font-size:12px;font-weight:700;line-height:1.35}
+.paper-access-hint{font-size:11px;color:#6b7f72;line-height:1.5}
+.document-callout .paper-download-inline{margin-left:9px;white-space:nowrap;flex-shrink:0}
+@media(max-width:565px){.paper-access-buttons{align-items:stretch}.paper-access-buttons .btn{flex:1 1 100%;padding:14px 17px}.document-callout .paper-download-inline{margin-left:0;white-space:normal}}
