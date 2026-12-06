@@ -57,3 +57,18 @@ for key, count in [('All',120)] + list(expected.items()):
     assert button, key
     assert int(button.group(1)) == count, (key,button.group(1),count)
 print('PASS — 120 uniform Document Details sidebars; unique PDF controls; 120 unique PDFs and article pages; categories 30/20/16/25/17/12; 10 newest, 12 updated threads; Finance 12 and six 5-paper series retained.')
+
+# r16 — comprehensive editorial guide must describe each manuscript exactly once.
+ideas_text = (root / 'ideas/index.html').read_text(encoding='utf-8')
+assert 'NEXT QUESTION' not in ideas_text
+assert "04 / READER'S GUIDE" in h
+linked_slugs = re.findall(r'href="\.\./papers/([a-z0-9-]+)\.html"', ideas_text)
+assert len(linked_slugs) == len(set(linked_slugs)) == 120, ('editorial links',len(linked_slugs))
+assert set(linked_slugs) == {rec['slug'] for rec in p}
+for ident, field in [('money','Monetary Architecture'),('development','Global Development'),('inequality','Inequality'),('stability','Fiscal & Financial Stability'),('innovation','Innovation'),('collective-choice','Political Economy')]:
+    section = re.search(r'<article\b[^>]*id="'+re.escape(ident)+r'".*?</article>', ideas_text, re.S)
+    assert section, ('missing essay',ident)
+    section_slugs = re.findall(r'href="\.\./papers/([a-z0-9-]+)\.html"',section.group(0))
+    field_set = {rec['slug'] for rec in p if rec['theme']==field}
+    assert len(section_slugs) == len(field_set) and set(section_slugs)==field_set, (ident,len(section_slugs),len(field_set))
+print('PASS — all six r16 essays explain and link every one of the 120 papers once, without omissions or duplicates.')

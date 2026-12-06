@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-06-120-papers-uniform-document-details-r14",
+  "release": "2026-12-06-120-papers-complete-editorial-guide-r16",
   "total_papers": 120,
   "previous_papers": 110,
   "new_papers": 10,
@@ -23,7 +23,7 @@
     "innovation": 17,
     "political-economy": 12
   },
-  "note": "All 120 research detail pages use the same Document Details sidebar; one download and one browser-view link per paper; duplicate hero and in-content PDF action panels removed.",
+  "note": "All 120 manuscripts individually described and linked from six question-led essays; all six fields covered without duplication; NEXT QUESTION controls removed.",
   "new_pdf_sha256": {
     "escaping-the-tariff-trap.pdf": "6ae8785b47e3cfcc1cbd902c0504aafe0cc8e52696ab1425b8ae80fb41488738",
     "housing-as-a-lifetime-entitlement.pdf": "5d23b8f82108e37e14ebb0cbf92914641aa1580deef5a31a3d4bab5206945638",
