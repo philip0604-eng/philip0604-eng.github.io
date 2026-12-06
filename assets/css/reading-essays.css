@@ -95,26 +95,29 @@
 .ideas-return-top {white-space:normal;}
 @media(max-width:750px){.ideas-essay-cluster{padding-top:29px;margin-top:32px;}.ideas-essay-cluster h3{font-size:27px;}.ideas-essay-prose .ideas-cluster-intro{font-size:17px;}}
 
-/* r17: scholarly paper links are red text only, with no highlights, underlines, or arrows. */
-.ideas-essay-prose a.ideas-paper-link,
-.ideas-essay-prose a.ideas-paper-link:visited {
-  color: #a32230 !important;
-  font-weight: 680;
-  text-decoration: none !important;
-  border: 0 !important;
-  box-shadow: none !important;
-  background: transparent !important;
-  padding: 0 !important;
-}
+
+/* r19: accessible narrative; black italic manuscript links in parentheses only. */
+.ideas-essay-prose p.ideas-explainer-paragraph { margin:0 0 26px; line-height:1.98; }
+.ideas-essay-prose p.ideas-explainer-paragraph a.ideas-paper-link,
+.ideas-essay-prose .ideas-paper-link,
+.ideas-essay-prose a.ideas-paper-link:link,
+.ideas-essay-prose a.ideas-paper-link:visited,
 .ideas-essay-prose a.ideas-paper-link:hover,
 .ideas-essay-prose a.ideas-paper-link:focus-visible {
-  color: #811927 !important;
-  text-decoration: none !important;
-  border: 0 !important;
-  box-shadow: none !important;
-  background: transparent !important;
+  color:#202a26 !important;
+  font:inherit !important;
+  font-style:italic !important;
+  font-weight:400 !important;
+  text-decoration:none !important;
+  text-decoration-color:transparent !important;
+  border:0 !important;
+  border-bottom:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  padding:0 !important;
 }
-.ideas-essay-prose a.ideas-paper-link:focus-visible {
-  outline: 2px solid #a32230;
-  outline-offset: 3px;
-}
+.ideas-essay-prose a.ideas-paper-link em { color:#202a26 !important; font-style:italic !important; font-weight:400 !important; text-decoration:none !important; }
+.ideas-essay-prose a.ideas-paper-link:hover em,
+.ideas-essay-prose a.ideas-paper-link:focus-visible em {text-decoration:underline !important; text-decoration-thickness:1px !important; text-underline-offset:3px;}
+.ideas-essay-prose .idea-link-arrow {display:none!important;}
+@media(max-width:750px){.ideas-essay-prose p.ideas-explainer-paragraph{line-height:1.88;margin-bottom:23px}}
