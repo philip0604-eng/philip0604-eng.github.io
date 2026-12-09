@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-06-120-papers-complete-editorial-guide-r16",
+  "release": "2026-12-09-120-papers-r32-monetary-design-extended",
   "total_papers": 120,
   "previous_papers": 110,
   "new_papers": 10,
@@ -265,5 +265,11 @@
     "economics-of-ai-monetization",
     "economics-of-human-nature"
   ],
-  "recent_legacy_count": 10
+  "recent_legacy_count": 10,
+  "revised_manuscript": {
+    "slug": "monetary-design-and-inflation",
+    "pages": 99,
+    "bytes": 1987473,
+    "sha256": "2fbfd01a07c6b23c6048dcd8d2c0c9912d673f18762c5ba89cb9245d55495c77"
+  }
 }
