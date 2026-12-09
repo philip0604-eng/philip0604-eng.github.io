@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-10-120-papers-r33-homepage-interactions",
+  "release": "2026-12-10-120-papers-r34-signature-research",
   "total_papers": 120,
   "previous_papers": 110,
   "new_papers": 10,
@@ -273,7 +273,12 @@
     "sha256": "2fbfd01a07c6b23c6048dcd8d2c0c9912d673f18762c5ba89cb9245d55495c77"
   },
   "homepage_interactions": {
-    "contact": "Native dialog with copy, mail app and Gmail; about anchor fallback",
-    "focus_arrow": "#featured"
+    "contact": "Native dialog with copy, mail app and Gmail; about anchor fallback"
+  },
+  "homepage_signature_research": {
+    "label": "SIGNATURE RESEARCH",
+    "slug": "reframing-global-fiscal-architecture",
+    "numbering": false,
+    "external_arrow": false
   }
 }
