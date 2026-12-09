@@ -1,0 +1,1 @@
+r28 업데이트: 저장소 루트의 index.html, site-version.html 두 파일을 덮어쓰고 Commit → Push origin. 기본 CSS와 변경 CSS, 하늘 배경 및 기존 07/08 삽화는 index.html 내장. 기존 논문 파일과 JS 및 research.json은 삭제하지 마세요. 이 ZIP은 전체 사이트가 아니라 업데이트 전용입니다.
