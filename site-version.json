@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-10-120-papers-r34-signature-research",
+  "release": "2026-12-10-120-papers-r36-white-red",
   "total_papers": 120,
   "previous_papers": 110,
   "new_papers": 10,
@@ -280,5 +280,13 @@
     "slug": "reframing-global-fiscal-architecture",
     "numbering": false,
     "external_arrow": false
+  },
+  "homepage_palette": {
+    "background": "#ffffff",
+    "text": "#101010",
+    "signature_card": "#c6000b",
+    "signature_text": "#ffffff",
+    "buttons": "#ffcc00",
+    "headline_accent": "#b98500"
   }
 }
