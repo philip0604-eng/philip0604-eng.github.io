@@ -331,3 +331,8 @@ img,svg{max-width:100%}h1,h2,h3,p,blockquote{margin:0}p{font-size:15px}.wrap{max
 .paper-access-hint{font-size:11px;color:#6b7f72;line-height:1.5}
 .document-callout .paper-download-inline{margin-left:9px;white-space:nowrap;flex-shrink:0}
 @media(max-width:565px){.paper-access-buttons{align-items:stretch}.paper-access-buttons .btn{flex:1 1 100%;padding:14px 17px}.document-callout .paper-download-inline{margin-left:0;white-space:normal}}
+
+/* r40 — thin yellow frame around the complete brand lockup. */
+#site-header a.brand{outline:1px solid #ffcc00;outline-offset:5px;}
+#site-header a.brand:focus-visible{outline:2px solid #171717;outline-offset:5px;}
+@media(max-width:600px){#site-header a.brand{outline-offset:3px;}}
