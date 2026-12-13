@@ -1,21 +1,21 @@
 {
-  "release": "2026-12-06-120-papers-pdf-access-r13",
+  "release": "2026-12-13-200-papers-r37",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 120,
-  "unique_papers": 120,
+  "total_papers": 200,
+  "unique_papers": 200,
   "field_counts": {
-    "Monetary Architecture": 30,
-    "Global Development": 20,
-    "Inequality": 16,
-    "Fiscal & Financial Stability": 25,
-    "Innovation": 17,
-    "Political Economy": 12
+    "Monetary Architecture": 35,
+    "Global Development": 35,
+    "Inequality": 36,
+    "Fiscal & Financial Stability": 40,
+    "Innovation": 37,
+    "Political Economy": 17
   },
   "fields": [
     {
       "field": "Monetary Architecture",
-      "count": 30,
-      "description": "Purpose-bound money, monetary institutions, inflation, and the architecture of economic coordination.",
+      "count": 35,
+      "description": "Monetary design, interest rates, direct intervention, stabilization reserves and purpose-oriented allocation.",
       "papers": [
         {
           "order": 1,
@@ -166,13 +166,38 @@
           "order": 30,
           "slug": "the-temporal-architecture-of-monetary-policy",
           "title": "The Temporal Architecture of Monetary Policy"
+        },
+        {
+          "order": 31,
+          "slug": "the-limits-of-interest-rate-policy",
+          "title": "The Limits of Interest Rate Policy"
+        },
+        {
+          "order": 32,
+          "slug": "the-theory-of-direct-monetary-intervention",
+          "title": "The Theory of Direct Monetary Intervention"
+        },
+        {
+          "order": 33,
+          "slug": "the-economics-of-monetary-stabilization-reserves",
+          "title": "The Economics of Monetary Stabilization Reserves"
+        },
+        {
+          "order": 34,
+          "slug": "the-theory-of-optimal-monetary-allocation",
+          "title": "The Theory of Optimal Monetary Allocation"
+        },
+        {
+          "order": 35,
+          "slug": "the-theory-of-optimal-monetary-control",
+          "title": "The Theory of Optimal Monetary Control"
         }
       ]
     },
     {
       "field": "Global Development",
-      "count": 20,
-      "description": "Global access, productive opportunity, public infrastructure, and economic development.",
+      "count": 35,
+      "description": "Global production networks, trade integration, industrial incubation, environmental technology and development.",
       "papers": [
         {
           "order": 1,
@@ -273,13 +298,88 @@
           "order": 20,
           "slug": "housing-as-a-lifetime-entitlement",
           "title": "Housing as a Lifetime Entitlement"
+        },
+        {
+          "order": 21,
+          "slug": "beyond-conventional-industrialization",
+          "title": "Beyond Conventional Industrialization"
+        },
+        {
+          "order": 22,
+          "slug": "the-globally-assembled-enterprise",
+          "title": "The Globally Assembled Enterprise"
+        },
+        {
+          "order": 23,
+          "slug": "the-economics-of-global-knowledge-circulation",
+          "title": "The Economics of Global Knowledge Circulation"
+        },
+        {
+          "order": 24,
+          "slug": "the-world-innovation-agency",
+          "title": "The World Innovation Agency"
+        },
+        {
+          "order": 25,
+          "slug": "the-dynamics-of-global-industrial-convergence",
+          "title": "The Dynamics of Global Industrial Convergence"
+        },
+        {
+          "order": 26,
+          "slug": "the-historical-asymmetry-of-green-industrialization",
+          "title": "The Historical Asymmetry of Green Industrialization"
+        },
+        {
+          "order": 27,
+          "slug": "global-corporate-profit-taxation-and-environmental-finance",
+          "title": "Global Corporate Profit Taxation and Environmental Finance"
+        },
+        {
+          "order": 28,
+          "slug": "the-economics-of-global-green-technology-diffusion",
+          "title": "The Economics of Global Green Technology Diffusion"
+        },
+        {
+          "order": 29,
+          "slug": "the-theory-of-environmental-standards-and-conditional-carbon-taxation",
+          "title": "The Theory of Environmental Standards and Conditional Carbon Taxation"
+        },
+        {
+          "order": 30,
+          "slug": "designing-a-global-environmental-economy",
+          "title": "Designing a Global Environmental Economy"
+        },
+        {
+          "order": 31,
+          "slug": "the-political-economy-of-geoeconomic-fragmentation",
+          "title": "The Political Economy of Geoeconomic Fragmentation"
+        },
+        {
+          "order": 32,
+          "slug": "the-theory-of-optimal-globalization-speed",
+          "title": "The Theory of Optimal Globalization Speed"
+        },
+        {
+          "order": 33,
+          "slug": "the-economics-of-industrial-incubation",
+          "title": "The Economics of Industrial Incubation"
+        },
+        {
+          "order": 34,
+          "slug": "from-fragmentation-to-development",
+          "title": "From Fragmentation to Development"
+        },
+        {
+          "order": 35,
+          "slug": "redesigning-the-global-trade-order",
+          "title": "Redesigning the Global Trade Order"
         }
       ]
     },
     {
       "field": "Inequality",
-      "count": 16,
-      "description": "Wealth, opportunity, human dignity, labor, and the institutions of redistribution.",
+      "count": 36,
+      "description": "Lifecycle poverty, retirement security, welfare delivery and access to a flourishing life.",
       "papers": [
         {
           "order": 1,
@@ -360,13 +460,113 @@
           "order": 16,
           "slug": "unequal-wealth-equal-humanity",
           "title": "Unequal Wealth, Equal Humanity"
+        },
+        {
+          "order": 17,
+          "slug": "the-economics-of-childhood-poverty",
+          "title": "The Economics of Childhood Poverty"
+        },
+        {
+          "order": 18,
+          "slug": "the-economics-of-educational-disadvantage",
+          "title": "The Economics of Educational Disadvantage"
+        },
+        {
+          "order": 19,
+          "slug": "the-economics-of-unemployment",
+          "title": "The Economics of Unemployment"
+        },
+        {
+          "order": 20,
+          "slug": "the-economics-of-low-earnings",
+          "title": "The Economics of Low Earnings"
+        },
+        {
+          "order": 21,
+          "slug": "the-economics-of-retirement-insecurity",
+          "title": "The Economics of Retirement Insecurity"
+        },
+        {
+          "order": 22,
+          "slug": "beyond-contributory-pensions",
+          "title": "Beyond Contributory Pensions"
+        },
+        {
+          "order": 23,
+          "slug": "the-theory-of-optimal-mandatory-investment",
+          "title": "The Theory of Optimal Mandatory Investment"
+        },
+        {
+          "order": 24,
+          "slug": "the-theory-of-optimal-pension-redistribution",
+          "title": "The Theory of Optimal Pension Redistribution"
+        },
+        {
+          "order": 25,
+          "slug": "retirement-security-without-economic-distortion",
+          "title": "Retirement Security without Economic Distortion"
+        },
+        {
+          "order": 26,
+          "slug": "pensions-in-the-age-of-automation",
+          "title": "Pensions in the Age of Automation"
+        },
+        {
+          "order": 27,
+          "slug": "the-economics-of-cultural-abundance",
+          "title": "The Economics of Cultural Abundance"
+        },
+        {
+          "order": 28,
+          "slug": "the-economics-of-family-togetherness",
+          "title": "The Economics of Family Togetherness"
+        },
+        {
+          "order": 29,
+          "slug": "the-economics-of-engineered-nature",
+          "title": "The Economics of Engineered Nature"
+        },
+        {
+          "order": 30,
+          "slug": "the-economics-of-shared-leisure",
+          "title": "The Economics of Shared Leisure"
+        },
+        {
+          "order": 31,
+          "slug": "the-economics-of-spiritual-well-being",
+          "title": "The Economics of Spiritual Well-Being"
+        },
+        {
+          "order": 32,
+          "slug": "the-economics-of-welfare-distribution",
+          "title": "The Economics of Welfare Distribution"
+        },
+        {
+          "order": 33,
+          "slug": "the-architecture-of-purpose-bound-social-support",
+          "title": "The Architecture of Purpose-Bound Social Support"
+        },
+        {
+          "order": 34,
+          "slug": "the-economics-of-personalized-social-entitlements",
+          "title": "The Economics of Personalized Social Entitlements"
+        },
+        {
+          "order": 35,
+          "slug": "the-market-infrastructure-of-welfare",
+          "title": "The Market Infrastructure of Welfare"
+        },
+        {
+          "order": 36,
+          "slug": "the-macroeconomics-of-welfare-delivery",
+          "title": "The Macroeconomics of Welfare Delivery"
         }
       ]
     },
     {
       "field": "Fiscal & Financial Stability",
-      "count": 25,
-      "description": "Sovereign finance, banking resilience, credit markets, and systemic stabilization.",
+      "count": 40,
+      "description": "Sovereign finance, public capital, credit guarantees, banking resilience and countercyclical intervention.",
       "papers": [
         {
           "order": 1,
@@ -492,13 +692,88 @@
           "order": 25,
           "slug": "the-monetary-architecture-of-public-ownership",
           "title": "The Monetary Architecture of Public Ownership"
+        },
+        {
+          "order": 26,
+          "slug": "from-taxation-to-capital-accumulation",
+          "title": "From Taxation to Capital Accumulation"
+        },
+        {
+          "order": 27,
+          "slug": "the-theory-of-optimal-taxation-under-public-wealth",
+          "title": "The Theory of Optimal Taxation under Public Wealth"
+        },
+        {
+          "order": 28,
+          "slug": "the-economics-of-sovereign-investment",
+          "title": "The Economics of Sovereign Investment"
+        },
+        {
+          "order": 29,
+          "slug": "the-theory-of-optimal-sovereign-hedging",
+          "title": "The Theory of Optimal Sovereign Hedging"
+        },
+        {
+          "order": 30,
+          "slug": "beyond-tax-financed-government",
+          "title": "Beyond Tax-Financed Government"
+        },
+        {
+          "order": 31,
+          "slug": "beyond-creditworthiness",
+          "title": "Beyond Creditworthiness"
+        },
+        {
+          "order": 32,
+          "slug": "the-financial-decelerator",
+          "title": "The Financial Decelerator"
+        },
+        {
+          "order": 33,
+          "slug": "the-economics-of-guaranteed-enterprise",
+          "title": "The Economics of Guaranteed Enterprise"
+        },
+        {
+          "order": 34,
+          "slug": "the-global-guarantee-union",
+          "title": "The Global Guarantee Union"
+        },
+        {
+          "order": 35,
+          "slug": "the-monetary-architecture-of-financial-guarantees",
+          "title": "The Monetary Architecture of Financial Guarantees"
+        },
+        {
+          "order": 36,
+          "slug": "the-theory-of-countercyclical-sovereign-investment",
+          "title": "The Theory of Countercyclical Sovereign Investment"
+        },
+        {
+          "order": 37,
+          "slug": "global-capital-flows-and-sovereign-market-stabilization",
+          "title": "Global Capital Flows and Sovereign Market Stabilization"
+        },
+        {
+          "order": 38,
+          "slug": "the-dynamics-of-sovereign-capital-accumulation",
+          "title": "The Dynamics of Sovereign Capital Accumulation"
+        },
+        {
+          "order": 39,
+          "slug": "optimal-sovereign-portfolio-intervention",
+          "title": "Optimal Sovereign Portfolio Intervention"
+        },
+        {
+          "order": 40,
+          "slug": "the-sovereign-foundations-of-financial-stability",
+          "title": "The Sovereign Foundations of Financial Stability"
         }
       ]
     },
     {
       "field": "Innovation",
-      "count": 17,
-      "description": "Technology, market design, industrial coordination, and new forms of productive investment.",
+      "count": 37,
+      "description": "AI ownership, entrepreneurship, education, strategic market creation and productive investment.",
       "papers": [
         {
           "order": 1,
@@ -584,13 +859,113 @@
           "order": 17,
           "slug": "the-paradox-of-robotic-abundance",
           "title": "The Paradox of Robotic Abundance"
+        },
+        {
+          "order": 18,
+          "slug": "the-democratization-of-entrepreneurship",
+          "title": "The Democratization of Entrepreneurship"
+        },
+        {
+          "order": 19,
+          "slug": "the-theory-of-optimal-public-credit-guarantees",
+          "title": "The Theory of Optimal Public Credit Guarantees"
+        },
+        {
+          "order": 20,
+          "slug": "the-market-design-of-entrepreneurial-entry",
+          "title": "The Market Design of Entrepreneurial Entry"
+        },
+        {
+          "order": 21,
+          "slug": "the-economics-of-shared-business-infrastructure",
+          "title": "The Economics of Shared Business Infrastructure"
+        },
+        {
+          "order": 22,
+          "slug": "the-economics-of-entrepreneurial-transition",
+          "title": "The Economics of Entrepreneurial Transition"
+        },
+        {
+          "order": 23,
+          "slug": "the-economics-of-mathematical-education",
+          "title": "The Economics of Mathematical Education"
+        },
+        {
+          "order": 24,
+          "slug": "the-economics-of-engineering-education",
+          "title": "The Economics of Engineering Education"
+        },
+        {
+          "order": 25,
+          "slug": "the-economics-of-economic-education",
+          "title": "The Economics of Economic Education"
+        },
+        {
+          "order": 26,
+          "slug": "the-economics-of-management-education",
+          "title": "The Economics of Management Education"
+        },
+        {
+          "order": 27,
+          "slug": "the-economics-of-humanistic-education",
+          "title": "The Economics of Humanistic Education"
+        },
+        {
+          "order": 28,
+          "slug": "beyond-price",
+          "title": "Beyond Price"
+        },
+        {
+          "order": 29,
+          "slug": "when-price-creates-value",
+          "title": "When Price Creates Value"
+        },
+        {
+          "order": 30,
+          "slug": "beyond-the-supply-curve",
+          "title": "Beyond the Supply Curve"
+        },
+        {
+          "order": 31,
+          "slug": "the-economics-of-market-creation",
+          "title": "The Economics of Market Creation"
+        },
+        {
+          "order": 32,
+          "slug": "a-general-theory-of-strategically-constructed-markets",
+          "title": "A General Theory of Strategically Constructed Markets"
+        },
+        {
+          "order": 33,
+          "slug": "beyond-circular-finance",
+          "title": "Beyond Circular Finance"
+        },
+        {
+          "order": 34,
+          "slug": "the-rise-of-strategic-financial-ownership",
+          "title": "The Rise of Strategic Financial Ownership"
+        },
+        {
+          "order": 35,
+          "slug": "the-sovereign-shareholder",
+          "title": "The Sovereign Shareholder"
+        },
+        {
+          "order": 36,
+          "slug": "the-socialization-of-ai-capital-returns",
+          "title": "The Socialization of AI Capital Returns"
+        },
+        {
+          "order": 37,
+          "slug": "redesigning-capitalism-for-the-ai-age",
+          "title": "Redesigning Capitalism for the AI Age"
         }
       ]
     },
     {
       "field": "Political Economy",
-      "count": 12,
-      "description": "Political institutions, collective choice, taxation, and the social purpose of economic systems.",
+      "count": 17,
+      "description": "Taxation, occupational identity, strategic behavior, collective choice and human cooperation.",
       "papers": [
         {
           "order": 1,
@@ -651,6 +1026,31 @@
           "order": 12,
           "slug": "the-theory-of-optimal-shared-sovereignty",
           "title": "The Theory of Optimal Shared Sovereignty"
+        },
+        {
+          "order": 13,
+          "slug": "the-economics-of-tax-resistance",
+          "title": "The Economics of Tax Resistance"
+        },
+        {
+          "order": 14,
+          "slug": "the-economics-of-status-based-labor-supply",
+          "title": "The Economics of Status-Based Labor Supply"
+        },
+        {
+          "order": 15,
+          "slug": "corporate-taxation-and-strategic-competition",
+          "title": "Corporate Taxation and Strategic Competition"
+        },
+        {
+          "order": 16,
+          "slug": "beyond-the-laffer-curve",
+          "title": "Beyond the Laffer Curve"
+        },
+        {
+          "order": 17,
+          "slug": "the-theory-of-optimal-taxation-beyond-monetary-incentives",
+          "title": "The Theory of Optimal Taxation beyond Monetary Incentives"
         }
       ]
     }

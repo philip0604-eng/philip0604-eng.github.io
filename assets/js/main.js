@@ -473,7 +473,7 @@
   "monetary-architecture": {
     "label": "Monetary Architecture",
     "title": "How does monetary architecture change economic outcomes?",
-    "intro": "This research field currently contains 30 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field contains 35 manuscripts. Money shapes outcomes through the rights attached to purchasing power, the transmission of interest rates, direct intervention and the capacity of production to respond.",
     "papers": [
       [
         "a-dynamic-general-equilibrium-theory-of-purpose-bound-money",
@@ -624,13 +624,38 @@
         "the-temporal-architecture-of-monetary-policy",
         "SELECTED MANUSCRIPT",
         "Examines delayed effects arising from contractual maturities, repricing and refinancing."
+      ],
+      [
+        "the-limits-of-interest-rate-policy",
+        "ADDITIONAL RESEARCH",
+        "The principal instrument of modern monetary policy is an administered short-term interest rate. Its ultimate objectives, however, are expressed in variables that the monetary authority does not administer: the price level, employment, output, private leverage, and the composition of expenditure."
+      ],
+      [
+        "the-theory-of-direct-monetary-intervention",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of direct monetary intervention in which a statutory stabilization authority may increase household and enterprise purchasing power through nonrepayable transfers and withdraw purchasing power through temporary levies. The instrument supplements rather than replaces interest-rate policy."
+      ],
+      [
+        "the-economics-of-monetary-stabilization-reserves",
+        "ADDITIONAL RESEARCH",
+        "A monetary authority need not accumulate private purchasing power before it can provide a nonrepayable domestic-currency payment. Yet an unconstrained ability to issue currency is not equivalent to unlimited macroeconomic stabilization capacity."
+      ],
+      [
+        "the-theory-of-optimal-monetary-allocation",
+        "ADDITIONAL RESEARCH",
+        "Monetary intervention changes the amount, destination, and timing of purchasing power. This paper develops a theory of optimal monetary allocation in which rate policy and unrestricted transfers or levies coexist with nonconvertible, purpose-oriented purchasing rights."
+      ],
+      [
+        "the-theory-of-optimal-monetary-control",
+        "ADDITIONAL RESEARCH",
+        "This paper develops an integrated theory of monetary stabilization in which conventional interest-rate policy coexists with direct monetary payments and actual countercyclical levies, a dynamically authorized ceiling on net monetary interventions, and purpose-oriented purchasing rights. The ceiling constitutes unused legal issuance authority, not previously accumulated public wealth."
       ]
     ]
   },
   "global-development": {
     "label": "Global Development",
     "title": "What expands opportunity in developing economies?",
-    "intro": "This research field currently contains 20 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field contains 35 manuscripts. Development depends on access to productive capabilities, global enterprise networks, appropriately sequenced trade integration and affordable environmental technology.",
     "papers": [
       [
         "access-over-output",
@@ -731,13 +756,88 @@
         "housing-as-a-lifetime-entitlement",
         "NEW IN THE ARCHIVE",
         "A development-finance model of publicly owned housing that grants secure rent-free occupancy for life while testing long-run fiscal sustainability."
+      ],
+      [
+        "beyond-conventional-industrialization",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a conditional theory of economic development through global orchestration: latecomer enterprises gain access to internationally dispersed productive functions before accumulating all of them at home, while retaining substantive resident strategic control. A complementary-task entry model, endogenous demand and financing constraints distinguish commercial viability from physical feasibility."
+      ],
+      [
+        "the-globally-assembled-enterprise",
+        "ADDITIONAL RESEARCH",
+        "This paper studies the organizational architecture of a latecomer-owned enterprise that combines specialized business functions across national borders while retaining substantive strategic control in its home economy. Unlike an export-first or manufacturing-first account of internationalization, the object of analysis is an enterprise assembled around an initially distributed set of capabilities: design, branding, manufacturing, logistics, and a headquarters responsible for strategy and capital allocation."
+      ],
+      [
+        "the-economics-of-global-knowledge-circulation",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of knowledge circulation for enterprises headquartered in developing economies that obtain specialized capabilities through foreign hubs. It distinguishes acquisition by workers, voluntary return or remote contribution, and organizational embedding through complementary local resources."
+      ],
+      [
+        "the-world-innovation-agency",
+        "ADDITIONAL RESEARCH",
+        "A promising entrepreneurial project in a developing economy may lack both the funding and the relationships needed to organize a global executive team. This paper proposes a World Innovation Agency (WIA) to certify and match experienced professionals with founders, facilitate overseas functional hubs and voluntary apprenticeships, and mobilize independent financiers."
+      ],
+      [
+        "the-dynamics-of-global-industrial-convergence",
+        "ADDITIONAL RESEARCH",
+        "Can global enterprise orchestration change the long-run distribution of industrial capacity and resident prosperity? This paper models enterprise density, retained surplus, shared specialist hubs, supplier capability and learning."
+      ],
+      [
+        "the-historical-asymmetry-of-green-industrialization",
+        "ADDITIONAL RESEARCH",
+        "Industrialization has taken place under historically unequal environmental constraints. Early industrializers accumulated capital, technology, and organizational capability during periods when environmental regulation was often less restrictive than it is today."
+      ],
+      [
+        "global-corporate-profit-taxation-and-environmental-finance",
+        "ADDITIONAL RESEARCH",
+        "Climate finance requires not only a shared environmental objective but also a credible fiscal institution. This paper develops a Global Corporate Profit Levy, a coordinated, nationally administered assessment on adjusted positive corporate profits across sectors, earmarked for verified environmental technology investment in developing economies."
+      ],
+      [
+        "the-economics-of-global-green-technology-diffusion",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a framework for international diffusion of environmental technology financed through a dedicated multilateral facility. Taking the fiscal budget and legal environmental obligations as given, it studies the distinct barriers to adoption: insufficient private project value, binding financing capacity, supplier market power, scarce implementation resources, and local absorptive capability."
+      ],
+      [
+        "the-theory-of-environmental-standards-and-conditional-carbon-taxation",
+        "ADDITIONAL RESEARCH",
+        "This paper investigates an environmental regulatory architecture in which financial capacity, legal obligation, and the price of excessive pollution are governed by distinct instruments. The proposed arrangement finances green technology access through an internationally coordinated levy on positive corporate profits; imposes legally enforceable environmental performance standards; and applies an administrative penalty together with a conditional carbon tax to emissions exceeding the applicable limit."
+      ],
+      [
+        "designing-a-global-environmental-economy",
+        "ADDITIONAL RESEARCH",
+        "This paper integrates an internationally coordinated assessment on positive corporate profits, targeted environmental technology grants, legally enforceable performance standards, administrative fines and conditional excess-emissions taxation within a two-region, two-sector recursive dynamic general-equilibrium framework. The model links inherited capital, installed clean capability, operating abatement, competitive local labor markets, international transfers, reserve-constrained project financing and aggregate physical emissions."
+      ],
+      [
+        "the-political-economy-of-geoeconomic-fragmentation",
+        "ADDITIONAL RESEARCH",
+        "This paper examines whether the reorganization of trade along geopolitical lines can create industrial-development opportunities for third economies despite imposing costs on global integration. A two-power restriction game separates material welfare, expected security benefits and relative economic advantage."
+      ],
+      [
+        "the-theory-of-optimal-globalization-speed",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of the speed, rather than merely the extent, of international market integration. The starting point is an asymmetry: foreign competition can arrive almost immediately after a trade-policy change, whereas productive capability, financial resilience, and occupational mobility accumulate over time."
+      ],
+      [
+        "the-economics-of-industrial-incubation",
+        "ADDITIONAL RESEARCH",
+        "This paper studies industrial incubation as the conversion of a temporary market opportunity into a durable, independently viable firm. The central question is not whether protection raises domestic sales, but whether a policy changes the probability that firms acquire productive, organizational, and commercial capabilities before their initial financial resources are exhausted."
+      ],
+      [
+        "from-fragmentation-to-development",
+        "ADDITIONAL RESEARCH",
+        "Geoeconomic fragmentation can alter the relative attractiveness of production locations without necessarily increasing global demand or productive efficiency. This paper asks when a developing economy can transform the relocation of production into a durable expansion of its own productive capabilities."
+      ],
+      [
+        "redesigning-the-global-trade-order",
+        "ADDITIONAL RESEARCH",
+        "The international trading system confronts a dual challenge. Geopolitical fragmentation can undermine the benefits of specialization and competition, yet rapid exposure to mature foreign producers can also eliminate young productive capabilities before they have had time to develop."
       ]
     ]
   },
   "inequality": {
     "label": "Inequality",
     "title": "How can structural inequality be reduced?",
-    "intro": "This research field currently contains 16 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field contains 36 manuscripts. Disadvantage accumulates across the lifecycle; pension design, accessible cultural infrastructure and personalized welfare delivery can help interrupt that process.",
     "papers": [
       [
         "beyond-universal-basic-income-can-purpose-bound-transfers-deliver-more-welfare-with-less-inflation",
@@ -818,13 +918,113 @@
         "unequal-wealth-equal-humanity",
         "NEW IN THE ARCHIVE",
         "Distinguishes legitimate paid cooperation from the sale of inalienable rights, combining a universal social floor with market incentives."
+      ],
+      [
+        "the-economics-of-childhood-poverty",
+        "ADDITIONAL RESEARCH",
+        "Childhood poverty is a shortage of developmental opportunities as well as household income. Children cannot choose their parents’ resources or local service environment, yet these circumstances can shape later economic outcomes."
+      ],
+      [
+        "the-economics-of-educational-disadvantage",
+        "ADDITIONAL RESEARCH",
+        "Educational inequality reflects differences in school resources and in supplementary services that households can purchase: individual instruction, remediation, career exploration, and admissions advice. This paper proposes high-quality, tuition-free or low-cost public instruction, free supplementary learning, public career and admissions counseling, and regulated competition among public providers."
+      ],
+      [
+        "the-economics-of-unemployment",
+        "ADDITIONAL RESEARCH",
+        "Unemployment is not merely the absence of current earnings. For individuals without tertiary qualifications, occupational skills, reliable information about employers, or access to professional networks, unemployment can prevent the acquisition of the experience on which subsequent earnings depend."
+      ],
+      [
+        "the-economics-of-low-earnings",
+        "ADDITIONAL RESEARCH",
+        "Employment is not sufficient to guarantee economic security. Workers with low earnings can remain exposed to unaffordable housing, food and medical care, and the resulting depletion of liquid resources can transmit disadvantage into later life."
+      ],
+      [
+        "the-economics-of-retirement-insecurity",
+        "ADDITIONAL RESEARCH",
+        "Retirement insecurity is often the delayed consequence of disadvantage during working life. A pension linked to contributions can insure longevity while transmitting differences in earnings, employment and saving capacity into old age."
+      ],
+      [
+        "beyond-contributory-pensions",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a collective funded pension in which contributions depend on economic capacity during working life and benefits depend on economic need in retirement. Mandatory earnings-linked contributions accumulate in a common, legally dedicated investment fund, while eligibility establishes a basic pension and a resource-tested supplement rather than an individually proportional asset claim."
+      ],
+      [
+        "the-theory-of-optimal-mandatory-investment",
+        "ADDITIONAL RESEARCH",
+        "How much of working-life earnings should be automatically invested in a pooled retirement institution when pension benefits need not be proportional to contributions? This paper derives a theory of the optimal compulsory contribution rate under a collective funded pension."
+      ],
+      [
+        "the-theory-of-optimal-pension-redistribution",
+        "ADDITIONAL RESEARCH",
+        "How should a funded public pension allocate a given pool of retirement resources when entitlement is not proportional to lifetime contributions? This paper develops an optimal resource-tested benefit schedule in which current income, accessible assets, housing services and unavoidable expenditure jointly determine economic need."
+      ],
+      [
+        "retirement-security-without-economic-distortion",
+        "ADDITIONAL RESEARCH",
+        "Can a collectively funded pension distribute benefits according to retirement need without undermining the economic activities that create private resources and finance social insurance? We study a dedicated retirement investment fund with earnings-related compulsory contributions and a basic entitlement supplemented by a resource-tested pension."
+      ],
+      [
+        "pensions-in-the-age-of-automation",
+        "ADDITIONAL RESEARCH",
+        "Can an earnings-financed pension retain its redistributive function when automation changes the distribution of factor income and population ageing raises retirement obligations? We study a dedicated collective retirement investment fund that receives compulsory contributions according to economic capacity and allocates pensions according to retirement need."
+      ],
+      [
+        "the-economics-of-cultural-abundance",
+        "ADDITIONAL RESEARCH",
+        "Can households with modest incomes nevertheless enjoy culturally rich lives? This paper develops an economics of cultural abundance in which libraries, galleries, museums, concert halls, and other shared institutions are durable assets that repeatedly generate opportunities for valuable experiences."
+      ],
+      [
+        "the-economics-of-family-togetherness",
+        "ADDITIONAL RESEARCH",
+        "Can a household with modest income nonetheless afford a rich family life? This paper studies a Family Togetherness Credit, a voluntarily used, income-adjusted point-of-sale subsidy for shared meals, cinema, cultural outings, and other eligible activities."
+      ],
+      [
+        "the-economics-of-engineered-nature",
+        "ADDITIONAL RESEARCH",
+        "Can a person with modest income enjoy a beautiful, tranquil, and restorative physical environment? This paper develops a framework for deliberate investment in urban ecological capital: forests, gardens, parks, shade corridors, and accessible green networks."
+      ],
+      [
+        "the-economics-of-shared-leisure",
+        "ADDITIONAL RESEARCH",
+        "Can a person of modest means participate in the collective enjoyment of live sport without owning a car, purchasing expensive season tickets, or relying on affluent friends? This paper develops an economic framework for accessible spectator sport, integrating the allocation of scarce seats, coordinated leisure, transport networks, and durable venue capital."
+      ],
+      [
+        "the-economics-of-spiritual-well-being",
+        "ADDITIONAL RESEARCH",
+        "Can people of modest means enjoy a rich inner life without purchasing expensive retreats, sacrificing essential earnings, or accepting a belief they do not share? This paper develops a public-economic framework for voluntary access to religious learning, philosophical inquiry, contemplation, and pastoral support."
+      ],
+      [
+        "the-economics-of-welfare-distribution",
+        "ADDITIONAL RESEARCH",
+        "This paper develops an economic framework for welfare delivery that separates the financing of social entitlements from their allocation, authorization, settlement and real provision. It proposes purpose-bounded welfare support as a conditional public claim, denominated in domestic currency and exercisable through existing cards, mobile wallets or assisted channels."
+      ],
+      [
+        "the-architecture-of-purpose-bound-social-support",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a national, funding-independent architecture for purpose-bound social support. Multiple legally distinct public contribution limits can be exercised through ordinary payment credentials without issuing a new currency or requiring a global monetary authority."
+      ],
+      [
+        "the-economics-of-personalized-social-entitlements",
+        "ADDITIONAL RESEARCH",
+        "This paper studies the allocation of purpose-bound social support through a universal participation interface. Equal access to an ordinary payment channel is separated from the level of legal assistance, which may vary by income, wealth, household composition, lifecycle state and verified need."
+      ],
+      [
+        "the-market-infrastructure-of-welfare",
+        "ADDITIONAL RESEARCH",
+        "A welfare entitlement is valuable only to the extent that it can be converted into an accessible, appropriately priced and adequate-quality service. This paper develops the supply-side economics of a funding-neutral, purpose-bound social support architecture that operates through existing payment instruments without requiring monetary reform."
+      ],
+      [
+        "the-macroeconomics-of-welfare-delivery",
+        "ADDITIONAL RESEARCH",
+        "This paper investigates whether purpose-bound social support delivered through existing payment infrastructure can become a bounded macroeconomic stabilization instrument without monetary reform. It separates a protected structural floor from a state-contingent overlay and distinguishes transaction-level funding neutrality from financing-dependent equilibrium effects."
       ]
     ]
   },
   "fiscal-financial-stability": {
     "label": "Fiscal & Financial Stability",
     "title": "What strengthens fiscal and financial resilience?",
-    "intro": "This research field currently contains 25 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field contains 40 manuscripts. Financial resilience requires distinguishing liquidity from solvency and combining credible guarantees, public capital, fiscal safeguards and disciplined market intervention.",
     "papers": [
       [
         "a-new-architecture-for-financial-stability",
@@ -950,13 +1150,88 @@
         "the-monetary-architecture-of-public-ownership",
         "SELECTED MANUSCRIPT",
         "Separates the public ownership decision from the money-creation and fiscal-financing decisions."
+      ],
+      [
+        "from-taxation-to-capital-accumulation",
+        "ADDITIONAL RESEARCH",
+        "Can a government convert progressive tax receipts into a lasting financial endowment without sacrificing current public services or fiscal stability? We develop a unified stochastic overlapping-generations general equilibrium with heterogeneous household productivity, endogenous private saving, domestic factor prices, public foreign-asset accumulation, portfolio selection and fiscal withdrawals."
+      ],
+      [
+        "the-theory-of-optimal-taxation-under-public-wealth",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of optimal taxation when the government holds a publicly owned financial endowment. Public investment income relaxes the fiscal constraint but does not eliminate the redistributive function of taxation."
+      ],
+      [
+        "the-economics-of-sovereign-investment",
+        "ADDITIONAL RESEARCH",
+        "This paper studies the institutional and portfolio architecture of a sovereign investment authority funded by appropriated tax revenue. Unlike reserve managers or pension funds, the proposed authority holds collectively owned financial claims against an uncertain stream of future fiscal needs."
+      ],
+      [
+        "the-theory-of-optimal-sovereign-hedging",
+        "ADDITIONAL RESEARCH",
+        "A tax-funded sovereign investment authority is exposed to a distinctive form of risk: it may be required to finance public services precisely when the market value of its financial assets has fallen. This paper develops a theory of fiscal-contingent hedging in which the objective is not the maximization of investment returns in isolation but the preservation of public spending capacity across states of the economy."
+      ],
+      [
+        "beyond-tax-financed-government",
+        "ADDITIONAL RESEARCH",
+        "A government that capitalizes a fraction of tax revenue acquires a new fiscal instrument: a stock of marketable assets that can support public services without an immediate increase in taxation or bond issuance. Yet a transfer from a sovereign investment authority is not itself national income, and a withdrawal that preserves real principal may erode the fund relative to the economy."
+      ],
+      [
+        "beyond-creditworthiness",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a dual-track financial system in which ordinary credit remains governed by expected repayment, while every person possesses a separate, non-transferable entitlement to apply for publicly guaranteed financing necessary to preserve an adequate standard of living. The proposal does not create a universal right to borrow, erase private credit information, or convert a public promise into real resources."
+      ],
+      [
+        "the-financial-decelerator",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a macrofinancial framework for a countercyclical guarantee system that protects viable borrowers from the endogenous deterioration of credit conditions during recessions. Its organizing distinction is between the private assessment of repayment risk and the public value of preserving essential household expenditure and productive continuity."
+      ],
+      [
+        "the-economics-of-guaranteed-enterprise",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of enterprise credit guarantees in which the social justification for public risk sharing derives from the livelihoods supported by productive activity rather than the collateral wealth of business owners. A firm is not a bearer of human rights in the same sense as a natural person."
+      ],
+      [
+        "the-global-guarantee-union",
+        "ADDITIONAL RESEARCH",
+        "This paper proposes a Global Guarantee Union (GGU), a treaty-based arrangement for protecting access to essential household finance and socially valuable productive continuity when private creditworthiness deteriorates. Its central institutional innovation is to distinguish the distribution of a basic protection mandate, which follows the resident population, from the funding of that mandate, which depends on fiscal capacity and the risk of eligible exposures."
+      ],
+      [
+        "the-monetary-architecture-of-financial-guarantees",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a monetary architecture for public financial guarantees that protects essential household credit and productive continuity without equating a central bank’s capacity to create its own liabilities with the capacity to absorb economic losses."
+      ],
+      [
+        "the-theory-of-countercyclical-sovereign-investment",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of countercyclical sovereign investment in which a pre-funded public portfolio releases risky assets during excessive demand expansions, retains the proceeds in liquid reserves, and absorbs assets during disorderly reversals. A market-clearing model separates fundamental valuation from temporary order-flow pressure, allows endogenous private feedback, and derives conditions under which a two-sided rule reduces valuation distortions."
+      ],
+      [
+        "global-capital-flows-and-sovereign-market-stabilization",
+        "ADDITIONAL RESEARCH",
+        "This paper develops an open-economy extension of countercyclical sovereign investment. A pre-funded public equity portfolio releases assets during flow-induced booms and absorbs assets during reversals, while a separately governed foreign-exchange reserve account manages external settlement pressure."
+      ],
+      [
+        "the-dynamics-of-sovereign-capital-accumulation",
+        "ADDITIONAL RESEARCH",
+        "This paper investigates the public-wealth counterpart of a pre-funded, two-sided sovereign investment mandate. A consolidated balance-sheet identity separates trading, revaluation, financing and distributions."
+      ],
+      [
+        "optimal-sovereign-portfolio-intervention",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a finite-horizon decision framework for a pre-funded sovereign investment institution that can sell assets during liquidity-driven price expansions and repurchase them during dislocations. A self-financing balance sheet, local price impact, proportional execution costs and conditional valuation uncertainty generate a static no-intervention band."
+      ],
+      [
+        "the-sovereign-foundations-of-financial-stability",
+        "ADDITIONAL RESEARCH",
+        "This paper proposes an institutional complement to conventional lender-of-last-resort arrangements: a pre-funded sovereign investor that accumulates financial assets in normal times, releases some holdings during exuberant markets, and deploys accumulated liquidity against systemic dislocations. Unlike an emergency lender, an investor can acquire residual claims, absorb losses, and participate in recoveries."
       ]
     ]
   },
   "innovation": {
     "label": "Innovation",
     "title": "How can institutions accelerate innovation?",
-    "intro": "This research field currently contains 17 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field contains 37 manuscripts. Innovation depends on complementary knowledge, inclusive entrepreneurship, strategic market design and ownership structures that finance technology while preserving competition.",
     "papers": [
       [
         "market-design-for-shared-ai-infrastructure",
@@ -1042,13 +1317,113 @@
         "the-paradox-of-robotic-abundance",
         "NEW IN THE ARCHIVE",
         "Links recursive machine production with household demand, firm competition and the distribution of capital ownership in general equilibrium."
+      ],
+      [
+        "the-democratization-of-entrepreneurship",
+        "ADDITIONAL RESEARCH",
+        "Entrepreneurial opportunity is commonly allocated through a combination of individual capabilities, household wealth, access to professional services, and the willingness of financial intermediaries to bear risk. The resulting allocation need not coincide with the allocation that maximizes social surplus or expands meaningful occupational choice."
+      ],
+      [
+        "the-theory-of-optimal-public-credit-guarantees",
+        "ADDITIONAL RESEARCH",
+        "Public credit guarantees can substitute for privately held collateral without requiring the state to become a commercial lender. Yet the coverage that maximizes loan originations need not maximize social welfare: a more generous guarantee changes monitoring incentives, the composition of borrowers, the incidence of financing costs, and the exposure of public finances to common shocks."
+      ],
+      [
+        "the-market-design-of-entrepreneurial-entry",
+        "ADDITIONAL RESEARCH",
+        "A public entrepreneurship platform that expands access to capital can fail to expand productive opportunity when its participants enter the same local markets. The relevant design problem is not how to determine a compulsory number of firms in each industry, but how to coordinate publicly supported entry while preserving private discovery, occupational choice, and competition."
+      ],
+      [
+        "the-economics-of-shared-business-infrastructure",
+        "ADDITIONAL RESEARCH",
+        "The organizational advantages of large enterprises arise partly from their ability to spread the fixed costs of accounting, information systems, logistics, compliance, procurement, managerial expertise, and market development over substantial output. Small firms may possess valuable productive skills while lacking access to these complementary capabilities at an efficient scale."
+      ],
+      [
+        "the-economics-of-entrepreneurial-transition",
+        "ADDITIONAL RESEARCH",
+        "An inclusive entrepreneurial economy must address the reallocation of productive resources after entry as well as the distribution of opportunities before entry. An entrepreneur whose existing business has become unviable may nevertheless possess commercially valuable experience, transferable skills, customer relationships, and reusable assets."
+      ],
+      [
+        "the-economics-of-mathematical-education",
+        "ADDITIONAL RESEARCH",
+        "Reasoning, Technological Capability, and Long-Run Growth Donghyun Lee Independent Researcher The Economic Returns to Different Forms of Knowledge AI assistance disclosure. The author supplied the research question and conceptual direction."
+      ],
+      [
+        "the-economics-of-engineering-education",
+        "ADDITIONAL RESEARCH",
+        "Engineering education creates capabilities that can be used to design, build, operate and improve productive systems. Its economic return consequently depends not only on the earnings of graduates but also on the extent to which technical capabilities are converted into additional feasible projects, reliable infrastructure, new products and complementary employment."
+      ],
+      [
+        "the-economics-of-economic-education",
+        "ADDITIONAL RESEARCH",
+        "Economic education may generate returns through better private decisions and through the quality of institutions that govern other people’s decisions. This paper develops a framework in which economic capability improves the acquisition, interpretation and application of information about opportunity costs, incentives, constraints and equilibrium responses."
+      ],
+      [
+        "the-economics-of-management-education",
+        "ADDITIONAL RESEARCH",
+        "Management education may increase economic output not only by raising the earnings of its graduates but also by improving the organizations in which they work. This paper distinguishes portable managerial capability, authority to act, and firm-specific organizational capital."
+      ],
+      [
+        "the-economics-of-humanistic-education",
+        "ADDITIONAL RESEARCH",
+        "Humanistic education can generate returns through occupational capabilities, the quality of communication, cultural production, and the conditions under which people cooperate. This paper distinguishes the ability to evaluate evidence, the willingness to trust, and actual trustworthiness."
+      ],
+      [
+        "beyond-price",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a strategy-conditioned theory of consumer demand in which the firm can alter the object of valuation, information, access and the population of feasible buyers. A controlled price derivative is distinguished from a total derivative along a managerial policy that changes price and nonprice states jointly."
+      ],
+      [
+        "when-price-creates-value",
+        "ADDITIONAL RESEARCH",
+        "This paper proposes a managerial theory of markets in which the price is both a monetary sacrifice and a potentially observable carrier of prestige or information. A three-price architecture separates the paid price, the public reference price and the expenditure inferred by peers."
+      ],
+      [
+        "beyond-the-supply-curve",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a managerial theory of production in which the firm jointly chooses pricing, capacity, process technology, service architecture and customer acquisition. A monotonicity theorem shows that competitive offers cannot decrease with an externally given price when the feasible set and cost function are fixed, even with nonconvex production."
+      ],
+      [
+        "the-economics-of-market-creation",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a managerial theory of market creation in which firms choose interventions that change the state of a market, rather than merely optimizing within a fixed demand schedule. A logistic adoption model distinguishes controlled price effects from network feedback and establishes exact critical-mass and fold conditions."
+      ],
+      [
+        "a-general-theory-of-strategically-constructed-markets",
+        "ADDITIONAL RESEARCH",
+        "This paper proposes a modular theory of strategically constructed markets, distinguishing conditional demand, competitive offer correspondences, firm transaction loci, equilibrium policy paths and dynamic trajectories. A differentiated-product benchmark jointly endogenizes price and nonprice investment."
+      ],
+      [
+        "beyond-circular-finance",
+        "ADDITIONAL RESEARCH",
+        "The capital-intensive expansion of artificial intelligence has created new links between technological investment, supplier revenues, cloud commitments, and financial claims. This paper examines the conditions under which circular financing can weaken independent project screening and amplify common cash-flow shocks, and develops an alternative channel of independently funded primary equity supplied by strategic financial and, where appropriate, sovereign investors."
+      ],
+      [
+        "the-rise-of-strategic-financial-ownership",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of strategic financial ownership for the capital-intensive artificial intelligence economy. Rather than treating ownership as a scalar shareholding percentage, it distinguishes unhedged economic exposure, directable voting authority, bounded governance rights, and enforceable capital commitments."
+      ],
+      [
+        "the-sovereign-shareholder",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of sovereign participation in the ownership of capital-intensive artificial intelligence enterprises. It considers primary equity subscriptions by domestic and foreign public investment institutions alongside independent private capital, distinguishing commercial return, additional public benefit, and the social cost of fiscal risk."
+      ],
+      [
+        "the-socialization-of-ai-capital-returns",
+        "ADDITIONAL RESEARCH",
+        "The distributional consequences of artificial intelligence (AI) depend not only on what the technology produces, but also on who owns the claims to its residual income and how those claims are translated into household purchasing power. This paper develops a framework for the socialization of AI capital returns through a collectively owned, professionally managed investment fund, without requiring nationalization, confiscation of existing equity, or the replacement of ordinary labor-market institutions."
+      ],
+      [
+        "redesigning-capitalism-for-the-ai-age",
+        "ADDITIONAL RESEARCH",
+        "Artificial intelligence is becoming both a competitive technology business and a capital-intensive infrastructure industry. The institutions that finance its expansion therefore influence not only the allocation of investment but also the distribution of control, the preservation of competition, and the transmission of losses into the financial system."
       ]
     ]
   },
   "political-economy": {
     "label": "Political Economy",
     "title": "How should incentives and collective choices be organized?",
-    "intro": "This research field currently contains 12 manuscripts, including both established archive papers and the latest thematic sequences. Select a title to read its abstract or original PDF.",
+    "intro": "This research field contains 17 manuscripts. Economic activity is shaped by occupational identity, competition, tax incentives, social cooperation and the institutions that organize collective choices.",
     "papers": [
       [
         "life-beyond-monetary-scarcity",
@@ -1109,6 +1484,31 @@
         "the-theory-of-optimal-shared-sovereignty",
         "NEW IN THE ARCHIVE",
         "Studies selective joint administration and negotiated sovereignty under legal rights, strategic incentives and international institutional constraints."
+      ],
+      [
+        "the-economics-of-tax-resistance",
+        "ADDITIONAL RESEARCH",
+        "This paper investigates whether political and psychological opposition to higher taxation necessarily translates into reduced economic activity. It distinguishes the policy valuation of a tax from private work decisions under the enacted policy."
+      ],
+      [
+        "the-economics-of-status-based-labor-supply",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of occupational choice in which labor sustains a position with both monetary and nonmonetary returns. It distinguishes marginal task rewards from discrete benefits of retaining an office and separates occupational capital from financial wealth and general human capital."
+      ],
+      [
+        "corporate-taxation-and-strategic-competition",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a theory of corporate investment in which productive activity depends not only on retained profits but also on the opportunity cost of losing a commercial position. A strategic cash-flow invariance theorem establishes conditions under which a linear tax leaves the Nash equilibrium set unchanged."
+      ],
+      [
+        "beyond-the-laffer-curve",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a generalized theory of tax-revenue schedules in which productive activity, realized remuneration, tax-base classification, and actual collection are distinct margins. A residual-base theorem characterizes positive limiting receipts at a full-tax boundary; positive labor or production alone is insufficient."
+      ],
+      [
+        "the-theory-of-optimal-taxation-beyond-monetary-incentives",
+        "ADDITIONAL RESEARCH",
+        "This paper develops a budget-closed framework for evaluating taxation when work and investment respond to nonmonetary rewards, occupational constraints, and the value of public expenditure. A fiscal-feedback theorem decomposes the welfare derivative into the direct private burden and the social value of additional public allocations, accounting for the endogenous response of tax receipts to spending."
       ]
     ]
   }
