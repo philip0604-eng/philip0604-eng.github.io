@@ -2,7 +2,7 @@
   "monetary-architecture": {
     "label": "Monetary Architecture",
     "title": "How does monetary architecture change economic outcomes?",
-    "intro": "This research field contains 35 manuscripts. Money shapes outcomes through the rights attached to purchasing power, the transmission of interest rates, direct intervention and the capacity of production to respond.",
+    "intro": "This research field contains 40 manuscripts. Money shapes outcomes through the rights attached to purchasing power, the transmission of interest rates, direct intervention and the capacity of production to respond. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
     "papers": [
       [
         "a-dynamic-general-equilibrium-theory-of-purpose-bound-money",
@@ -178,13 +178,38 @@
         "the-theory-of-optimal-monetary-control",
         "ADDITIONAL RESEARCH",
         "This paper develops an integrated theory of monetary stabilization in which conventional interest-rate policy coexists with direct monetary payments and actual countercyclical levies, a dynamically authorized ceiling on net monetary interventions, and purpose-oriented purchasing rights. The ceiling constitutes unused legal issuance authority, not previously accumulated public wealth."
+      ],
+      [
+        "the-economics-of-inflationary-excess-profits",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a measurement framework for distinguishing inflation-related excess corporate earnings from necessary cost recovery, normal profitability, and productivity gains. It is motivated by a proposed system of sector-specific taxation and same-purpose household purchasing-power replenishment."
+      ],
+      [
+        "progressive-taxation-as-an-inflation-decelerator",
+        "SELECTED MANUSCRIPT",
+        "This paper analyzes a progressive surcharge on a two-gate base that limits eligible inflation-related gains to both a cost-compatible price-mediated amount and realized above-normal profit. It establishes that a monotone tax on profit alone need not alter static pricing, derives the conditional marginal pricing wedge when the price gate is active, and studies strategic complementarity, endogenous adjustment frequency and the joint dynamics of tax-financed same-purpose household credits."
+      ],
+      [
+        "the-economics-of-sectoral-purchasing-power-redistribution",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a sector-matched fiscal recycling institution in which net receipts from a supplementary levy on verified inflation-related excess profits finance additional household purchasing balances for the same final consumption purpose. The analysis distinguishes the price shock, admissible rent, realized cash collections, authorized balances and actual redemption."
+      ],
+      [
+        "the-architecture-of-inflation-indexed-welfare-delivery",
+        "SELECTED MANUSCRIPT",
+        "This paper designs an institutional and payment architecture for converting cleared, purpose-attributed receipts from a supplementary levy on inflation-related excess profits into additional household purchasing balances for the same purpose. The system separates fiscal policy, entitlement administration and retail payment execution, using existing cards or mobile credentials without requiring a new currency or private credit line."
+      ],
+      [
+        "beyond-interest-rate-based-inflation-control",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a macroeconomic framework for a revenue-backed stabilization architecture that combines a progressive levy on identifiable inflation-related excess gains with same-purpose household purchasing balances and an independent monetary anchor. The analysis distinguishes the pricing incentive from the fiscal redistribution channel, derives conditions for a negative marginal price effect, establishes a bound on feasible compensation, and shows why balanced-budget redistribution can increase demand."
       ]
     ]
   },
   "global-development": {
     "label": "Global Development",
     "title": "What expands opportunity in developing economies?",
-    "intro": "This research field contains 35 manuscripts. Development depends on access to productive capabilities, global enterprise networks, appropriately sequenced trade integration and affordable environmental technology.",
+    "intro": "This research field contains 45 manuscripts. Development depends on access to productive capabilities, global enterprise networks, appropriately sequenced trade integration and affordable environmental technology. Scalable urban opportunity and coordinated international adjustment.",
     "papers": [
       [
         "access-over-output",
@@ -360,13 +385,63 @@
         "redesigning-the-global-trade-order",
         "ADDITIONAL RESEARCH",
         "The international trading system confronts a dual challenge. Geopolitical fragmentation can undermine the benefits of specialization and competition, yet rapid exposure to mature foreign producers can also eliminate young productive capabilities before they have had time to develop."
+      ],
+      [
+        "from-moving-to-opportunity-to-creating-opportunity",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a spatial welfare framework in which opportunity is not treated solely as an existing stock to be allocated, but as an output that can be produced through public investment. Motivated by research on childhood neighborhood exposure, place-based policy and zero-sum beliefs, the analysis compares three margins: household access assistance, upgrading disadvantaged neighborhoods, and commissioning additional high-opportunity settlements on suitable land connected to labor markets."
+      ],
+      [
+        "the-economics-of-affordable-abundance",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of affordable residential abundance in which spacious, high-quality housing is treated as a producible service rather than a fixed privilege of wealth. The framework distinguishes the reproducible structure from the cost of gross land, shared infrastructure, recurring services, environmental use and household accessibility."
+      ],
+      [
+        "urban-development-as-a-platform",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of public urban development as a reusable production platform rather than a succession of isolated capital projects. A common architecture combines interoperable components, procurement capability, transferable knowledge and quality assurance with site-specific design and permanent service provision."
+      ],
+      [
+        "the-economics-of-distributed-urban-prosperity",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of distributed urban prosperity in which high-quality, affordable residential settlements share existing metropolitan employment opportunities through coordinated transport and local service provision. A household model derives generalized housing-access affordability and time constraints."
+      ],
+      [
+        "the-theory-of-self-reinforcing-public-development",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a conditional theory of self-reinforcing public development in which capital recovered from completed residential projects and retained commercial assets may finance subsequent development cohorts. It separates developer liquidity, consolidated public finances, and social resource value."
+      ],
+      [
+        "the-theory-of-optimal-economic-adjustment-speed",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of the optimal speed of economic adjustment following a global commodity supply disturbance. The central question is not whether an unavoidable relative-price change should occur, but how rapidly it should be transmitted when households and firms require time to adapt."
+      ],
+      [
+        "the-economics-of-productive-expectations",
+        "SELECTED MANUSCRIPT",
+        "Can expectations about unavoidable future commodity-price increases become a productive economic input rather than merely a source of anticipatory demand? This paper distinguishes the productive component of expectations from inventory demand and nominal responses."
+      ],
+      [
+        "coordinated-commodity-price-and-exchange-rate-adjustment",
+        "SELECTED MANUSCRIPT",
+        "How can commodity-exporting and importing economies coordinate a transition in delivered prices and exchange-rate exposures without suppressing scarcity signals or shifting uncompensated losses to counterparties? This paper proposes a limited international transition contract that separates an independent commodity benchmark, a temporary discount on precommitted deliveries, relative currency exposures and actual material availability."
+      ],
+      [
+        "endogenous-adaptation-and-the-prevention-of-stagflation",
+        "SELECTED MANUSCRIPT",
+        "Can anticipation of a global commodity shock change the productive structure that receives it, rather than merely change the subsequent monetary response? This paper develops a finite-horizon theory of endogenous input-saving adaptation and preventive stabilization."
+      ],
+      [
+        "the-architecture-of-global-economic-adjustment",
+        "SELECTED MANUSCRIPT",
+        "Can international institutions reduce the damage caused by global commodity shocks before monetary tightening and production interruptions become necessary? This paper proposes a hypothetical Global Economic Adjustment Compact integrating accessible reserves, ex ante adaptation expenditure, funded contract-price compensation, and operating and hardship cash."
       ]
     ]
   },
   "inequality": {
     "label": "Inequality",
     "title": "How can structural inequality be reduced?",
-    "intro": "This research field contains 36 manuscripts. Disadvantage accumulates across the lifecycle; pension design, accessible cultural infrastructure and personalized welfare delivery can help interrupt that process.",
+    "intro": "This research field contains 51 manuscripts. Disadvantage accumulates across the lifecycle; pension design, accessible cultural infrastructure and personalized welfare delivery can help interrupt that process. Educational connectivity, catastrophic medical protection and shared professional capacity.",
     "papers": [
       [
         "beyond-universal-basic-income-can-purpose-bound-transfers-deliver-more-welfare-with-less-inflation",
@@ -547,13 +622,88 @@
         "the-macroeconomics-of-welfare-delivery",
         "ADDITIONAL RESEARCH",
         "This paper investigates whether purpose-bound social support delivered through existing payment infrastructure can become a bounded macroeconomic stabilization instrument without monetary reform. It separates a protected structural floor from a state-contingent overlay and distinguishes transaction-level funding neutrality from financing-dependent equilibrium effects."
+      ],
+      [
+        "the-economics-of-collective-insurance",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of collective insurance in which an existing private medical insurance market contributes prospectively to a public fund that protects financially vulnerable patients against clinically indicated catastrophic medical expenses. Unlike a confiscation of unclaimed premiums or a public reinsurance subsidy to insurers, the proposal preserves contractual liabilities and directs an additional financing flow toward patients with unaffordable residual bills."
+      ],
+      [
+        "insurance-beyond-contractual-membership",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of catastrophic medical entitlement that does not require prior membership in a private insurance contract. A prospective public commitment covers clinically qualified residual medical liabilities above a resource-sensitive contribution, subject to a ceiling and existing contractual obligations."
+      ],
+      [
+        "the-architecture-of-national-medical-risk-funds",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional and financial architecture for a national medical risk fund that settles clinically qualified catastrophic residual medical obligations without appropriating the assets supporting existing private insurance contracts. The architecture separates a prospective premium assessment, ordinary Treasury appropriations, owned reserve assets, contractual risk transfer, and a transparent fiscal backstop."
+      ],
+      [
+        "the-theory-of-optimal-catastrophic-health-coverage",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a constrained theory of optimal catastrophic medical coverage in which the state finances a clinically qualified residual guarantee without appropriating assets that support private insurance contracts. A policy vector jointly determines an assessment on private premiums, an income-related patient contribution ceiling, the share of excess liability reimbursed and the scope of clinical eligibility."
+      ],
+      [
+        "the-institutional-transformation-of-private-insurance",
+        "SELECTED MANUSCRIPT",
+        "This paper examines the transformation of private health insurance after the introduction of a publicly administered, clinically qualified residual medical guarantee. It develops a differentiated-products model in which insurers choose premiums, service quality and a screening-related action while anticipating an assessment on prospective premium revenue and a zero-sum risk compensation mechanism."
+      ],
+      [
+        "the-economics-of-educational-opportunity-without-residential-relocation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an economic framework for expanding educational opportunity without requiring households to relocate. Motivated by evidence on childhood neighborhood exposure and voluntary cross-district schooling, it distinguishes residential mobility from educational mobility and institutional mobility."
+      ],
+      [
+        "the-economics-of-educational-connectivity",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a framework for integrating cross-district admissions, reliable school transportation, and voluntary residential accommodation as infrastructure for educational opportunity. It distinguishes a nominal school offer from a realizable service bundle and separates aggregate capacity planning from individual consent and assignment."
+      ],
+      [
+        "educational-technology-transfer-and-institutional-diffusion",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of publicly financed educational technology transfer that distinguishes reusable knowledge from scarce professional effort and the organizational capacity needed to implement it. A two-stock model separates recipient capability from absorptive readiness, allowing investment, compatibility, and retention to shape the conversion of external assistance into independent local provision."
+      ],
+      [
+        "the-economics-of-educational-hub-and-spoke-networks",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an economic framework for publicly commissioned educational hub-and-spoke networks that distribute specialized professional services without requiring families to relocate. A finite-menu mixed-integer model jointly selects provider activation, primary assignments, service intensity and contingent substitutes under a fiscal ceiling and protected professional capacity."
+      ],
+      [
+        "the-endogenous-convergence-of-educational-opportunity",
+        "SELECTED MANUSCRIPT",
+        "This paper examines how educational access and institutional learning can reduce spatial inequalities without requiring families to relocate. A dynamic regional model distinguishes local capability, absorptive capacity, effective residential access and origin-linked residence."
+      ],
+      [
+        "the-theory-of-human-capital-based-redistribution",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a framework for redistributing effective access to essential professional services through the organization of scarce human capital. Monetary transfers may fail to improve access when local supply, task-specific expertise, complementary inputs or continuity are binding constraints."
+      ],
+      [
+        "beyond-the-geography-of-healthcare",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a healthcare-specific institutional framework for reducing geographic and socioeconomic barriers to clinically appropriate medical care. Public or contracted local facilities are combined with permanent resident teams, compensated recurring contributions of physicians across active careers, qualified senior supervision, and integrated referral networks."
+      ],
+      [
+        "beyond-the-affordability-of-justice",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a legal-services application of human capital-based redistribution. It combines publicly financed local legal service centers, independent permanent case teams, compensated recurring contributions of qualified lawyers across active careers, and prospective obligations announced before entry into legal education."
+      ],
+      [
+        "the-economics-of-intergenerational-professional-organization",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of intergenerational professional organization in public-service networks. It distinguishes the sharing of scarce professional hours from the creation of transferable capability."
+      ],
+      [
+        "reform-through-generational-transition",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a political-economic framework for introducing bounded, compensated, recurring professional service obligations through prospective cohort transition. The proposed compact is disclosed before entry into professional education; practitioners and students who entered under prior terms are protected from the newly created duty, while voluntary procurement and permanent public staffing address immediate access needs."
       ]
     ]
   },
   "fiscal-financial-stability": {
     "label": "Fiscal & Financial Stability",
     "title": "What strengthens fiscal and financial resilience?",
-    "intro": "This research field contains 40 manuscripts. Financial resilience requires distinguishing liquidity from solvency and combining credible guarantees, public capital, fiscal safeguards and disciplined market intervention.",
+    "intro": "This research field contains 45 manuscripts. Financial resilience requires distinguishing liquidity from solvency and combining credible guarantees, public capital, fiscal safeguards and disciplined market intervention. Portfolio-based global reserve money and multilateral liquidity.",
     "papers": [
       [
         "a-new-architecture-for-financial-stability",
@@ -754,13 +904,38 @@
         "the-sovereign-foundations-of-financial-stability",
         "ADDITIONAL RESEARCH",
         "This paper proposes an institutional complement to conventional lender-of-last-resort arrangements: a pre-funded sovereign investor that accumulates financial assets in normal times, releases some holdings during exuberant markets, and deploys accumulated liquidity against systemic dislocations. Unlike an emergency lender, an investor can acquire residual claims, absorb losses, and participate in recoveries."
+      ],
+      [
+        "the-portfolio-theory-of-global-reserve-currencies",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a portfolio theory of international reserve money. Its starting point is the asymmetry between the global use of a national currency and the domestic mandate of its issuing central bank."
+      ],
+      [
+        "the-economics-of-international-monetary-claims",
+        "SELECTED MANUSCRIPT",
+        "This paper develops the contractual and prudential foundations of a portfolio-based international reserve currency. The proposed reserve unit is a senior basket-linked obligation of a multilateral issuer, supported by segregated high-quality assets, a proportional currency redemption right and separately contracted currency-conversion services."
+      ],
+      [
+        "decoupling-global-credit-from-national-monetary-policy",
+        "SELECTED MANUSCRIPT",
+        "This paper investigates how a portfolio-based international reserve currency can conditionally attenuate the transmission of national monetary tightening to global credit. It distinguishes three mechanisms: voluntary substitution toward appropriately matched reserve-unit (RU) contracts, currency-specific liquidity support through contracted official repo and swap facilities, and countercyclical term credit from a separately funded and capitalized lending compartment."
+      ],
+      [
+        "dynamic-reserve-allocation-and-financial-crisis-prevention",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a dynamic risk-management architecture for a portfolio-based global reserve unit. It distinguishes the valuation basket, asset portfolio, currency-specific liabilities and desired allocation; derives a conditional interest-rate bound for short-dated bills; and formalizes maturity-first execution, maturity clustering, depth-weighted sales and endogenous stress feedback."
+      ],
+      [
+        "the-architecture-of-a-global-reserve-bank",
+        "SELECTED MANUSCRIPT",
+        "This paper develops the institutional architecture of a proposed Global Reserve Bank (GRB): a limited-purpose, treaty-based issuer of a portfolio-linked international reserve unit supported by qualifying currencies and short sovereign assets. The design preserves a strategic role for dollar-related assets while distinguishing currency eligibility from membership, monetary claims from capital shares, and sovereign liquidity agreements from general voting rights."
       ]
     ]
   },
   "innovation": {
     "label": "Innovation",
     "title": "How can institutions accelerate innovation?",
-    "intro": "This research field contains 37 manuscripts. Innovation depends on complementary knowledge, inclusive entrepreneurship, strategic market design and ownership structures that finance technology while preserving competition.",
+    "intro": "This research field contains 47 manuscripts. Innovation depends on complementary knowledge, inclusive entrepreneurship, strategic market design and ownership structures that finance technology while preserving competition. Information obsolescence, technological investment cycles and innovation capabilities.",
     "papers": [
       [
         "market-design-for-shared-ai-infrastructure",
@@ -946,13 +1121,63 @@
         "redesigning-capitalism-for-the-ai-age",
         "ADDITIONAL RESEARCH",
         "Artificial intelligence is becoming both a competitive technology business and a capital-intensive infrastructure industry. The institutions that finance its expansion therefore influence not only the allocation of investment but also the distribution of control, the preservation of competition, and the transmission of losses into the financial system."
+      ],
+      [
+        "the-economics-of-informational-obsolescence",
+        "SELECTED MANUSCRIPT",
+        "This paper distinguishes the factual accuracy of information from the economic validity of the action it supports. Even perfectly accurate information about an initial opportunity may lose prospective decision validity when its dissemination induces investment that changes the relevant market state."
+      ],
+      [
+        "rational-imitation-and-collective-inefficiency",
+        "SELECTED MANUSCRIPT",
+        "An accurate discovery can induce privately rational decisions that change the economic conditions underlying the opportunity. This paper separates ex post erosion of private decision validity from collective inefficiency."
+      ],
+      [
+        "the-dynamics-of-technological-investment-bubbles",
+        "SELECTED MANUSCRIPT",
+        "A technological discovery may be accurate while the investment opportunity inferred from it is eroded by the aggregate response to that discovery. This paper develops a partial-equilibrium framework linking technological opportunity, productive capacity, investment commitments, corporate cash flow, and fixed financial obligations."
+      ],
+      [
+        "from-the-dot-com-bubble-to-the-ai-investment-cycle",
+        "SELECTED MANUSCRIPT",
+        "A technological breakthrough can be genuine while the economic return inferred from it changes as firms collectively invest. This paper compares the Internet and telecommunications cycle surrounding 2000 with the AI infrastructure expansion of the 2020s."
+      ],
+      [
+        "designing-markets-against-self-invalidating-information",
+        "SELECTED MANUSCRIPT",
+        "Accurate technological information can motivate aggregate commitments that transform the conditions under which the initial investment was rational. This paper develops an opportunity-preserving institutional framework that targets avoidable resource loss and payment-date fragility without protecting incumbent scarcity rents."
+      ],
+      [
+        "the-limits-of-tax-based-innovation-policy",
+        "SELECTED MANUSCRIPT",
+        "Innovation policy is often formulated as a problem of altering the private return to investment. Yet a lower tax price of research does not necessarily create research opportunities, technical competence, organizational capacity, or access to complementary infrastructure."
+      ],
+      [
+        "the-economics-of-innovation-capabilities",
+        "SELECTED MANUSCRIPT",
+        "Innovation capabilities are accumulated, multidimensional assets that determine which projects firms can conceive, execute, evaluate, and deploy. This paper develops an economics of capability formation distinct from a static analysis of financial incentives."
+      ],
+      [
+        "optimal-taxation-over-the-corporate-life-cycle",
+        "SELECTED MANUSCRIPT",
+        "Should the same tax burden apply to a highly productive challenger that is expanding and to a highly productive incumbent that has already secured persistent market power? This paper develops a conditional life-cycle framework for corporate taxation."
+      ],
+      [
+        "the-institutional-architecture-of-innovation",
+        "SELECTED MANUSCRIPT",
+        "Innovation policy frequently seeks to increase the expected private return to research through tax relief, grants, and other financial incentives. These instruments may be insufficient when enterprises cannot access specialized equipment, technical expertise, knowledge-transfer services, or credible customer validation."
+      ],
+      [
+        "from-incentive-design-to-capability-creation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a dynamic framework for allocating public resources between incentives that activate existing productive capability and interventions that expand the set of feasible economic actions. It argues that fiscal incentives and capability creation can be intertemporal complements while competing for scarce current public resources."
       ]
     ]
   },
   "political-economy": {
     "label": "Political Economy",
     "title": "How should incentives and collective choices be organized?",
-    "intro": "This research field contains 17 manuscripts. Economic activity is shaped by occupational identity, competition, tax incentives, social cooperation and the institutions that organize collective choices.",
+    "intro": "This research field contains 22 manuscripts. Economic activity is shaped by occupational identity, competition, tax incentives, social cooperation and the institutions that organize collective choices. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
     "papers": [
       [
         "life-beyond-monetary-scarcity",
@@ -1038,6 +1263,31 @@
         "the-theory-of-optimal-taxation-beyond-monetary-incentives",
         "ADDITIONAL RESEARCH",
         "This paper develops a budget-closed framework for evaluating taxation when work and investment respond to nonmonetary rewards, occupational constraints, and the value of public expenditure. A fiscal-feedback theorem decomposes the welfare derivative into the direct private burden and the social value of additional public allocations, accounting for the endogenous response of tax receipts to spending."
+      ],
+      [
+        "the-limits-of-scalar-optimization",
+        "SELECTED MANUSCRIPT",
+        "Economic policy is frequently formulated as the optimization of a scalar objective over an assumed feasible set. Although such representations can be mathematically coherent and normatively defensible, a higher aggregate value does not establish an improvement in every relevant social outcome, and a conditional optimum does not establish that the underlying trade-off is unavoidable."
+      ],
+      [
+        "the-economics-of-the-third-factor",
+        "SELECTED MANUSCRIPT",
+        "A negative relationship between two desirable economic outcomes conditional on a given technology or institutional state need not imply a negative relationship along a development path. This paper develops a third-factor framework in which an additional productive, institutional, organizational, or network capability changes attainable combinations of outcomes."
+      ],
+      [
+        "the-non-compensatory-economy",
+        "SELECTED MANUSCRIPT",
+        "A favorable aggregate welfare evaluation does not establish that each affected person retains access to independently important conditions of life. This paper develops a non-compensatory framework in which protected person-domain shortfalls are evaluated separately from aggregate achievements and the ranking of admissible policies."
+      ],
+      [
+        "the-endogenous-expansion-of-economic-possibilities",
+        "SELECTED MANUSCRIPT",
+        "Economic trade-offs are frequently interpreted as constraints within which a policy or allocation must be optimized. This paper examines the investment decisions through which the constraints themselves can change."
+      ],
+      [
+        "the-architecture-of-simultaneous-prosperity",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a multi-objective economic policy architecture in which price stability, effective employment, productive capacity and basic access remain separately evaluated objectives. Rather than assume that policy must choose a fixed degree of sacrifice among them, the framework distinguishes selection within a given policy menu from the endogenous creation of new instruments."
       ]
     ]
   }

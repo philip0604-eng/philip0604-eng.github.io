@@ -1,21 +1,21 @@
 {
-  "release": "2026-12-13-200-papers-r37",
+  "release": "2026-12-15-250-papers-r43",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 200,
-  "unique_papers": 200,
+  "total_papers": 250,
+  "unique_papers": 250,
   "field_counts": {
-    "Monetary Architecture": 35,
-    "Global Development": 35,
-    "Inequality": 36,
-    "Fiscal & Financial Stability": 40,
-    "Innovation": 37,
-    "Political Economy": 17
+    "Monetary Architecture": 40,
+    "Global Development": 45,
+    "Inequality": 51,
+    "Fiscal & Financial Stability": 45,
+    "Innovation": 47,
+    "Political Economy": 22
   },
   "fields": [
     {
       "field": "Monetary Architecture",
-      "count": 35,
-      "description": "Monetary design, interest rates, direct intervention, stabilization reserves and purpose-oriented allocation.",
+      "count": 40,
+      "description": "Monetary design, interest rates, direct intervention, stabilization reserves and purpose-oriented allocation. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
       "papers": [
         {
           "order": 1,
@@ -191,13 +191,38 @@
           "order": 35,
           "slug": "the-theory-of-optimal-monetary-control",
           "title": "The Theory of Optimal Monetary Control"
+        },
+        {
+          "order": 36,
+          "slug": "the-economics-of-inflationary-excess-profits",
+          "title": "The Economics of Inflationary Excess Profits"
+        },
+        {
+          "order": 37,
+          "slug": "progressive-taxation-as-an-inflation-decelerator",
+          "title": "Progressive Taxation as an Inflation Decelerator"
+        },
+        {
+          "order": 38,
+          "slug": "the-economics-of-sectoral-purchasing-power-redistribution",
+          "title": "The Economics of Sectoral Purchasing Power Redistribution"
+        },
+        {
+          "order": 39,
+          "slug": "the-architecture-of-inflation-indexed-welfare-delivery",
+          "title": "The Architecture of Inflation-Indexed Welfare Delivery"
+        },
+        {
+          "order": 40,
+          "slug": "beyond-interest-rate-based-inflation-control",
+          "title": "Beyond Interest Rate-Based Inflation Control"
         }
       ]
     },
     {
       "field": "Global Development",
-      "count": 35,
-      "description": "Global production networks, trade integration, industrial incubation, environmental technology and development.",
+      "count": 45,
+      "description": "Global production networks, trade integration, industrial incubation, environmental technology and development. Scalable urban opportunity and coordinated international adjustment.",
       "papers": [
         {
           "order": 1,
@@ -373,13 +398,63 @@
           "order": 35,
           "slug": "redesigning-the-global-trade-order",
           "title": "Redesigning the Global Trade Order"
+        },
+        {
+          "order": 36,
+          "slug": "from-moving-to-opportunity-to-creating-opportunity",
+          "title": "From Moving to Opportunity to Creating Opportunity"
+        },
+        {
+          "order": 37,
+          "slug": "the-economics-of-affordable-abundance",
+          "title": "The Economics of Affordable Abundance"
+        },
+        {
+          "order": 38,
+          "slug": "urban-development-as-a-platform",
+          "title": "Urban Development as a Platform"
+        },
+        {
+          "order": 39,
+          "slug": "the-economics-of-distributed-urban-prosperity",
+          "title": "The Economics of Distributed Urban Prosperity"
+        },
+        {
+          "order": 40,
+          "slug": "the-theory-of-self-reinforcing-public-development",
+          "title": "The Theory of Self-Reinforcing Public Development"
+        },
+        {
+          "order": 41,
+          "slug": "the-theory-of-optimal-economic-adjustment-speed",
+          "title": "The Theory of Optimal Economic Adjustment Speed"
+        },
+        {
+          "order": 42,
+          "slug": "the-economics-of-productive-expectations",
+          "title": "The Economics of Productive Expectations"
+        },
+        {
+          "order": 43,
+          "slug": "coordinated-commodity-price-and-exchange-rate-adjustment",
+          "title": "Coordinated Commodity Price and Exchange Rate Adjustment"
+        },
+        {
+          "order": 44,
+          "slug": "endogenous-adaptation-and-the-prevention-of-stagflation",
+          "title": "Endogenous Adaptation and the Prevention of Stagflation"
+        },
+        {
+          "order": 45,
+          "slug": "the-architecture-of-global-economic-adjustment",
+          "title": "The Architecture of Global Economic Adjustment"
         }
       ]
     },
     {
       "field": "Inequality",
-      "count": 36,
-      "description": "Lifecycle poverty, retirement security, welfare delivery and access to a flourishing life.",
+      "count": 51,
+      "description": "Lifecycle poverty, retirement security, welfare delivery and access to a flourishing life. Educational connectivity, catastrophic medical protection and shared professional capacity.",
       "papers": [
         {
           "order": 1,
@@ -560,13 +635,88 @@
           "order": 36,
           "slug": "the-macroeconomics-of-welfare-delivery",
           "title": "The Macroeconomics of Welfare Delivery"
+        },
+        {
+          "order": 37,
+          "slug": "the-economics-of-collective-insurance",
+          "title": "The Economics of Collective Insurance"
+        },
+        {
+          "order": 38,
+          "slug": "insurance-beyond-contractual-membership",
+          "title": "Insurance beyond Contractual Membership"
+        },
+        {
+          "order": 39,
+          "slug": "the-architecture-of-national-medical-risk-funds",
+          "title": "The Architecture of National Medical Risk Funds"
+        },
+        {
+          "order": 40,
+          "slug": "the-theory-of-optimal-catastrophic-health-coverage",
+          "title": "The Theory of Optimal Catastrophic Health Coverage"
+        },
+        {
+          "order": 41,
+          "slug": "the-institutional-transformation-of-private-insurance",
+          "title": "The Institutional Transformation of Private Insurance"
+        },
+        {
+          "order": 42,
+          "slug": "the-economics-of-educational-opportunity-without-residential-relocation",
+          "title": "The Economics of Educational Opportunity without Residential Relocation"
+        },
+        {
+          "order": 43,
+          "slug": "the-economics-of-educational-connectivity",
+          "title": "The Economics of Educational Connectivity"
+        },
+        {
+          "order": 44,
+          "slug": "educational-technology-transfer-and-institutional-diffusion",
+          "title": "Educational Technology Transfer and Institutional Diffusion"
+        },
+        {
+          "order": 45,
+          "slug": "the-economics-of-educational-hub-and-spoke-networks",
+          "title": "The Economics of Educational Hub-and-Spoke Networks"
+        },
+        {
+          "order": 46,
+          "slug": "the-endogenous-convergence-of-educational-opportunity",
+          "title": "The Endogenous Convergence of Educational Opportunity"
+        },
+        {
+          "order": 47,
+          "slug": "the-theory-of-human-capital-based-redistribution",
+          "title": "The Theory of Human Capital-Based Redistribution"
+        },
+        {
+          "order": 48,
+          "slug": "beyond-the-geography-of-healthcare",
+          "title": "Beyond the Geography of Healthcare"
+        },
+        {
+          "order": 49,
+          "slug": "beyond-the-affordability-of-justice",
+          "title": "Beyond the Affordability of Justice"
+        },
+        {
+          "order": 50,
+          "slug": "the-economics-of-intergenerational-professional-organization",
+          "title": "The Economics of Intergenerational Professional Organization"
+        },
+        {
+          "order": 51,
+          "slug": "reform-through-generational-transition",
+          "title": "Reform through Generational Transition"
         }
       ]
     },
     {
       "field": "Fiscal & Financial Stability",
-      "count": 40,
-      "description": "Sovereign finance, public capital, credit guarantees, banking resilience and countercyclical intervention.",
+      "count": 45,
+      "description": "Sovereign finance, public capital, credit guarantees, banking resilience and countercyclical intervention. Portfolio-based global reserve money and multilateral liquidity.",
       "papers": [
         {
           "order": 1,
@@ -767,13 +917,38 @@
           "order": 40,
           "slug": "the-sovereign-foundations-of-financial-stability",
           "title": "The Sovereign Foundations of Financial Stability"
+        },
+        {
+          "order": 41,
+          "slug": "the-portfolio-theory-of-global-reserve-currencies",
+          "title": "The Portfolio Theory of Global Reserve Currencies"
+        },
+        {
+          "order": 42,
+          "slug": "the-economics-of-international-monetary-claims",
+          "title": "The Economics of International Monetary Claims"
+        },
+        {
+          "order": 43,
+          "slug": "decoupling-global-credit-from-national-monetary-policy",
+          "title": "Decoupling Global Credit from National Monetary Policy"
+        },
+        {
+          "order": 44,
+          "slug": "dynamic-reserve-allocation-and-financial-crisis-prevention",
+          "title": "Dynamic Reserve Allocation and Financial Crisis Prevention"
+        },
+        {
+          "order": 45,
+          "slug": "the-architecture-of-a-global-reserve-bank",
+          "title": "The Architecture of a Global Reserve Bank"
         }
       ]
     },
     {
       "field": "Innovation",
-      "count": 37,
-      "description": "AI ownership, entrepreneurship, education, strategic market creation and productive investment.",
+      "count": 47,
+      "description": "AI ownership, entrepreneurship, education, strategic market creation and productive investment. Information obsolescence, technological investment cycles and innovation capabilities.",
       "papers": [
         {
           "order": 1,
@@ -959,13 +1134,63 @@
           "order": 37,
           "slug": "redesigning-capitalism-for-the-ai-age",
           "title": "Redesigning Capitalism for the AI Age"
+        },
+        {
+          "order": 38,
+          "slug": "the-economics-of-informational-obsolescence",
+          "title": "The Economics of Informational Obsolescence"
+        },
+        {
+          "order": 39,
+          "slug": "rational-imitation-and-collective-inefficiency",
+          "title": "Rational Imitation and Collective Inefficiency"
+        },
+        {
+          "order": 40,
+          "slug": "the-dynamics-of-technological-investment-bubbles",
+          "title": "The Dynamics of Technological Investment Bubbles"
+        },
+        {
+          "order": 41,
+          "slug": "from-the-dot-com-bubble-to-the-ai-investment-cycle",
+          "title": "From the Dot-Com Bubble to the AI Investment Cycle"
+        },
+        {
+          "order": 42,
+          "slug": "designing-markets-against-self-invalidating-information",
+          "title": "Designing Markets Against Self-Invalidating Information"
+        },
+        {
+          "order": 43,
+          "slug": "the-limits-of-tax-based-innovation-policy",
+          "title": "The Limits of Tax-Based Innovation Policy"
+        },
+        {
+          "order": 44,
+          "slug": "the-economics-of-innovation-capabilities",
+          "title": "The Economics of Innovation Capabilities"
+        },
+        {
+          "order": 45,
+          "slug": "optimal-taxation-over-the-corporate-life-cycle",
+          "title": "Optimal Taxation over the Corporate Life Cycle"
+        },
+        {
+          "order": 46,
+          "slug": "the-institutional-architecture-of-innovation",
+          "title": "The Institutional Architecture of Innovation"
+        },
+        {
+          "order": 47,
+          "slug": "from-incentive-design-to-capability-creation",
+          "title": "From Incentive Design to Capability Creation"
         }
       ]
     },
     {
       "field": "Political Economy",
-      "count": 17,
-      "description": "Taxation, occupational identity, strategic behavior, collective choice and human cooperation.",
+      "count": 22,
+      "description": "Taxation, occupational identity, strategic behavior, collective choice and human cooperation. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
       "papers": [
         {
           "order": 1,
@@ -1051,11 +1276,36 @@
           "order": 17,
           "slug": "the-theory-of-optimal-taxation-beyond-monetary-incentives",
           "title": "The Theory of Optimal Taxation beyond Monetary Incentives"
+        },
+        {
+          "order": 18,
+          "slug": "the-limits-of-scalar-optimization",
+          "title": "The Limits of Scalar Optimization"
+        },
+        {
+          "order": 19,
+          "slug": "the-economics-of-the-third-factor",
+          "title": "The Economics of the Third Factor"
+        },
+        {
+          "order": 20,
+          "slug": "the-non-compensatory-economy",
+          "title": "The Non-Compensatory Economy"
+        },
+        {
+          "order": 21,
+          "slug": "the-endogenous-expansion-of-economic-possibilities",
+          "title": "The Endogenous Expansion of Economic Possibilities"
+        },
+        {
+          "order": 22,
+          "slug": "the-architecture-of-simultaneous-prosperity",
+          "title": "The Architecture of Simultaneous Prosperity"
         }
       ]
     }
   ],
-  "special_note": "120 unique papers; six five-paper research series and 12 refreshed cross-archive threads; newest 10 highlighted separately.",
+  "special_note": "250 unique papers; 32 five-paper research series; existing newest-10 selection retained.",
   "unchanged": "Finance research focus (12), newest 10, reading routes and thread sections, PDF and other article text",
   "base_release": "2026-12-06-six-research-series-110-r11"
 }
