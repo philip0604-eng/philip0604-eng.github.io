@@ -1,20 +1,20 @@
 {
-  "release": "2026-12-15-250-papers-r43",
+  "release": "2026-12-17-300-papers-r51",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 250,
-  "unique_papers": 250,
+  "total_papers": 300,
+  "unique_papers": 300,
   "field_counts": {
-    "Monetary Architecture": 40,
+    "Monetary Architecture": 55,
     "Global Development": 45,
-    "Inequality": 51,
-    "Fiscal & Financial Stability": 45,
-    "Innovation": 47,
-    "Political Economy": 22
+    "Inequality": 66,
+    "Fiscal & Financial Stability": 50,
+    "Innovation": 57,
+    "Political Economy": 27
   },
   "fields": [
     {
       "field": "Monetary Architecture",
-      "count": 40,
+      "count": 55,
       "description": "Monetary design, interest rates, direct intervention, stabilization reserves and purpose-oriented allocation. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
       "papers": [
         {
@@ -216,6 +216,81 @@
           "order": 40,
           "slug": "beyond-interest-rate-based-inflation-control",
           "title": "Beyond Interest Rate-Based Inflation Control"
+        },
+        {
+          "order": 41,
+          "slug": "the-economics-of-prolonged-prosperity",
+          "title": "The Economics of Prolonged Prosperity"
+        },
+        {
+          "order": 42,
+          "slug": "supply-expansion-as-a-stabilization-instrument",
+          "title": "Supply Expansion as a Stabilization Instrument"
+        },
+        {
+          "order": 43,
+          "slug": "the-reinvestment-of-economic-prosperity",
+          "title": "The Reinvestment of Economic Prosperity"
+        },
+        {
+          "order": 44,
+          "slug": "beyond-the-inflation-unemployment-trade-off",
+          "title": "Beyond the Inflation–Unemployment Trade-Off"
+        },
+        {
+          "order": 45,
+          "slug": "the-architecture-of-non-contractionary-stabilization",
+          "title": "The Architecture of Non-Contractionary Stabilization"
+        },
+        {
+          "order": 46,
+          "slug": "the-theory-of-anticipatory-policy-design",
+          "title": "The Theory of Anticipatory Policy Design"
+        },
+        {
+          "order": 47,
+          "slug": "expectation-induced-supply-and-demand-dynamics",
+          "title": "Expectation-Induced Supply and Demand Dynamics"
+        },
+        {
+          "order": 48,
+          "slug": "the-economics-of-staggered-policy-disclosure",
+          "title": "The Economics of Staggered Policy Disclosure"
+        },
+        {
+          "order": 49,
+          "slug": "optimal-policy-sequencing-under-rational-expectations",
+          "title": "Optimal Policy Sequencing under Rational Expectations"
+        },
+        {
+          "order": 50,
+          "slug": "the-architecture-of-multi-stage-economic-policy",
+          "title": "The Architecture of Multi-Stage Economic Policy"
+        },
+        {
+          "order": 51,
+          "slug": "the-unequal-transmission-of-economic-booms",
+          "title": "The Unequal Transmission of Economic Booms"
+        },
+        {
+          "order": 52,
+          "slug": "the-economics-of-exclusion-from-prosperity",
+          "title": "The Economics of Exclusion from Prosperity"
+        },
+        {
+          "order": 53,
+          "slug": "the-corporate-paradox-of-inflation",
+          "title": "The Corporate Paradox of Inflation"
+        },
+        {
+          "order": 54,
+          "slug": "the-endogenous-collapse-of-economic-booms",
+          "title": "The Endogenous Collapse of Economic Booms"
+        },
+        {
+          "order": 55,
+          "slug": "the-economics-of-sustainable-prosperity",
+          "title": "The Economics of Sustainable Prosperity"
         }
       ]
     },
@@ -453,7 +528,7 @@
     },
     {
       "field": "Inequality",
-      "count": 51,
+      "count": 66,
       "description": "Lifecycle poverty, retirement security, welfare delivery and access to a flourishing life. Educational connectivity, catastrophic medical protection and shared professional capacity.",
       "papers": [
         {
@@ -710,12 +785,87 @@
           "order": 51,
           "slug": "reform-through-generational-transition",
           "title": "Reform through Generational Transition"
+        },
+        {
+          "order": 52,
+          "slug": "the-right-to-a-richer-life",
+          "title": "The Right to a Richer Life"
+        },
+        {
+          "order": 53,
+          "slug": "the-hidden-capacity-of-luxury",
+          "title": "The Hidden Capacity of Luxury"
+        },
+        {
+          "order": 54,
+          "slug": "creating-luxury-before-demand",
+          "title": "Creating Luxury Before Demand"
+        },
+        {
+          "order": 55,
+          "slug": "the-invisible-architecture-of-inclusion",
+          "title": "The Invisible Architecture of Inclusion"
+        },
+        {
+          "order": 56,
+          "slug": "the-rise-of-an-inclusive-luxury-society",
+          "title": "The Rise of an Inclusive Luxury Society"
+        },
+        {
+          "order": 57,
+          "slug": "from-redistribution-to-productive-welfare",
+          "title": "From Redistribution to Productive Welfare"
+        },
+        {
+          "order": 58,
+          "slug": "the-joint-production-of-profit-and-social-welfare",
+          "title": "The Joint Production of Profit and Social Welfare"
+        },
+        {
+          "order": 59,
+          "slug": "the-economics-of-unfulfilled-demand",
+          "title": "The Economics of Unfulfilled Demand"
+        },
+        {
+          "order": 60,
+          "slug": "one-product-two-channels",
+          "title": "One Product, Two Channels"
+        },
+        {
+          "order": 61,
+          "slug": "the-architecture-of-a-productive-welfare-state",
+          "title": "The Architecture of a Productive Welfare State"
+        },
+        {
+          "order": 62,
+          "slug": "the-economics-of-intergenerational-pension-equity",
+          "title": "The Economics of Intergenerational Pension Equity"
+        },
+        {
+          "order": 63,
+          "slug": "beyond-cash-based-pensions",
+          "title": "Beyond Cash-Based Pensions"
+        },
+        {
+          "order": 64,
+          "slug": "the-economics-of-in-kind-retirement-welfare",
+          "title": "The Economics of In-Kind Retirement Welfare"
+        },
+        {
+          "order": 65,
+          "slug": "productive-welfare-under-demographic-decline",
+          "title": "Productive Welfare under Demographic Decline"
+        },
+        {
+          "order": 66,
+          "slug": "the-architecture-of-sustainable-retirement-prosperity",
+          "title": "The Architecture of Sustainable Retirement Prosperity"
         }
       ]
     },
     {
       "field": "Fiscal & Financial Stability",
-      "count": 45,
+      "count": 50,
       "description": "Sovereign finance, public capital, credit guarantees, banking resilience and countercyclical intervention. Portfolio-based global reserve money and multilateral liquidity.",
       "papers": [
         {
@@ -942,12 +1092,37 @@
           "order": 45,
           "slug": "the-architecture-of-a-global-reserve-bank",
           "title": "The Architecture of a Global Reserve Bank"
+        },
+        {
+          "order": 46,
+          "slug": "beyond-austerity",
+          "title": "Beyond Austerity"
+        },
+        {
+          "order": 47,
+          "slug": "fiscal-recomposition-and-the-protection-of-human-welfare",
+          "title": "Fiscal Recomposition and the Protection of Human Welfare"
+        },
+        {
+          "order": 48,
+          "slug": "corporate-strategy-under-monetary-tightening",
+          "title": "Corporate Strategy under Monetary Tightening"
+        },
+        {
+          "order": 49,
+          "slug": "recessions-as-windows-for-organizational-and-technological-renewal",
+          "title": "Recessions as Windows for Organizational and Technological Renewal"
+        },
+        {
+          "order": 50,
+          "slug": "redesigning-international-financial-assistance",
+          "title": "Redesigning International Financial Assistance"
         }
       ]
     },
     {
       "field": "Innovation",
-      "count": 47,
+      "count": 57,
       "description": "AI ownership, entrepreneurship, education, strategic market creation and productive investment. Information obsolescence, technological investment cycles and innovation capabilities.",
       "papers": [
         {
@@ -1184,12 +1359,62 @@
           "order": 47,
           "slug": "from-incentive-design-to-capability-creation",
           "title": "From Incentive Design to Capability Creation"
+        },
+        {
+          "order": 48,
+          "slug": "the-firm-as-a-collection-of-capabilities",
+          "title": "The Firm as a Collection of Capabilities"
+        },
+        {
+          "order": 49,
+          "slug": "the-economics-of-capability-accumulation-and-organizational-performance",
+          "title": "The Economics of Capability Accumulation and Organizational Performance"
+        },
+        {
+          "order": 50,
+          "slug": "the-architecture-of-scalable-organizations",
+          "title": "The Architecture of Scalable Organizations"
+        },
+        {
+          "order": 51,
+          "slug": "capability-driven-diversification-and-the-boundaries-of-the-firm",
+          "title": "Capability-Driven Diversification and the Boundaries of the Firm"
+        },
+        {
+          "order": 52,
+          "slug": "the-firm-as-an-economic-powerhouse",
+          "title": "The Firm as an Economic Powerhouse"
+        },
+        {
+          "order": 53,
+          "slug": "the-origins-of-corporate-investment",
+          "title": "The Origins of Corporate Investment"
+        },
+        {
+          "order": 54,
+          "slug": "the-limits-of-tax-induced-investment",
+          "title": "The Limits of Tax-Induced Investment"
+        },
+        {
+          "order": 55,
+          "slug": "the-zero-sum-dynamics-of-fiscal-competition",
+          "title": "The Zero-Sum Dynamics of Fiscal Competition"
+        },
+        {
+          "order": 56,
+          "slug": "the-economics-of-investment-opportunity-creation",
+          "title": "The Economics of Investment Opportunity Creation"
+        },
+        {
+          "order": 57,
+          "slug": "from-capital-attraction-to-investment-creation",
+          "title": "From Capital Attraction to Investment Creation"
         }
       ]
     },
     {
       "field": "Political Economy",
-      "count": 22,
+      "count": 27,
       "description": "Taxation, occupational identity, strategic behavior, collective choice and human cooperation. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
       "papers": [
         {
@@ -1301,11 +1526,36 @@
           "order": 22,
           "slug": "the-architecture-of-simultaneous-prosperity",
           "title": "The Architecture of Simultaneous Prosperity"
+        },
+        {
+          "order": 23,
+          "slug": "the-economics-of-measurement-asymmetry",
+          "title": "The Economics of Measurement Asymmetry"
+        },
+        {
+          "order": 24,
+          "slug": "beyond-cost-minimization",
+          "title": "Beyond Cost Minimization"
+        },
+        {
+          "order": 25,
+          "slug": "the-economics-of-invisible-value",
+          "title": "The Economics of Invisible Value"
+        },
+        {
+          "order": 26,
+          "slug": "the-economics-of-capability-creation",
+          "title": "The Economics of Capability Creation"
+        },
+        {
+          "order": 27,
+          "slug": "the-economics-of-value-oriented-investment",
+          "title": "The Economics of Value-Oriented Investment"
         }
       ]
     }
   ],
   "special_note": "250 unique papers; 32 five-paper research series; existing newest-10 selection retained.",
   "unchanged": "Finance research focus (12), newest 10, reading routes and thread sections, PDF and other article text",
-  "base_release": "2026-12-06-six-research-series-110-r11"
+  "base_release": "2026-12-15-250-papers-r43"
 }
