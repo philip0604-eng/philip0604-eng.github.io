@@ -1,20 +1,20 @@
 {
-  "release": "2026-12-17-300-papers-r51",
+  "release": "2026-12-19-350-papers-r54",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 300,
-  "unique_papers": 300,
+  "total_papers": 350,
+  "unique_papers": 350,
   "field_counts": {
-    "Monetary Architecture": 55,
-    "Global Development": 45,
-    "Inequality": 66,
-    "Fiscal & Financial Stability": 50,
-    "Innovation": 57,
-    "Political Economy": 27
+    "Monetary Architecture": 65,
+    "Global Development": 50,
+    "Inequality": 81,
+    "Fiscal & Financial Stability": 60,
+    "Innovation": 62,
+    "Political Economy": 32
   },
   "fields": [
     {
       "field": "Monetary Architecture",
-      "count": 55,
+      "count": 65,
       "description": "Monetary design, interest rates, direct intervention, stabilization reserves and purpose-oriented allocation. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
       "papers": [
         {
@@ -291,12 +291,62 @@
           "order": 55,
           "slug": "the-economics-of-sustainable-prosperity",
           "title": "The Economics of Sustainable Prosperity"
+        },
+        {
+          "order": 56,
+          "slug": "the-architecture-of-productive-money-creation",
+          "title": "The Architecture of Productive Money Creation"
+        },
+        {
+          "order": 57,
+          "slug": "financing-what-markets-undersupply",
+          "title": "Financing What Markets Undersupply"
+        },
+        {
+          "order": 58,
+          "slug": "money-creation-without-corporate-indebtedness",
+          "title": "Money Creation without Corporate Indebtedness"
+        },
+        {
+          "order": 59,
+          "slug": "innovation-supply-expansion-and-monetary-stability",
+          "title": "Innovation, Supply Expansion, and Monetary Stability"
+        },
+        {
+          "order": 60,
+          "slug": "the-developmental-central-bank",
+          "title": "The Developmental Central Bank"
+        },
+        {
+          "order": 61,
+          "slug": "the-asymmetric-accumulation-of-money-and-debt",
+          "title": "The Asymmetric Accumulation of Money and Debt"
+        },
+        {
+          "order": 62,
+          "slug": "measuring-the-monetary-capacity-of-innovation",
+          "title": "Measuring the Monetary Capacity of Innovation"
+        },
+        {
+          "order": 63,
+          "slug": "the-optimal-rate-of-monetary-creation",
+          "title": "The Optimal Rate of Monetary Creation"
+        },
+        {
+          "order": 64,
+          "slug": "the-architecture-of-dual-channel-money-creation",
+          "title": "The Architecture of Dual-Channel Money Creation"
+        },
+        {
+          "order": 65,
+          "slug": "from-monetary-creation-to-the-democratization-of-capital",
+          "title": "From Monetary Creation to the Democratization of Capital"
         }
       ]
     },
     {
       "field": "Global Development",
-      "count": 45,
+      "count": 50,
       "description": "Global production networks, trade integration, industrial incubation, environmental technology and development. Scalable urban opportunity and coordinated international adjustment.",
       "papers": [
         {
@@ -523,12 +573,37 @@
           "order": 45,
           "slug": "the-architecture-of-global-economic-adjustment",
           "title": "The Architecture of Global Economic Adjustment"
+        },
+        {
+          "order": 46,
+          "slug": "beyond-the-domestic-mandate",
+          "title": "Beyond the Domestic Mandate"
+        },
+        {
+          "order": 47,
+          "slug": "beyond-debt-based-humanitarian-assistance",
+          "title": "Beyond Debt-Based Humanitarian Assistance"
+        },
+        {
+          "order": 48,
+          "slug": "beyond-conditionality",
+          "title": "Beyond Conditionality"
+        },
+        {
+          "order": 49,
+          "slug": "from-monetary-dominance-to-global-trust",
+          "title": "From Monetary Dominance to Global Trust"
+        },
+        {
+          "order": 50,
+          "slug": "central-banking-beyond-politics",
+          "title": "Central Banking beyond Politics"
         }
       ]
     },
     {
       "field": "Inequality",
-      "count": 66,
+      "count": 81,
       "description": "Lifecycle poverty, retirement security, welfare delivery and access to a flourishing life. Educational connectivity, catastrophic medical protection and shared professional capacity.",
       "papers": [
         {
@@ -860,12 +935,87 @@
           "order": 66,
           "slug": "the-architecture-of-sustainable-retirement-prosperity",
           "title": "The Architecture of Sustainable Retirement Prosperity"
+        },
+        {
+          "order": 67,
+          "slug": "from-income-redistribution-to-consumption-redistribution",
+          "title": "From Income Redistribution to Consumption Redistribution"
+        },
+        {
+          "order": 68,
+          "slug": "the-architecture-of-negative-and-positive-consumption-taxes",
+          "title": "The Architecture of Negative and Positive Consumption Taxes"
+        },
+        {
+          "order": 69,
+          "slug": "the-democratization-of-culture-leisure-and-luxury",
+          "title": "The Democratization of Culture, Leisure, and Luxury"
+        },
+        {
+          "order": 70,
+          "slug": "personalized-taxation-and-digital-payment-infrastructure",
+          "title": "Personalized Taxation and Digital Payment Infrastructure"
+        },
+        {
+          "order": 71,
+          "slug": "the-fiscal-circulation-of-shared-prosperity",
+          "title": "The Fiscal Circulation of Shared Prosperity"
+        },
+        {
+          "order": 72,
+          "slug": "beyond-the-geography-of-wealth",
+          "title": "Beyond the Geography of Wealth"
+        },
+        {
+          "order": 73,
+          "slug": "the-architecture-of-educational-excellence",
+          "title": "The Architecture of Educational Excellence"
+        },
+        {
+          "order": 74,
+          "slug": "competition-without-exit",
+          "title": "Competition Without Exit"
+        },
+        {
+          "order": 75,
+          "slug": "progressive-financing-for-shared-educational-opportunity",
+          "title": "Progressive Financing for Shared Educational Opportunity"
+        },
+        {
+          "order": 76,
+          "slug": "learning-whether-opportunity-works",
+          "title": "Learning Whether Opportunity Works"
+        },
+        {
+          "order": 77,
+          "slug": "beyond-geographic-proximity",
+          "title": "Beyond Geographic Proximity"
+        },
+        {
+          "order": 78,
+          "slug": "the-architecture-of-opportunity-networks",
+          "title": "The Architecture of Opportunity Networks"
+        },
+        {
+          "order": 79,
+          "slug": "social-capital-without-relocation",
+          "title": "Social Capital Without Relocation"
+        },
+        {
+          "order": 80,
+          "slug": "the-geography-of-networked-prosperity",
+          "title": "The Geography of Networked Prosperity"
+        },
+        {
+          "order": 81,
+          "slug": "the-networked-welfare-state",
+          "title": "The Networked Welfare State"
         }
       ]
     },
     {
       "field": "Fiscal & Financial Stability",
-      "count": 50,
+      "count": 60,
       "description": "Sovereign finance, public capital, credit guarantees, banking resilience and countercyclical intervention. Portfolio-based global reserve money and multilateral liquidity.",
       "papers": [
         {
@@ -1117,12 +1267,62 @@
           "order": 50,
           "slug": "redesigning-international-financial-assistance",
           "title": "Redesigning International Financial Assistance"
+        },
+        {
+          "order": 51,
+          "slug": "the-limits-of-debt-financed-government",
+          "title": "The Limits of Debt-Financed Government"
+        },
+        {
+          "order": 52,
+          "slug": "the-architecture-of-sovereign-equity-markets",
+          "title": "The Architecture of Sovereign Equity Markets"
+        },
+        {
+          "order": 53,
+          "slug": "the-sectoral-capitalization-of-national-economies",
+          "title": "The Sectoral Capitalization of National Economies"
+        },
+        {
+          "order": 54,
+          "slug": "economic-growth-as-a-source-of-fiscal-revenue",
+          "title": "Economic Growth as a Source of Fiscal Revenue"
+        },
+        {
+          "order": 55,
+          "slug": "the-endogenous-retirement-of-sovereign-debt",
+          "title": "The Endogenous Retirement of Sovereign Debt"
+        },
+        {
+          "order": 56,
+          "slug": "from-public-debt-to-public-wealth",
+          "title": "From Public Debt to Public Wealth"
+        },
+        {
+          "order": 57,
+          "slug": "the-hidden-returns-of-public-investment",
+          "title": "The Hidden Returns of Public Investment"
+        },
+        {
+          "order": 58,
+          "slug": "the-symmetry-of-sovereign-finance",
+          "title": "The Symmetry of Sovereign Finance"
+        },
+        {
+          "order": 59,
+          "slug": "the-fiscal-return-engine",
+          "title": "The Fiscal Return Engine"
+        },
+        {
+          "order": 60,
+          "slug": "beyond-the-debt-burden",
+          "title": "Beyond the Debt Burden"
         }
       ]
     },
     {
       "field": "Innovation",
-      "count": 57,
+      "count": 62,
       "description": "AI ownership, entrepreneurship, education, strategic market creation and productive investment. Information obsolescence, technological investment cycles and innovation capabilities.",
       "papers": [
         {
@@ -1409,12 +1609,37 @@
           "order": 57,
           "slug": "from-capital-attraction-to-investment-creation",
           "title": "From Capital Attraction to Investment Creation"
+        },
+        {
+          "order": 58,
+          "slug": "the-knowledge-realization-gap",
+          "title": "The Knowledge Realization Gap"
+        },
+        {
+          "order": 59,
+          "slug": "the-architecture-of-niche-markets",
+          "title": "The Architecture of Niche Markets"
+        },
+        {
+          "order": 60,
+          "slug": "the-diversified-enterprise",
+          "title": "The Diversified Enterprise"
+        },
+        {
+          "order": 61,
+          "slug": "prosperity-without-technological-breakthroughs",
+          "title": "Prosperity Without Technological Breakthroughs"
+        },
+        {
+          "order": 62,
+          "slug": "fiscal-sustainability-through-market-creation",
+          "title": "Fiscal Sustainability Through Market Creation"
         }
       ]
     },
     {
       "field": "Political Economy",
-      "count": 27,
+      "count": 32,
       "description": "Taxation, occupational identity, strategic behavior, collective choice and human cooperation. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
       "papers": [
         {
@@ -1551,11 +1776,36 @@
           "order": 27,
           "slug": "the-economics-of-value-oriented-investment",
           "title": "The Economics of Value-Oriented Investment"
+        },
+        {
+          "order": 28,
+          "slug": "the-economics-of-income-preservation",
+          "title": "The Economics of Income Preservation"
+        },
+        {
+          "order": 29,
+          "slug": "taxation-and-compensation-bargaining",
+          "title": "Taxation and Compensation Bargaining"
+        },
+        {
+          "order": 30,
+          "slug": "beyond-the-laffer-curve-endogenous-compensation",
+          "title": "Beyond the Laffer Curve"
+        },
+        {
+          "order": 31,
+          "slug": "the-fiscal-spillovers-of-progressive-taxation",
+          "title": "The Fiscal Spillovers of Progressive Taxation"
+        },
+        {
+          "order": 32,
+          "slug": "the-theory-of-optimal-taxation-under-endogenous-income-formation",
+          "title": "The Theory of Optimal Taxation under Endogenous Income Formation"
         }
       ]
     }
   ],
-  "special_note": "250 unique papers; 32 five-paper research series; existing newest-10 selection retained.",
-  "unchanged": "Finance research focus (12), newest 10, reading routes and thread sections, PDF and other article text",
-  "base_release": "2026-12-15-250-papers-r43"
+  "special_note": "350 unique papers; 52 five-paper research series; existing curated sections retained and expanded.",
+  "unchanged": "Existing field placement, finance spotlight and signature research retained.",
+  "base_release": "2026-12-17-300-papers-r53"
 }

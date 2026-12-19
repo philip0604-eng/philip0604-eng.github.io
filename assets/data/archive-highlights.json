@@ -1,69 +1,8 @@
 {
-  "release": "2026-12-06-120-papers-archive-r12",
-  "previous_archive_papers": 110,
-  "current_archive_papers": 120,
-  "new_papers": [
-    {
-      "slug": "escaping-the-tariff-trap",
-      "title": "Escaping the Tariff Trap",
-      "field": "Innovation",
-      "description": "A repeated-game framework for lower tariffs, compensated technology diffusion, quality upgrading and the distribution of gains from trade."
-    },
-    {
-      "slug": "housing-as-a-lifetime-entitlement",
-      "title": "Housing as a Lifetime Entitlement",
-      "field": "Global Development",
-      "description": "A development-finance model of publicly owned housing that grants secure rent-free occupancy for life while testing long-run fiscal sustainability."
-    },
-    {
-      "slug": "preventing-war-in-the-taiwan-strait",
-      "title": "Preventing War in the Taiwan Strait",
-      "field": "Political Economy",
-      "description": "Models economic sanctions as a conditional instrument for deterrence and crisis bargaining, accounting for escalation and civilian welfare."
-    },
-    {
-      "slug": "the-game-theory-of-nuclear-peace",
-      "title": "The Game Theory of Nuclear Peace",
-      "field": "Political Economy",
-      "description": "Uses Bayesian and repeated games to examine when credible nuclear restraint may reduce strategic uncertainty and catastrophic risk."
-    },
-    {
-      "slug": "the-economics-of-automatic-welfare",
-      "title": "The Economics of Automatic Welfare",
-      "field": "Inequality",
-      "description": "Proposes universal identity-linked payment access with automatic, income-sensitive benefits and protections against stigma and exclusion."
-    },
-    {
-      "slug": "the-limits-of-social-welfare-maximization",
-      "title": "The Limits of Social Welfare Maximization",
-      "field": "Political Economy",
-      "description": "Develops rights-constrained social choice, distinguishing welfare improvements from permissible means and the alienation of bodily autonomy."
-    },
-    {
-      "slug": "the-mechanism-design-of-global-resource-markets",
-      "title": "The Mechanism Design of Global Resource Markets",
-      "field": "Innovation",
-      "description": "Compares bilateral trade, double auctions and combinatorial clearing to align global resource allocation with incentives and physical feasibility."
-    },
-    {
-      "slug": "the-paradox-of-robotic-abundance",
-      "title": "The Paradox of Robotic Abundance",
-      "field": "Innovation",
-      "description": "Links recursive machine production with household demand, firm competition and the distribution of capital ownership in general equilibrium."
-    },
-    {
-      "slug": "the-theory-of-optimal-shared-sovereignty",
-      "title": "The Theory of Optimal Shared Sovereignty",
-      "field": "Political Economy",
-      "description": "Studies selective joint administration and negotiated sovereignty under legal rights, strategic incentives and international institutional constraints."
-    },
-    {
-      "slug": "unequal-wealth-equal-humanity",
-      "title": "Unequal Wealth, Equal Humanity",
-      "field": "Inequality",
-      "description": "Distinguishes legitimate paid cooperation from the sale of inalienable rights, combining a universal social floor with market incentives."
-    }
-  ],
+  "release": "2026-12-19-350-papers-r54",
+  "previous_archive_papers": 300,
+  "current_archive_papers": 350,
+  "new_papers": 50,
   "highlighted_threads": [
     {
       "number": 1,

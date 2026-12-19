@@ -2,7 +2,7 @@
   "monetary-architecture": {
     "label": "Monetary Architecture",
     "title": "How does monetary architecture change economic outcomes?",
-    "intro": "This research field contains 55 manuscripts. Money shapes outcomes through the rights attached to purchasing power, the transmission of interest rates, direct intervention and the capacity of production to respond. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
+    "intro": "This research field contains 65 manuscripts. Money shapes outcomes through the rights attached to purchasing power, the transmission of interest rates, direct intervention and the capacity of production to respond. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
     "papers": [
       [
         "a-dynamic-general-equilibrium-theory-of-purpose-bound-money",
@@ -278,13 +278,63 @@
         "the-economics-of-sustainable-prosperity",
         "SELECTED MANUSCRIPT",
         "This paper proposes an Inclusive Expansion Architecture to protect the real benefits of an economic boom when income gains are unevenly distributed but price burdens are widespread. The framework combines a distribution-sensitive observatory, capped essential purchasing-power relief, access to productive employment, additional supply contracting, viable-firm continuity support, and a fiscal and inflation safeguard."
+      ],
+      [
+        "the-architecture-of-productive-money-creation",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes an institutional channel through which a central bank, under expressly legislated authority and an independently controlled monetary envelope, could finance non-repayable grants for socially valuable productive investment. The motivating case is a clean-energy or other industrial project whose private financing capacity is insufficient despite substantial external benefits."
+      ],
+      [
+        "financing-what-markets-undersupply",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a project-selection mechanism for productive monetary grants: conditional, non-repayable transfers financed through a separately authorized monetary issuance channel. It begins from a distinction between projects that are merely short of capital and projects that markets undersupply because private returns do not capture socially valuable output."
+      ],
+      [
+        "money-creation-without-corporate-indebtedness",
+        "SELECTED MANUSCRIPT",
+        "This paper analyzes the private contractual consequences of a proposed productive monetary grant: an authorized, non-repayable transfer for a verified socially valuable investment financed wholly or partly by new central bank money. The analysis distinguishes recipient-level debt relief from the monetary liabilities and fiscal costs borne by the public sector."
+      ],
+      [
+        "innovation-supply-expansion-and-monetary-stability",
+        "SELECTED MANUSCRIPT",
+        "This paper examines the conditions under which non-repayable monetary grants for socially valuable industrial investment can be compatible with price stability. Its starting point is the temporal asymmetry between immediately supplied purchasing power and delayed productive services."
+      ],
+      [
+        "the-developmental-central-bank",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes an institutional architecture for the non-repayable monetary financing of eligible productive investment. Market failure, financing constraints and socially valuable services motivate the proposal, but do not establish an unconditional right to newly created purchasing power."
+      ],
+      [
+        "the-asymmetric-accumulation-of-money-and-debt",
+        "SELECTED MANUSCRIPT",
+        "This paper studies a structural distinction between the origin of monetary purchasing power and the subsequent location of financial assets and debt obligations. Commercial-bank lending creates deposits and corresponding private liabilities; subsequent payments can transfer those deposits to other economic units while contractual repayment obligations remain with the original borrower."
+      ],
+      [
+        "measuring-the-monetary-capacity-of-innovation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a measurement architecture for a complementary monetary creation channel tied to verified innovation and structural supply expansion. Its purpose is to identify when additional sustainable productive capacity may support a nonrepayable monetary allocation to low-wealth households, without presuming that innovation automatically generates safe issuance room."
+      ],
+      [
+        "the-optimal-rate-of-monetary-creation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a constrained optimization framework for an innovation-linked monetary creation channel that allocates nonrepayable grants to low-wealth households. Verified sustainable supply growth determines an innovation-specific ceiling, while a conditional broad-money reference path deducts money creation expected through other channels."
+      ],
+      [
+        "the-architecture-of-dual-channel-money-creation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a dual-channel architecture for monetary creation in which conventional commercial-bank credit coexists with a public channel of nonrepayable, innovation-linked grants to low-wealth households. Both channels use a common monetary unit and settlement system."
+      ],
+      [
+        "from-monetary-creation-to-the-democratization-of-capital",
+        "SELECTED MANUSCRIPT",
+        "This paper examines whether a complementary channel of monetary origination, conditional on verified sustainable supply expansion and macroeconomic authorization, can broaden capital ownership through nonrepayable grants to low-wealth households. It distinguishes initial purchasing power from durable real net wealth and separates liquid saving, invested assets, debt reduction, consumption and public financing exposure."
       ]
     ]
   },
   "global-development": {
     "label": "Global Development",
     "title": "What expands opportunity in developing economies?",
-    "intro": "This research field contains 45 manuscripts. Development depends on access to productive capabilities, global enterprise networks, appropriately sequenced trade integration and affordable environmental technology. Scalable urban opportunity and coordinated international adjustment.",
+    "intro": "This research field contains 50 manuscripts. Development depends on access to productive capabilities, global enterprise networks, appropriately sequenced trade integration and affordable environmental technology. Scalable urban opportunity and coordinated international adjustment.",
     "papers": [
       [
         "access-over-output",
@@ -510,13 +560,38 @@
         "the-architecture-of-global-economic-adjustment",
         "SELECTED MANUSCRIPT",
         "Can international institutions reduce the damage caused by global commodity shocks before monetary tightening and production interruptions become necessary? This paper proposes a hypothetical Global Economic Adjustment Compact integrating accessible reserves, ex ante adaptation expenditure, funded contract-price compensation, and operating and hardship cash."
+      ],
+      [
+        "beyond-the-domestic-mandate",
+        "SELECTED MANUSCRIPT",
+        "This theoretical working paper proposes a limited statutory extension of the Federal Reserve’s mandate from domestic monetary policy and existing international dollar liquidity operations to two distinct international public functions: humanitarian assistance without beneficiary repayment and sovereign stabilization finance that respects the recipient’s choice of economic instruments. The argument is institutional rather than geopolitical."
+      ],
+      [
+        "beyond-debt-based-humanitarian-assistance",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes a permanent Humanitarian Issuance Account (HIA) within a newly authorized Federal Reserve international stabilization mandate. The HIA would finance verified disaster and public-health assistance with newly created dollars, without creating repayment obligations for affected households, governments or implementing partners for compliant expenditures."
+      ],
+      [
+        "beyond-conditionality",
+        "SELECTED MANUSCRIPT",
+        "This theoretical paper proposes a Sovereign Stabilization Account (SSA) through which a newly authorized Federal Reserve facility would provide bounded foreign-currency financing to countries experiencing external payment stress while preserving their discretion over domestic policy instruments. The argument distinguishes macroeconomic stabilization objectives, financial safeguards, and prescriptive reforms."
+      ],
+      [
+        "from-monetary-dominance-to-global-trust",
+        "SELECTED MANUSCRIPT",
+        "This paper examines how the international issuer of a dominant currency can transform monetary centrality into durable global trust. A reserve currency is valuable not only because of its acceptance in trade, banking and markets for safe assets, but also because the institutions surrounding it are expected to remain usable in adverse circumstances."
+      ],
+      [
+        "central-banking-beyond-politics",
+        "SELECTED MANUSCRIPT",
+        "The international issuer of a dominant currency faces a governance challenge: participants need credible emergency financing precisely when political incentives to withhold or redirect it may be strongest. This paper proposes a legislatively bounded international stabilization function housed in the Federal Reserve, separating democratic authorization and the allocation of public risk from independent, case-level economic administration."
       ]
     ]
   },
   "inequality": {
     "label": "Inequality",
     "title": "How can structural inequality be reduced?",
-    "intro": "This research field contains 66 manuscripts. Disadvantage accumulates across the lifecycle; pension design, accessible cultural infrastructure and personalized welfare delivery can help interrupt that process. Educational connectivity, catastrophic medical protection and shared professional capacity.",
+    "intro": "This research field contains 81 manuscripts. Disadvantage accumulates across the lifecycle; pension design, accessible cultural infrastructure and personalized welfare delivery can help interrupt that process. Educational connectivity, catastrophic medical protection and shared professional capacity.",
     "papers": [
       [
         "beyond-universal-basic-income-can-purpose-bound-transfers-deliver-more-welfare-with-less-inflation",
@@ -847,13 +922,88 @@
         "the-architecture-of-sustainable-retirement-prosperity",
         "SELECTED MANUSCRIPT",
         "This paper proposes an integrated retirement architecture for ageing and potentially shrinking populations. Its central objective is comparable real retirement security across successive birth cohorts, rather than merely the continuity of nominal pension payments."
+      ],
+      [
+        "from-income-redistribution-to-consumption-redistribution",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a fiscal architecture that distinguishes the distribution of disposable income from the distribution of effective opportunities to consume. In sports, visual arts, music, hobbies, tourism, and premium goods and services, financial constraints can prevent households from participating even after basic needs are met."
+      ],
+      [
+        "the-architecture-of-negative-and-positive-consumption-taxes",
+        "SELECTED MANUSCRIPT",
+        "This paper develops the operational architecture of a purchaser-side fiscal adjustment that varies continuously from a subsidy to a surcharge according to household income and assessable net wealth. The proposed instrument covers selected sports, arts, music, hobbies, travel, and premium goods and services while preserving existing income taxation, basic benefits, and ordinary merchant tax accounting."
+      ],
+      [
+        "the-democratization-of-culture-leisure-and-luxury",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a sectoral theory of effective access to culture, sports, leisure, travel and premium goods and services. A signed purchaser-side fiscal adjustment, varying with income and assessable net wealth, lowers consumer prices for households with limited economic capacity and may raise them for households with substantial resources."
+      ],
+      [
+        "personalized-taxation-and-digital-payment-infrastructure",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional and technical architecture for personalized consumption taxation. Ordinary market invoices remain the common commercial reference, while a signed public adjustment changes the effective expenditure of households according to assessed income, net wealth, category eligibility and annual balances."
+      ],
+      [
+        "the-fiscal-circulation-of-shared-prosperity",
+        "SELECTED MANUSCRIPT",
+        "This paper integrates the five-part Progressive Consumption Society research program into a fiscal architecture for broadening access to high-quality cultural, recreational and premium experiences. Additional consumption taxes on affluent households and exceptional high-end purchases finance bounded negative consumption adjustments, quality-preserving capacity expansion and fiscal buffers."
+      ],
+      [
+        "beyond-the-geography-of-wealth",
+        "SELECTED MANUSCRIPT",
+        "A student’s opportunity to pursue demanding study depends on more than the number of university places available. It also depends on whether sustained instruction, books, feedback, time and encouragement are accessible during the years in which the student develops interests and prepares for later choices."
+      ],
+      [
+        "the-architecture-of-educational-excellence",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional architecture for comprehensive schools designed to deliver a consistently demanding education across academic and nonacademic fields in regions where families have limited access to well-resourced educational environments. Its central question is organizational: what must be coordinated inside a school so that a broad curriculum, strong teaching, a substantial library, shared facilities, and optional residence reinforce one another rather than operate as disconnected amenities?"
+      ],
+      [
+        "competition-without-exit",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a framework for competition among publicly supported comprehensive schools located across regions with unequal educational resources. It asks how a network can make school quality contestable without turning competition into a transfer of the most advantaged students, a simple ranking contest, or a sequence in which one established school must fail before a new one can succeed."
+      ],
+      [
+        "progressive-financing-for-shared-educational-opportunity",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes a progressive financing architecture for comprehensive schools that provide high-quality education in regions where household resources are limited. Its central question is how a school system can cover the full cost of meaningful participation without making family wealth a condition of admission or shifting public responsibility onto students."
+      ],
+      [
+        "learning-whether-opportunity-works",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an evaluation and adaptive-governance framework for a regional network of comprehensive schools established to widen access to demanding education. Its central question is how public authorities can learn whether the network creates additional educational opportunity, for whom, and at what system-wide cost."
+      ],
+      [
+        "beyond-geographic-proximity",
+        "SELECTED MANUSCRIPT",
+        "Residential mobility policies change an important bundle of inputs into economic mobility, but residential proximity to resource-rich individuals does not guarantee meaningful interaction with them. This paper distinguishes the direct amenity and institutional effects of place from the formation, intensity, persistence, and effective use of opportunity-bearing relationships."
+      ],
+      [
+        "the-architecture-of-opportunity-networks",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional design for supplying opportunity-bearing connectivity across residential and socioeconomic boundaries. Its central argument is that an opportunity network should not be reduced to a directory of contacts, introductions to affluent individuals, or an online matching application."
+      ],
+      [
+        "social-capital-without-relocation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of social capital formation without permanent residential relocation. Residential proximity and exposure to resource-bearing individuals are distinguished from actual interaction, the maintenance of usable relationships, independent capability, and access to open institutional pathways."
+      ],
+      [
+        "the-geography-of-networked-prosperity",
+        "SELECTED MANUSCRIPT",
+        "Can a region gain access to the advantages of a large city while its residents remain at home? This paper distinguishes the location of productive institutions from the geographic distribution of the services their users can actually obtain."
+      ],
+      [
+        "the-networked-welfare-state",
+        "SELECTED MANUSCRIPT",
+        "Who owes a student a second reading when the professional who requested a revision leaves? This paper examines a welfare state that finances reliable access to expertise across social and geographic boundaries."
       ]
     ]
   },
   "fiscal-financial-stability": {
     "label": "Fiscal & Financial Stability",
     "title": "What strengthens fiscal and financial resilience?",
-    "intro": "This research field contains 50 manuscripts. Financial resilience requires distinguishing liquidity from solvency and combining credible guarantees, public capital, fiscal safeguards and disciplined market intervention. Portfolio-based global reserve money and multilateral liquidity.",
+    "intro": "This research field contains 60 manuscripts. Financial resilience requires distinguishing liquidity from solvency and combining credible guarantees, public capital, fiscal safeguards and disciplined market intervention. Portfolio-based global reserve money and multilateral liquidity.",
     "papers": [
       [
         "a-new-architecture-for-financial-stability",
@@ -1104,13 +1254,63 @@
         "redesigning-international-financial-assistance",
         "SELECTED MANUSCRIPT",
         "International financial assistance is commonly evaluated by the restoration of external viability, macroeconomic stability and repayment capacity. These goals are indispensable, but the composition of adjustment can determine whether the borrower preserves the human and productive capabilities needed to sustain them."
+      ],
+      [
+        "the-limits-of-debt-financed-government",
+        "SELECTED MANUSCRIPT",
+        "This paper investigates whether the predominance of debt-based public financing limits fiscal adaptability in advanced economies and whether a complementary sovereign capital market can provide a credible alternative for selected commercial investments. The proposed architecture retains conventional government bonds for liquidity, collateral, and ordinary fiscal stabilization while establishing sectoral public investment vehicles that issue genuinely loss-bearing residual claims."
+      ],
+      [
+        "the-architecture-of-sovereign-equity-markets",
+        "SELECTED MANUSCRIPT",
+        "This paper develops an institutional architecture for sovereign capital markets as a complementary channel of public financing in the United States and Europe. The proposed instruments are tradable, sector-specific residual claims on legally defined public-sponsored commercial vehicles, rather than claims on national territory, general taxation or the political state."
+      ],
+      [
+        "the-sectoral-capitalization-of-national-economies",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a sectoral capitalization framework for a proposed sovereign equity market in the United States and Europe. It distinguishes economic activity indices from investable residual claims, and identifies commercially defensible asset pools in technology, energy, infrastructure, manufacturing, healthcare, finance, consumer services and knowledge-intensive business services."
+      ],
+      [
+        "economic-growth-as-a-source-of-fiscal-revenue",
+        "SELECTED MANUSCRIPT",
+        "This paper examines a supplementary fiscal channel through which economic growth can benefit governments as owners of productive, risk-bearing capital, rather than solely through taxation or the GDP denominator. It develops a cash-flow and public-wealth framework for the proposed sectoral sovereign equity market in the United States and Europe."
+      ],
+      [
+        "the-endogenous-retirement-of-sovereign-debt",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a dual sovereign financing architecture in which conventional debt markets retain their safe-asset and contractual financing functions, while public holdings of sectoral residual equity provide a contingent additional source of fiscal cash. A Sovereign Debt Retirement Fund receives authorized ordinary distributions and independently approved disposal proceeds, subject to a reserve rule and a sovereign market-function constraint."
+      ],
+      [
+        "from-public-debt-to-public-wealth",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of sovereign counterassets: incremental productive resources and enforceable public claims created through debt-financed activities and capable of generating net fiscal receipts. The central proposition is that the fiscal burden of borrowing depends not only on the liability issued but also on the quality, ownership and cash-generating capacity of the resources formed with its proceeds."
+      ],
+      [
+        "the-hidden-returns-of-public-investment",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a fiscal value-capture framework for public investments financed through ordinary sovereign borrowing. It separates value creation, legal entitlement, collection and transmission to the relevant public budget."
+      ],
+      [
+        "the-symmetry-of-sovereign-finance",
+        "SELECTED MANUSCRIPT",
+        "This paper proposes an institutional matching protocol for ordinary sovereign borrowing and the productive counterassets created through public investment. It separates legal debt obligations from analytical financing allocations and distinguishes ownership, cash availability, maturity, duration and state-contingent risk."
+      ],
+      [
+        "the-fiscal-return-engine",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a dynamic fiscal return engine in which productive public investments financed through ordinary sovereign borrowing generate collectible cash that is allocated between interest, capital preservation, additional productive investment, liquidity buffers and principal retirement. The model separates productive capacity from realizable financial wealth and derives conditions for simultaneous capital preservation and deleveraging."
+      ],
+      [
+        "beyond-the-debt-burden",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a supplementary institutional framework for fiscal sustainability based on sovereign counterassets: identifiable, nonduplicated public claims on net resources that can support the budget of the public debtor. The proposal preserves ordinary sovereign debt markets, existing gross debt measures and statutory fiscal rules."
       ]
     ]
   },
   "innovation": {
     "label": "Innovation",
     "title": "How can institutions accelerate innovation?",
-    "intro": "This research field contains 57 manuscripts. Innovation depends on complementary knowledge, inclusive entrepreneurship, strategic market design and ownership structures that finance technology while preserving competition. Information obsolescence, technological investment cycles and innovation capabilities.",
+    "intro": "This research field contains 62 manuscripts. Innovation depends on complementary knowledge, inclusive entrepreneurship, strategic market design and ownership structures that finance technology while preserving competition. Information obsolescence, technological investment cycles and innovation capabilities.",
     "papers": [
       [
         "market-design-for-shared-ai-infrastructure",
@@ -1396,13 +1596,38 @@
         "from-capital-attraction-to-investment-creation",
         "SELECTED MANUSCRIPT",
         "How should governments move from competing for existing corporate investment toward expanding the set of productive opportunities? This paper develops an Opportunity-Creation Policy Architecture linking decentralized discovery, constraint diagnosis, instrument selection, staged commitments, fiscal accounting, independent evaluation and interjurisdictional coordination."
+      ],
+      [
+        "the-knowledge-realization-gap",
+        "SELECTED MANUSCRIPT",
+        "Economic growth is commonly associated with technological advance, yet the stock of productive knowledge and its actual deployment are distinct economic objects. This paper develops the Knowledge Realization Gap, a conditional measure of the distance between observed output and attainable output under existing knowledge, capabilities, resources, demand and institutions."
+      ],
+      [
+        "the-architecture-of-niche-markets",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of niche-led economic growth in which existing technical capabilities support new varieties, better matches, and substantive premium differentiation. It distinguishes niches that satisfy unmet functional requirements from those whose distinctive identity, artistry, expertise, provenance, or experience creates positive value."
+      ],
+      [
+        "the-diversified-enterprise",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theory of enterprise growth through the realization and recombination of existing capabilities. It distinguishes functional niches serving previously unmet requirements from premium niches grounded in distinctive quality, identity, craft, or experience."
+      ],
+      [
+        "prosperity-without-technological-breakthroughs",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a fixed-technological-frontier account of prosperity that distinguishes the invention of new capabilities from the realization of capabilities already available. Renaissance European material culture, including evidence of artisanal and middling household consumption, illustrates that meaningful experiences, aesthetic excellence, and period-appropriate comfort can coexist with lower technological capabilities, without implying historical welfare equivalence or denying deprivation."
+      ],
+      [
+        "fiscal-sustainability-through-market-creation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a conditional fiscal strategy based on the realization of economic opportunities already feasible with existing human knowledge, rather than exclusive reliance on future scientific breakthroughs. It distinguishes functional and premium niches, links the historical evidence of Renaissance material culture to contemporary opportunities for differentiated production, and treats artificial intelligence as a potential accelerator rather than a necessary precondition for every new market."
       ]
     ]
   },
   "political-economy": {
     "label": "Political Economy",
     "title": "How should incentives and collective choices be organized?",
-    "intro": "This research field contains 27 manuscripts. Economic activity is shaped by occupational identity, competition, tax incentives, social cooperation and the institutions that organize collective choices. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
+    "intro": "This research field contains 32 manuscripts. Economic activity is shaped by occupational identity, competition, tax incentives, social cooperation and the institutions that organize collective choices. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
     "papers": [
       [
         "life-beyond-monetary-scarcity",
@@ -1538,6 +1763,31 @@
         "the-economics-of-value-oriented-investment",
         "SELECTED MANUSCRIPT",
         "This paper develops an institutional architecture for selecting, financing, testing, adapting and terminating public and private investments when economically relevant outcomes are incompletely measured. It separates the economic outcome ledger, financial feasibility, evidentiary quality and noncompensable constraints; derives robust comparisons under valuation uncertainty; and incorporates the cost of acquiring information into sequential and portfolio decisions."
+      ],
+      [
+        "the-economics-of-income-preservation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a theoretical framework in which a higher personal income tax can increase gross labor compensation when employees or firms seek to preserve after-tax income. The analysis distinguishes contractual gross-up, reservation-value preservation, and reference-dependent income targets from productive labor supply, tax avoidance, and rent-seeking."
+      ],
+      [
+        "taxation-and-compensation-bargaining",
+        "SELECTED MANUSCRIPT",
+        "This paper investigates how progressive personal taxation can alter the gross compensation negotiated between a worker and an employer. It distinguishes a conventional decline in the marginal return to costly bargaining from an opposing incentive to preserve a reference level of disposable income or an outside reservation payoff."
+      ],
+      [
+        "beyond-the-laffer-curve-endogenous-compensation",
+        "SELECTED MANUSCRIPT",
+        "This paper extends the conventional representation of the Laffer curve to allow progressive personal taxation to increase gross compensation through income-preserving negotiation. The analysis distinguishes the mechanical revenue effect from a signed behavioral response and separates personal tax receipts from consolidated fiscal receipts."
+      ],
+      [
+        "the-fiscal-spillovers-of-progressive-taxation",
+        "SELECTED MANUSCRIPT",
+        "This paper examines the fiscal spillovers of progressive personal taxation when high-paid employees negotiate additional gross compensation to preserve disposable income. A finite-change accounting model decomposes consolidated fiscal effects into a mechanical personal-tax gain, a compensation-induced increment, and signed offsets associated with the sources of financing."
+      ],
+      [
+        "the-theory-of-optimal-taxation-under-endogenous-income-formation",
+        "SELECTED MANUSCRIPT",
+        "This paper develops a restricted-instrument theory of optimal income taxation when gross compensation is endogenous to the tax schedule. Tax-induced efforts to preserve disposable income can generate a positive gross-pay response, potentially amplifying government receipts."
       ]
     ]
   }

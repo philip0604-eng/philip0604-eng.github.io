@@ -1,0 +1,30 @@
+{
+  "release": "2026-12-19-350-papers-r54",
+  "baseline": "r53, 300 manuscripts",
+  "papers": 350,
+  "original_metadata_unchanged": 300,
+  "new_papers": 50,
+  "new_pdf_hashes_verified": 50,
+  "series": 52,
+  "series_papers": 260,
+  "fields": {
+    "Monetary Architecture": 65,
+    "Global Development": 50,
+    "Inequality": 81,
+    "Fiscal & Financial Stability": 60,
+    "Innovation": 62,
+    "Political Economy": 32
+  },
+  "idea_topics": 70,
+  "idea_unique_paper_links": 350,
+  "dialogues": 82,
+  "curated_papers": 120,
+  "curated_papers_per_section": 40,
+  "curated_overlaps": 0,
+  "missing_local_links_against_backup_manifest": 0,
+  "home_css_rules_unchanged": true,
+  "javascript_syntax_check": "passed",
+  "browser_test": "not run; installed chromium launcher lacks executable",
+  "live_deployment": "not performed; update ZIPs only",
+  "original_pdf_verification": "300 existing PDF paths confirmed against r53 manifest; original binary files not re-downloaded"
+}
