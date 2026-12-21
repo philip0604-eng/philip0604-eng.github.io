@@ -1,0 +1,24 @@
+{
+  "release": "2026-12-21-400-papers-r55",
+  "existing_metadata_preserved": 350,
+  "new_pdfs": 50,
+  "new_pdf_hashes_verified": true,
+  "total_catalog_cards": 400,
+  "unique_slugs": 400,
+  "field_counts": {
+    "Monetary Architecture": 90,
+    "Global Development": 50,
+    "Inequality": 86,
+    "Fiscal & Financial Stability": 65,
+    "Innovation": 72,
+    "Political Economy": 37
+  },
+  "series": 62,
+  "series_papers": 310,
+  "reading_chapters": 80,
+  "unique_reader_links": 400,
+  "dialogues": 92,
+  "curated_papers": 150,
+  "homepage_series_links": 62,
+  "scope": "Static package validation; existing deployed PDF and detail files are not included in this update, and browser rendering was not verified."
+}

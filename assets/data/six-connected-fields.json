@@ -1,20 +1,20 @@
 {
-  "release": "2026-12-19-350-papers-r54",
+  "release": "2026-12-21-400-papers-r55",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 350,
-  "unique_papers": 350,
+  "total_papers": 400,
+  "unique_papers": 400,
   "field_counts": {
-    "Monetary Architecture": 65,
+    "Monetary Architecture": 90,
     "Global Development": 50,
-    "Inequality": 81,
-    "Fiscal & Financial Stability": 60,
-    "Innovation": 62,
-    "Political Economy": 32
+    "Inequality": 86,
+    "Fiscal & Financial Stability": 65,
+    "Innovation": 72,
+    "Political Economy": 37
   },
   "fields": [
     {
       "field": "Monetary Architecture",
-      "count": 65,
+      "count": 90,
       "description": "Monetary design, interest rates, direct intervention, stabilization reserves and purpose-oriented allocation. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
       "papers": [
         {
@@ -341,6 +341,131 @@
           "order": 65,
           "slug": "from-monetary-creation-to-the-democratization-of-capital",
           "title": "From Monetary Creation to the Democratization of Capital"
+        },
+        {
+          "order": 66,
+          "slug": "the-asymmetry-of-economic-decision-making",
+          "title": "The Asymmetry of Economic Decision-Making"
+        },
+        {
+          "order": 67,
+          "slug": "the-corporate-origins-of-household-demand",
+          "title": "The Corporate Origins of Household Demand"
+        },
+        {
+          "order": 68,
+          "slug": "authority-exposure-and-economic-synchronization",
+          "title": "Authority, Exposure, and Economic Synchronization"
+        },
+        {
+          "order": 69,
+          "slug": "the-endogenous-transformation-of-monetary-transmission",
+          "title": "The Endogenous Transformation of Monetary Transmission"
+        },
+        {
+          "order": 70,
+          "slug": "the-structural-limits-of-monetary-control",
+          "title": "The Structural Limits of Monetary Control"
+        },
+        {
+          "order": 71,
+          "slug": "price-stability-without-economic-contraction",
+          "title": "Price Stability without Economic Contraction"
+        },
+        {
+          "order": 72,
+          "slug": "the-investment-paradox-of-monetary-tightening",
+          "title": "The Investment Paradox of Monetary Tightening"
+        },
+        {
+          "order": 73,
+          "slug": "productive-investment-as-an-anti-inflationary-instrument",
+          "title": "Productive Investment as an Anti-Inflationary Instrument"
+        },
+        {
+          "order": 74,
+          "slug": "the-coordinated-expansion-of-supply-and-demand",
+          "title": "The Coordinated Expansion of Supply and Demand"
+        },
+        {
+          "order": 75,
+          "slug": "a-new-architecture-for-non-contractionary-disinflation",
+          "title": "A New Architecture for Non-Contractionary Disinflation"
+        },
+        {
+          "order": 76,
+          "slug": "the-productive-upper-bound-of-interest-rates",
+          "title": "The Productive Upper Bound of Interest Rates"
+        },
+        {
+          "order": 77,
+          "slug": "monetary-policy-within-a-bounded-interest-rate-regime",
+          "title": "Monetary Policy within a Bounded Interest Rate Regime"
+        },
+        {
+          "order": 78,
+          "slug": "interest-rate-predictability-and-long-term-capital-formation",
+          "title": "Interest Rate Predictability and Long-Term Capital Formation"
+        },
+        {
+          "order": 79,
+          "slug": "beyond-the-ceiling-alternative-instruments-of-monetary-stabilization",
+          "title": "Beyond the Ceiling: Alternative Instruments of Monetary Stabilization"
+        },
+        {
+          "order": 80,
+          "slug": "monetary-stability-without-productive-destruction",
+          "title": "Monetary Stability without Productive Destruction"
+        },
+        {
+          "order": 81,
+          "slug": "beyond-the-cost-of-capital",
+          "title": "Beyond the Cost of Capital"
+        },
+        {
+          "order": 82,
+          "slug": "the-architecture-of-sectoral-interest-rates",
+          "title": "The Architecture of Sectoral Interest Rates"
+        },
+        {
+          "order": 83,
+          "slug": "fighting-inflation-through-investment",
+          "title": "Fighting Inflation through Investment"
+        },
+        {
+          "order": 84,
+          "slug": "performance-indexed-negative-interest-rates",
+          "title": "Performance-Indexed Negative Interest Rates"
+        },
+        {
+          "order": 85,
+          "slug": "the-productive-central-bank",
+          "title": "The Productive Central Bank"
+        },
+        {
+          "order": 86,
+          "slug": "the-timing-of-monetary-intervention",
+          "title": "The Timing of Monetary Intervention"
+        },
+        {
+          "order": 87,
+          "slug": "the-anatomy-of-monetary-transmission-lags",
+          "title": "The Anatomy of Monetary Transmission Lags"
+        },
+        {
+          "order": 88,
+          "slug": "the-asymmetric-dynamics-of-monetary-tightening-and-easing",
+          "title": "The Asymmetric Dynamics of Monetary Tightening and Easing"
+        },
+        {
+          "order": 89,
+          "slug": "the-architecture-of-adaptive-monetary-policy",
+          "title": "The Architecture of Adaptive Monetary Policy"
+        },
+        {
+          "order": 90,
+          "slug": "the-economics-of-preservation-oriented-monetary-policy",
+          "title": "The Economics of Preservation-Oriented Monetary Policy"
         }
       ]
     },
@@ -603,7 +728,7 @@
     },
     {
       "field": "Inequality",
-      "count": 81,
+      "count": 86,
       "description": "Lifecycle poverty, retirement security, welfare delivery and access to a flourishing life. Educational connectivity, catastrophic medical protection and shared professional capacity.",
       "papers": [
         {
@@ -1010,12 +1135,37 @@
           "order": 81,
           "slug": "the-networked-welfare-state",
           "title": "The Networked Welfare State"
+        },
+        {
+          "order": 82,
+          "slug": "beyond-the-conventional-labor-market",
+          "title": "Beyond the Conventional Labor Market"
+        },
+        {
+          "order": 83,
+          "slug": "the-discovery-of-latent-labor-markets",
+          "title": "The Discovery of Latent Labor Markets"
+        },
+        {
+          "order": 84,
+          "slug": "the-pre-firm-organizational-market",
+          "title": "The Pre-Firm Organizational Market"
+        },
+        {
+          "order": 85,
+          "slug": "the-architecture-of-lifelong-career-capital",
+          "title": "The Architecture of Lifelong Career Capital"
+        },
+        {
+          "order": 86,
+          "slug": "the-human-capital-infrastructure-state",
+          "title": "The Human Capital Infrastructure State"
         }
       ]
     },
     {
       "field": "Fiscal & Financial Stability",
-      "count": 60,
+      "count": 65,
       "description": "Sovereign finance, public capital, credit guarantees, banking resilience and countercyclical intervention. Portfolio-based global reserve money and multilateral liquidity.",
       "papers": [
         {
@@ -1317,12 +1467,37 @@
           "order": 60,
           "slug": "beyond-the-debt-burden",
           "title": "Beyond the Debt Burden"
+        },
+        {
+          "order": 61,
+          "slug": "beyond-the-inflationary-future",
+          "title": "Beyond the Inflationary Future"
+        },
+        {
+          "order": 62,
+          "slug": "retailers-as-price-stabilizing-institutions",
+          "title": "Retailers as Price-Stabilizing Institutions"
+        },
+        {
+          "order": 63,
+          "slug": "innovation-as-an-endogenous-counterforce-to-inflation",
+          "title": "Innovation as an Endogenous Counterforce to Inflation"
+        },
+        {
+          "order": 64,
+          "slug": "the-endogenous-evolution-of-consumer-substitution",
+          "title": "The Endogenous Evolution of Consumer Substitution"
+        },
+        {
+          "order": 65,
+          "slug": "the-architecture-of-endogenous-price-stability",
+          "title": "The Architecture of Endogenous Price Stability"
         }
       ]
     },
     {
       "field": "Innovation",
-      "count": 62,
+      "count": 72,
       "description": "AI ownership, entrepreneurship, education, strategic market creation and productive investment. Information obsolescence, technological investment cycles and innovation capabilities.",
       "papers": [
         {
@@ -1634,12 +1809,62 @@
           "order": 62,
           "slug": "fiscal-sustainability-through-market-creation",
           "title": "Fiscal Sustainability Through Market Creation"
+        },
+        {
+          "order": 63,
+          "slug": "beyond-the-economy-of-ideas",
+          "title": "Beyond the Economy of Ideas"
+        },
+        {
+          "order": 64,
+          "slug": "the-architecture-of-accumulation",
+          "title": "The Architecture of Accumulation"
+        },
+        {
+          "order": 65,
+          "slug": "the-architecture-of-connected-growth",
+          "title": "The Architecture of Connected Growth"
+        },
+        {
+          "order": 66,
+          "slug": "the-multi-engine-enterprise",
+          "title": "The Multi-Engine Enterprise"
+        },
+        {
+          "order": 67,
+          "slug": "the-architecture-of-plural-economic-growth",
+          "title": "The Architecture of Plural Economic Growth"
+        },
+        {
+          "order": 68,
+          "slug": "the-architecture-of-market-elasticity",
+          "title": "The Architecture of Market Elasticity"
+        },
+        {
+          "order": 69,
+          "slug": "engineering-the-supply-curve",
+          "title": "Engineering the Supply Curve"
+        },
+        {
+          "order": 70,
+          "slug": "engineering-the-demand-curve",
+          "title": "Engineering the Demand Curve"
+        },
+        {
+          "order": 71,
+          "slug": "the-dual-architecture-of-market-elasticity",
+          "title": "The Dual Architecture of Market Elasticity"
+        },
+        {
+          "order": 72,
+          "slug": "the-elasticity-oriented-economy",
+          "title": "The Elasticity-Oriented Economy"
         }
       ]
     },
     {
       "field": "Political Economy",
-      "count": 32,
+      "count": 37,
       "description": "Taxation, occupational identity, strategic behavior, collective choice and human cooperation. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
       "papers": [
         {
@@ -1801,11 +2026,36 @@
           "order": 32,
           "slug": "the-theory-of-optimal-taxation-under-endogenous-income-formation",
           "title": "The Theory of Optimal Taxation under Endogenous Income Formation"
+        },
+        {
+          "order": 33,
+          "slug": "the-psychology-of-acceptable-prices",
+          "title": "The Psychology of Acceptable Prices"
+        },
+        {
+          "order": 34,
+          "slug": "the-endogenous-discipline-of-pricing",
+          "title": "The Endogenous Discipline of Pricing"
+        },
+        {
+          "order": 35,
+          "slug": "the-persistence-of-everyday-prices",
+          "title": "The Persistence of Everyday Prices"
+        },
+        {
+          "order": 36,
+          "slug": "innovation-under-price-resistance",
+          "title": "Innovation under Price Resistance"
+        },
+        {
+          "order": 37,
+          "slug": "inflation-anchored-from-below",
+          "title": "Inflation Anchored from Below"
         }
       ]
     }
   ],
   "special_note": "350 unique papers; 52 five-paper research series; existing curated sections retained and expanded.",
   "unchanged": "Existing field placement, finance spotlight and signature research retained.",
-  "base_release": "2026-12-17-300-papers-r53"
+  "base_release": "2026-12-19-350-papers-r54"
 }

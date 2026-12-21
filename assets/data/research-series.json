@@ -1,8 +1,8 @@
 {
-  "release": "2026-12-19-350-papers-r54",
-  "total_series": 52,
+  "release": "2026-12-21-400-papers-r55",
+  "total_series": 62,
   "papers_per_series": 5,
-  "total_series_papers": 260,
+  "total_series_papers": 310,
   "series": [
     {
       "slug": "purpose-bound-money",
@@ -2423,6 +2423,476 @@
           "title": "The Networked Welfare State",
           "subtitle": "Redistributing Access to Opportunity Across Social and Geographic Boundaries",
           "description": "Who owes a student a second reading when the professional who requested a revision leaves? This paper examines a welfare state that finances reliable access to expertise across social and geographic boundaries."
+        }
+      ]
+    },
+    {
+      "slug": "the-multiple-foundations-of-economic-growth",
+      "title": "The Multiple Foundations of Economic Growth",
+      "category": "INNOVATION",
+      "theme": "Innovation",
+      "subtheme": "Sector-specific growth and capabilities",
+      "desc": "Growth depends on more than the diffusion of ideas. These five papers distinguish experience, financial capacity, installed capital, scientific validation and reputation; they ask how firms and networks combine those assets. Read the sequence as a framework for comparing sector-specific mechanisms, rather than a single estimated growth law.",
+      "intro": "Growth depends on more than the diffusion of ideas. These five papers distinguish experience, financial capacity, installed capital, scientific validation and reputation; they ask how firms and networks combine those assets. Read the sequence as a framework for comparing sector-specific mechanisms, rather than a single estimated growth law.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-the-economy-of-ideas",
+          "title": "Beyond the Economy of Ideas",
+          "subtitle": "A General Theory of Sector-Specific Growth",
+          "description": "This paper develops a capability-based synthesis of sector-specific growth theory. It starts with a distinction between the reuse of codified ideas and the accumulation of other economically decisive states: experience, financial capacity, installed productive capacity, scientific validation capability and coherent identity."
+        },
+        {
+          "order": 2,
+          "slug": "the-architecture-of-accumulation",
+          "title": "The Architecture of Accumulation",
+          "subtitle": "Experience, Capital, Scientific Capability, and Identity",
+          "description": "This paper analyzes why productive capabilities accumulate at different rates, through different mechanisms, and with different requirements for complementary investment. A general state-transition framework separates reusable codified ideas, experience and tacit competence, sustainable financial capacity, commissioned physical capacity, scientific validation capability, and credible identity."
+        },
+        {
+          "order": 3,
+          "slug": "the-architecture-of-connected-growth",
+          "title": "The Architecture of Connected Growth",
+          "subtitle": "Strategic Alliances, Industrial Ecosystems, and Capability-Deepening Mergers",
+          "description": "This paper develops a theory of economic growth through changes in the organization of heterogeneous productive capabilities. A capability system distinguishes ownership, permission to access external services, effective compatibility and actual service delivery subject to shared resource constraints."
+        },
+        {
+          "order": 4,
+          "slug": "the-multi-engine-enterprise",
+          "title": "The Multi-Engine Enterprise",
+          "subtitle": "Functional Growth Regimes, Internal Capital Allocation, and Corporate Architecture",
+          "description": "This paper develops a theory of enterprise growth in which a single corporation contains multiple functional accumulation regimes. The framework distinguishes usable nonrival designs, reliable scientific validation capability, accumulated experience, commissioned physical capacity, sustainable financial headroom, and credible product identity."
+        },
+        {
+          "order": 5,
+          "slug": "the-architecture-of-plural-economic-growth",
+          "title": "The Architecture of Plural Economic Growth",
+          "subtitle": "Capability Formation, Productive Networks, and the Expansion of Economic Possibility",
+          "description": "This paper develops an integrated theory of growth in which the economy accumulates heterogeneous productive capabilities and expands the set of configurations through which they can be combined. Validated designs, experiential competence, financial headroom, commissioned physical capacity, scientific validation and credible product identity obey distinct formation and erosion processes."
+        }
+      ]
+    },
+    {
+      "slug": "the-corporate-foundations-of-macroeconomics",
+      "title": "The Corporate Foundations of Macroeconomics",
+      "category": "MONETARY ARCHITECTURE",
+      "theme": "Monetary Architecture",
+      "subtheme": "Corporate authority and monetary transmission",
+      "desc": "The sequence starts from the asymmetry between household choice and corporate authority over employment, pay, investment and prices. It examines how exposure to corporate decisions can synchronize activity, and how changing corporate finance may limit traditional interest-rate transmission. The structural claims are hypotheses to examine against the evidence in each paper.",
+      "intro": "The sequence starts from the asymmetry between household choice and corporate authority over employment, pay, investment and prices. It examines how exposure to corporate decisions can synchronize activity, and how changing corporate finance may limit traditional interest-rate transmission. The structural claims are hypotheses to examine against the evidence in each paper.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-asymmetry-of-economic-decision-making",
+          "title": "The Asymmetry of Economic Decision-Making",
+          "subtitle": "Household Heterogeneity and Corporate Authority",
+          "description": "Macroeconomic models frequently describe firms and households as optimizing actors, yet these units differ in their authority to change the economic constraints faced by others. This paper develops an organizational foundation for macroeconomics by separating decision authority and payroll reach from financial exposure, realized behavioral sensitivity, and synchronization."
+        },
+        {
+          "order": 2,
+          "slug": "the-corporate-origins-of-household-demand",
+          "title": "The Corporate Origins of Household Demand",
+          "subtitle": "Employment, Wages, Pricing, and the Endogenous Formation of Demand",
+          "description": "Household demand is exercised by consumers, but the budgetary and price conditions that make this demand possible are partly determined by enterprises. This paper develops a framework linking corporate decisions about jobs, paid hours, compensation, distributions and prices to recipient-level changes in disposable resources, essential expenditure burdens and spending."
+        },
+        {
+          "order": 3,
+          "slug": "authority-exposure-and-economic-synchronization",
+          "title": "Authority, Exposure, and Economic Synchronization",
+          "subtitle": "The Structural Asymmetry of Monetary Transmission",
+          "description": "Monetary disturbances reach economic agents with different financial exposures and different authority over the economic circumstances of others. This paper develops a structural framework separating effective decision reach from adverse financial exposure and distinguishing both from the synchronization of actual responses."
+        },
+        {
+          "order": 4,
+          "slug": "the-endogenous-transformation-of-monetary-transmission",
+          "title": "The Endogenous Transformation of Monetary Transmission",
+          "subtitle": "Corporate Financial Evolution, Employment Dependence, and the Business Cycle",
+          "description": "The economy receiving a monetary disturbance is partly an outcome of past corporate investment and financing decisions. This paper develops a state-dependent framework in which organizations with substantial decision reach may migrate from financial insulation toward financing dependence as capital-intensive projects absorb operating cash and create contractual obligations."
+        },
+        {
+          "order": 5,
+          "slug": "the-structural-limits-of-monetary-control",
+          "title": "The Structural Limits of Monetary Control",
+          "subtitle": "Beyond Interest Rates toward Corporate Enablement and Macroeconomic Stability",
+          "description": "The economic effects of a common monetary instrument depend on the evolving distribution of corporate decision reach, financial exposure, and behavioral responses. This paper integrates a theory of employer-mediated household demand with a conditional framework for macroeconomic stabilization beyond a single interest-rate instrument."
+        }
+      ]
+    },
+    {
+      "slug": "the-national-employment-and-venture-platform",
+      "title": "The National Employment and Venture Platform",
+      "category": "INEQUALITY",
+      "theme": "Inequality",
+      "subtheme": "Employment access and career capital",
+      "desc": "These papers consider an employment platform that goes beyond matching existing job vacancies. They explore latent labor supply, venture formation before incorporation, portable career records and wider capability networks. The proposed institutions raise questions about privacy, voluntary participation, additional employment and the cost of delivery.",
+      "intro": "These papers consider an employment platform that goes beyond matching existing job vacancies. They explore latent labor supply, venture formation before incorporation, portable career records and wider capability networks. The proposed institutions raise questions about privacy, voluntary participation, additional employment and the cost of delivery.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-the-conventional-labor-market",
+          "title": "Beyond the Conventional Labor Market",
+          "subtitle": "The Architecture of a Universal National Employment Platform",
+          "description": "This paper proposes a Universal National Employment Platform (UNEP) as a permanent, publicly supported institution of economic opportunity. Existing labor markets are fragmented across vacancies, intermediaries, professional networks and informal recruitment."
+        },
+        {
+          "order": 2,
+          "slug": "the-discovery-of-latent-labor-markets",
+          "title": "The Discovery of Latent Labor Markets",
+          "subtitle": "Human Capital, Reservation Wages, and Capability Redeployment",
+          "description": "Labor supply is ordinarily observed through employment, unemployment, applications and declared labor-force participation. These measures are indispensable, but they do not reveal the full distribution of capabilities that could be deployed under different economic conditions."
+        },
+        {
+          "order": 3,
+          "slug": "the-pre-firm-organizational-market",
+          "title": "The Pre-Firm Organizational Market",
+          "subtitle": "Open Venture Recruitment and Decentralized Entrepreneurship",
+          "description": "Economic analysis typically begins with a firm that already exists, a manager who possesses hiring authority, or an entrepreneur who can personally mobilize the necessary inputs. Yet there is a prior coordination problem: an individual may perceive a business opportunity without possessing the technical, commercial, operational, financial, or organizational capabilities required to realize it."
+        },
+        {
+          "order": 4,
+          "slug": "the-architecture-of-lifelong-career-capital",
+          "title": "The Architecture of Lifelong Career Capital",
+          "subtitle": "Integrated Career Records, Contribution Ledgers, and Peer Recognition",
+          "description": "Human capital accumulates through education, employment, collaboration, experimentation, and learning by doing. Yet the economic evidence of this accumulation is often dispersed among employers, projects, professional networks, and private digital services."
+        },
+        {
+          "order": 5,
+          "slug": "the-human-capital-infrastructure-state",
+          "title": "The Human Capital Infrastructure State",
+          "subtitle": "Global Capability Networks, Multidirectional Labor Mobility, and Endogenous Development",
+          "description": "International economic integration connects production, capital, technology, and consumers across countries, yet access to employment and entrepreneurial opportunity remains conditioned by national boundaries, occupational classifications, recruitment networks, immigration rules, unfamiliar living conditions, and imperfect recognition of capabilities. The international movement of workers is commonly examined through opportunities for people from lower-income countries to enter higher-income labor markets."
+        }
+      ]
+    },
+    {
+      "slug": "beyond-contractionary-monetary-policy",
+      "title": "Beyond Contractionary Monetary Policy",
+      "category": "MONETARY ARCHITECTURE",
+      "theme": "Monetary Architecture",
+      "subtheme": "Supply-expanding disinflation",
+      "desc": "The sequence compares demand restraint with policies aimed at expanding productive capacity. It investigates the investment costs of tightening, the timing and additionality of supply expansion, and the coordination of employment, demand and capacity. The proposed alternative is conditional on financing, implementation and the lag before new supply arrives.",
+      "intro": "The sequence compares demand restraint with policies aimed at expanding productive capacity. It investigates the investment costs of tightening, the timing and additionality of supply expansion, and the coordination of employment, demand and capacity. The proposed alternative is conditional on financing, implementation and the lag before new supply arrives.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "price-stability-without-economic-contraction",
+          "title": "Price Stability without Economic Contraction",
+          "subtitle": "A Capacity-Adjusted Framework for Disinflation, Investment, and Employment",
+          "description": "The standard policy response to inflation restrains aggregate demand until spending is consistent with productive capacity. Yet part of the productive capacity available in future is itself endogenous to current financing, investment, and employment decisions."
+        },
+        {
+          "order": 2,
+          "slug": "the-investment-paradox-of-monetary-tightening",
+          "title": "The Investment Paradox of Monetary Tightening",
+          "subtitle": "Intertemporal Supply Erosion and the Limits of Demand-Based Disinflation",
+          "description": "Monetary tightening can lower current inflation through reduced expenditure while simultaneously weakening the productive capacity available to accommodate demand in future periods. This paper distinguishes the short-run investment-expenditure effect from the delayed loss of commissioned productive capacity."
+        },
+        {
+          "order": 3,
+          "slug": "productive-investment-as-an-anti-inflationary-instrument",
+          "title": "Productive Investment as an Anti-Inflationary Instrument",
+          "subtitle": "Project Selection, Capacity Additionality, and the Timing of Price Stabilization",
+          "description": "This paper examines the conditions under which a marginal productive investment can reduce inflation relative to a no-intervention path while increasing realized output. It separates the expenditure and installation phase from the commissioning and operation of additional market-accessible capacity."
+        },
+        {
+          "order": 4,
+          "slug": "the-coordinated-expansion-of-supply-and-demand",
+          "title": "The Coordinated Expansion of Supply and Demand",
+          "subtitle": "Employment, Income Formation, and Price-Stable Productive Growth",
+          "description": "This paper develops the conditions under which productive investment, employment, labor income and consumption can expand together while maintaining a stable price path. A local equilibrium condition distinguishes aggregate from sectoral balance."
+        },
+        {
+          "order": 5,
+          "slug": "a-new-architecture-for-non-contractionary-disinflation",
+          "title": "A New Architecture for Non-Contractionary Disinflation",
+          "subtitle": "Monetary Stabilization, Productive Capacity, and the Design of Policy Institutions",
+          "description": "This paper proposes an institutional architecture for disinflation that retains an independent nominal anchor while explicitly protecting and expanding usable productive capacity where doing so is technically and fiscally justified. It separates monetary stabilization, fiscally accountable capacity support, the coordination of optional expenditure, and independent service verification."
+        }
+      ]
+    },
+    {
+      "slug": "the-upper-bound-of-monetary-policy",
+      "title": "The Upper Bound of Monetary Policy",
+      "category": "MONETARY ARCHITECTURE",
+      "theme": "Monetary Architecture",
+      "subtheme": "Interest-rate ceilings and capital formation",
+      "desc": "These papers examine possible upper bounds on interest rates, rate predictability and the investment horizon. They ask how other policy instruments might stabilize prices when interest-rate changes threaten productive capacity. The sequence proposes conditional bounds and institutional alternatives, not an empirically universal ceiling.",
+      "intro": "These papers examine possible upper bounds on interest rates, rate predictability and the investment horizon. They ask how other policy instruments might stabilize prices when interest-rate changes threaten productive capacity. The sequence proposes conditional bounds and institutional alternatives, not an empirically universal ceiling.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-productive-upper-bound-of-interest-rates",
+          "title": "The Productive Upper Bound of Interest Rates",
+          "subtitle": "Financing Thresholds, Capital Formation, and the Limits of Monetary Tightening",
+          "description": "This paper defines the productive upper bound of interest rates as the maximum real policy stance compatible with specified floors for economically useful, service-weighted productive opportunities. It distinguishes the boundary from a universal nominal ceiling, a neutral rate, a nominal stabilization recommendation, and a legal operating constraint."
+        },
+        {
+          "order": 2,
+          "slug": "monetary-policy-within-a-bounded-interest-rate-regime",
+          "title": "Monetary Policy within a Bounded Interest Rate Regime",
+          "subtitle": "Policy Headroom, Reversible Rate Decisions, and Productive Feasibility",
+          "description": "This paper develops an operating regime in which a predetermined public maximum limits ordinary monetary tightening while rate increases, holds and reductions remain available inside the band. A separately assessed productive upper bound protects normalized aggregate and essential-cohort viable-service opportunities; the effective operating ceiling is the lesser of the public maximum and the productive boundary."
+        },
+        {
+          "order": 3,
+          "slug": "interest-rate-predictability-and-long-term-capital-formation",
+          "title": "Interest Rate Predictability and Long-Term Capital Formation",
+          "subtitle": "Rate Envelopes, Financing Horizons, and the Timing of Productive Investment",
+          "description": "This paper studies the predictability of future interest rates as a determinant of long-term productive investment. A public upper boundary is distinguished from a point forecast, a private lending-rate cap and a guarantee of investment returns."
+        },
+        {
+          "order": 4,
+          "slug": "beyond-the-ceiling-alternative-instruments-of-monetary-stabilization",
+          "title": "Beyond the Ceiling: Alternative Instruments of Monetary Stabilization",
+          "subtitle": "Policy Assignment, Productive Capacity, and the Feasible Stabilization Frontier",
+          "description": "A productive ceiling on ordinary monetary tightening does not remove the price-stability objective. This paper studies the remaining stabilization problem through an instrument portfolio comprising bounded benchmark adjustments, fiscal demand absorption, targeted credit restraint, productive support and temporary physical-inventory releases."
+        },
+        {
+          "order": 5,
+          "slug": "monetary-stability-without-productive-destruction",
+          "title": "Monetary Stability without Productive Destruction",
+          "subtitle": "An Integrated Architecture for Sustainable Price Stability, Capital Formation, and Employment",
+          "description": "This concluding paper develops a monetary-policy architecture that distinguishes price stabilization from avoidable destruction of economically useful productive capability. It integrates an announced ordinary interest-rate maximum, a state-dependent protective guard, a conditional financing-predictability channel, targeted demand and credit restraint, productive support, and temporary physical availability."
+        }
+      ]
+    },
+    {
+      "slug": "beyond-shifting-curves",
+      "title": "Beyond Shifting Curves",
+      "category": "INNOVATION",
+      "theme": "Innovation",
+      "subtheme": "Elasticity engineering and market design",
+      "desc": "Instead of treating the shape of supply and demand curves as fixed, this sequence studies structural changes to productive flexibility, substitution opportunities and consumer choice. It connects both sides of the market to resilience and price stability. Consider how the proposed mechanisms differ by sector and whether the additional options are genuinely usable.",
+      "intro": "Instead of treating the shape of supply and demand curves as fixed, this sequence studies structural changes to productive flexibility, substitution opportunities and consumer choice. It connects both sides of the market to resilience and price stability. Consider how the proposed mechanisms differ by sector and whether the additional options are genuinely usable.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-architecture-of-market-elasticity",
+          "title": "The Architecture of Market Elasticity",
+          "subtitle": "Beyond Exogenous Supply and Demand Curves",
+          "description": "Market elasticities are usually introduced as parameters that summarize the responsiveness of purchases and production to changes in prices. This paper treats those parameters as outcomes of an underlying economic architecture."
+        },
+        {
+          "order": 2,
+          "slug": "engineering-the-supply-curve",
+          "title": "Engineering the Supply Curve",
+          "subtitle": "Productive Capacity, Industrial Flexibility, and Non-Inflationary Growth",
+          "description": "Demand growth need not translate predominantly into inflation when an economy possesses the capacity and institutional flexibility to accommodate it. This paper develops a theory of supply-curve engineering: the deliberate creation of productive options that alter the marginal cost, responsiveness, and feasible range of production before a disturbance occurs."
+        },
+        {
+          "order": 3,
+          "slug": "engineering-the-demand-curve",
+          "title": "Engineering the Demand Curve",
+          "subtitle": "Essential Consumption, Consumer Choice, and the Economics of Substitution",
+          "description": "A steep demand curve can represent a valuable commitment to meeting an essential need, but it can also reflect an absence of feasible alternatives. This paper develops a theory of demand-curve engineering in which consumer responsiveness is treated as a changeable feature of markets rather than a fixed attribute of preferences."
+        },
+        {
+          "order": 4,
+          "slug": "the-dual-architecture-of-market-elasticity",
+          "title": "The Dual Architecture of Market Elasticity",
+          "subtitle": "Coordinating Supply and Demand for Price Stability and Real Growth",
+          "description": "Price stability depends not only on the magnitudes of economic disturbances but also on the market's capacity to absorb them. This paper develops a dual architecture of elasticity: the coordinated design of supply responsiveness and consumer responsiveness to price changes."
+        },
+        {
+          "order": 5,
+          "slug": "the-elasticity-oriented-economy",
+          "title": "The Elasticity-Oriented Economy",
+          "subtitle": "A Framework for Structural Stabilization, Resilient Growth, and Market Design",
+          "description": "Economic stabilization usually treats the responsiveness of supply and demand as given. This paper proposes an elasticity-oriented economy in which governments and private institutions can endogenously transform the capabilities that shape those responses."
+        }
+      ]
+    },
+    {
+      "slug": "beyond-zero",
+      "title": "Beyond Zero",
+      "category": "MONETARY ARCHITECTURE",
+      "theme": "Monetary Architecture",
+      "subtheme": "Sectoral negative interest rates",
+      "desc": "These papers explore sector-specific financing incentives, including conditional negative rates, as a means of expanding capacity. They discuss investment timing, performance verification and central-bank governance. Read alongside the risks of subsidy leakage, delayed supply, financial losses and conflicts with conventional stabilization objectives.",
+      "intro": "These papers explore sector-specific financing incentives, including conditional negative rates, as a means of expanding capacity. They discuss investment timing, performance verification and central-bank governance. Read alongside the risks of subsidy leakage, delayed supply, financial losses and conflicts with conventional stabilization objectives.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-the-cost-of-capital",
+          "title": "Beyond the Cost of Capital",
+          "subtitle": "From Financing Costs to Conditional Rewards for Productive Investment",
+          "description": "Modern monetary policy largely treats interest as a price of intertemporal exchange: lowering the cost of finance encourages expenditure and raising it discourages expenditure. This paper asks whether public monetary institutions can instead make part of the interest payment a conditional reward for the creation of productive capacity."
+        },
+        {
+          "order": 2,
+          "slug": "the-architecture-of-sectoral-interest-rates",
+          "title": "The Architecture of Sectoral Interest Rates",
+          "subtitle": "Designing a System of Positive and Negative Financing Incentives",
+          "description": "A single policy rate is a price of aggregate monetary accommodation; it need not be the final financing price of every productive activity. This paper develops a layered monetary architecture in which a common policy-rate anchor coexists with differentiated, conditional awards for newly delivered productive capacity."
+        },
+        {
+          "order": 3,
+          "slug": "fighting-inflation-through-investment",
+          "title": "Fighting Inflation through Investment",
+          "subtitle": "The Timing and Conditions of Supply-Expanding Stabilization",
+          "description": "The conventional response to excessive inflation reduces demand relative to the economy's available production. Yet monetary restraint can also reduce the financing and expected profitability of projects that would enlarge future supply."
+        },
+        {
+          "order": 4,
+          "slug": "performance-indexed-negative-interest-rates",
+          "title": "Performance-Indexed Negative Interest Rates",
+          "subtitle": "Incentive-Compatible Finance for Verified Productive Expansion",
+          "description": "A negative interest rate can function as a reward for the production of socially valuable services rather than as an unconditional price of borrowing. This paper develops an institutional and analytical framework for performance-indexed negative effective interest rates."
+        },
+        {
+          "order": 5,
+          "slug": "the-productive-central-bank",
+          "title": "The Productive Central Bank",
+          "subtitle": "Monetary Independence and the Institutional Architecture of Supply Expansion",
+          "description": "A monetary authority committed to price stability must take account of the productive capacity against which nominal expenditure is directed. Yet the instruments that restrain excessive demand can also discourage investments that would expand the future supply of scarce goods and services."
+        }
+      ]
+    },
+    {
+      "slug": "high-frequency-monetary-policy",
+      "title": "High-Frequency Monetary Policy",
+      "category": "MONETARY ARCHITECTURE",
+      "theme": "Monetary Architecture",
+      "subtheme": "Policy timing and transmission lags",
+      "desc": "The sequence investigates financial repricing, corporate decisions, household income and consumption as distinct stages of transmission. It asks whether frequent review and state-contingent adjustment could reduce avoidable damage to productive capacity. Frequent review is not equivalent to frequent rate changes; the papers distinguish timing, information and governance.",
+      "intro": "The sequence investigates financial repricing, corporate decisions, household income and consumption as distinct stages of transmission. It asks whether frequent review and state-contingent adjustment could reduce avoidable damage to productive capacity. Frequent review is not equivalent to frequent rate changes; the papers distinguish timing, information and governance.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-timing-of-monetary-intervention",
+          "title": "The Timing of Monetary Intervention",
+          "subtitle": "Decision Frequency, Adaptive Intervention, and the Economics of Policy Timing",
+          "description": "This paper proposes a temporal architecture of monetary policy in which the opportunity to reconsider the policy rate is treated as a distinct instrument of institutional design. Standard discussions emphasize the rate level, its expected future path, and the magnitude of each adjustment."
+        },
+        {
+          "order": 2,
+          "slug": "the-anatomy-of-monetary-transmission-lags",
+          "title": "The Anatomy of Monetary Transmission Lags",
+          "subtitle": "Financial Repricing, Corporate Decisions, and the Income–Consumption Channel",
+          "description": "Monetary policy is often said to operate with long and variable lags, yet the expression can obscure the mechanisms that generate those lags. This paper develops a stage-specific account of the transmission of monetary policy from expected interest-rate paths and financial prices to the conditions of credit contracts, firms' investment and labor decisions, household income, expenditure, and ultimately inflation."
+        },
+        {
+          "order": 3,
+          "slug": "the-asymmetric-dynamics-of-monetary-tightening-and-easing",
+          "title": "The Asymmetric Dynamics of Monetary Tightening and Easing",
+          "subtitle": "Liquidity Thresholds, Irreversible Decisions, and the Preservation of Productive Capacity",
+          "description": "An interest-rate increase and an equal subsequent reduction are not inverse operations on the economy. They may approximately reverse certain market-price movements, but the state on which the second decision acts can differ materially from the state on which the first decision acted."
+        },
+        {
+          "order": 4,
+          "slug": "the-architecture-of-adaptive-monetary-policy",
+          "title": "The Architecture of Adaptive Monetary Policy",
+          "subtitle": "High-Frequency Review, State-Contingent Decisions, and the Governance of Monetary Adjustment",
+          "description": "The calendar of monetary policy is itself a policy instrument. A central bank that can reassess a restrictive stance before the next ordinary meeting need not equate faster information processing with more frequent changes in the administered interest rate."
+        },
+        {
+          "order": 5,
+          "slug": "the-economics-of-preservation-oriented-monetary-policy",
+          "title": "The Economics of Preservation-Oriented Monetary Policy",
+          "subtitle": "Adaptive Interest-Rate Policy, Employment, Household Demand, and the Preservation of Productive Capacity",
+          "description": "A monetary authority does not stabilize an economy by controlling only the current deviation of aggregate demand from an estimate of potential output. Its decisions can also influence the conditions under which future production, employment, and household incomes are sustained."
+        }
+      ]
+    },
+    {
+      "slug": "the-endogenous-limits-of-inflation",
+      "title": "The Endogenous Limits of Inflation",
+      "category": "FISCAL & FINANCIAL STABILITY",
+      "theme": "Fiscal & Financial Stability",
+      "subtheme": "Competition, substitution and affordability",
+      "desc": "These papers examine retailers, innovation, alternative products and switching costs as endogenous influences on affordability. They distinguish functional living costs from nominal prices and consider the conditions under which competition and capacity adaptation may moderate inflation. Such mechanisms need not guarantee aggregate monetary stability.",
+      "intro": "These papers examine retailers, innovation, alternative products and switching costs as endogenous influences on affordability. They distinguish functional living costs from nominal prices and consider the conditions under which competition and capacity adaptation may moderate inflation. Such mechanisms need not guarantee aggregate monetary stability.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-the-inflationary-future",
+          "title": "Beyond the Inflationary Future",
+          "subtitle": "Rethinking Long-Run Price Dynamics and the Cost of Living",
+          "description": "The common practice of projecting future household expenditure by compounding a general inflation rate treats the composition of consumption and the structure of the market as approximately invariant. Yet a household living several decades from now will face a different menu of goods, production techniques, retail channels, and contractual arrangements."
+        },
+        {
+          "order": 2,
+          "slug": "retailers-as-price-stabilizing-institutions",
+          "title": "Retailers as Price-Stabilizing Institutions",
+          "subtitle": "Market Competition, Distribution Systems, and the Architecture of Affordability",
+          "description": "Retailers are conventionally treated as channels through which producer prices and consumer demand are reconciled. This paper develops a more explicit institutional interpretation: the retailer can restructure the technology, organization and contestability of the supply chain so that the price of a specified consumption function grows more slowly than would be expected from incumbent price paths."
+        },
+        {
+          "order": 3,
+          "slug": "innovation-as-an-endogenous-counterforce-to-inflation",
+          "title": "Innovation as an Endogenous Counterforce to Inflation",
+          "subtitle": "Productivity, Product Creation, and the Transformation of Living Costs",
+          "description": "Long-horizon projections of household expenses often apply a common nominal growth rate to today's purchases. Such a procedure is useful as a stress scenario but is not a theory of the future supply of goods."
+        },
+        {
+          "order": 4,
+          "slug": "the-endogenous-evolution-of-consumer-substitution",
+          "title": "The Endogenous Evolution of Consumer Substitution",
+          "subtitle": "Affordable Alternatives, Switching Costs, and the Resilience of Living Costs",
+          "description": "Inflation measures the evolution of monetary prices, but a household's future expenditure need not be tied to the products it purchases today. Suppliers repeatedly introduce different articles, formats and services capable of satisfying comparable consumption objectives."
+        },
+        {
+          "order": 5,
+          "slug": "the-architecture-of-endogenous-price-stability",
+          "title": "The Architecture of Endogenous Price Stability",
+          "subtitle": "Market Adaptation, Functional Affordability, and Monetary Policy",
+          "description": "The future price of a particular article and the future expense of maintaining a standard of living are economically distinct objects. A market exposed to continuing nominal price pressure can generate a sequence of less expensive ways to satisfy a consumer's existing needs through independent price competition, lower distribution costs, productive innovation, and the recurrent introduction of substitutes."
+        }
+      ]
+    },
+    {
+      "slug": "the-psychological-limits-of-inflation",
+      "title": "The Psychological Limits of Inflation",
+      "category": "POLITICAL ECONOMY",
+      "theme": "Political Economy",
+      "subtheme": "Consumer price resistance and reference prices",
+      "desc": "The sequence examines acceptable-price thresholds, reference prices, persistent everyday prices and producer adaptation. It explores how consumers may resist price increases and how firms may respond with innovation rather than higher prices. The proposed discipline is conditional, not a permanent nominal price ceiling or a replacement for monetary stability.",
+      "intro": "The sequence examines acceptable-price thresholds, reference prices, persistent everyday prices and producer adaptation. It explores how consumers may resist price increases and how firms may respond with innovation rather than higher prices. The proposed discipline is conditional, not a permanent nominal price ceiling or a replacement for monetary stability.",
+      "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-psychology-of-acceptable-prices",
+          "title": "The Psychology of Acceptable Prices",
+          "subtitle": "Reference Prices, Consumer Resistance, and the Boundaries of Willingness to Pay",
+          "description": "Why does a familiar purchase sometimes feel prohibitively expensive before it becomes financially unaffordable? This paper develops a behavioral theory in which recurring transactions form an internal price reference and a tolerance range."
+        },
+        {
+          "order": 2,
+          "slug": "the-endogenous-discipline-of-pricing",
+          "title": "The Endogenous Discipline of Pricing",
+          "subtitle": "Consumer Resistance, Corporate Pricing Strategies, and the Limits of Profit Maximization",
+          "description": "A firm may have the legal freedom to choose a price yet lack an economic incentive to raise it beyond the range consumers consider reasonable. This paper develops a theory of price discipline from the interaction of profit maximization, reference-dependent demand, consumer switching, and the evolution of customary transaction prices."
+        },
+        {
+          "order": 3,
+          "slug": "the-persistence-of-everyday-prices",
+          "title": "The Persistence of Everyday Prices",
+          "subtitle": "Long-Run Price Adjustment, Consumer Memory, and the Measurement of Familiar Living Costs",
+          "description": "Why do some familiar goods and services remain recognizable in nominal price across years in which wages, rents, technology, and the stock of money change substantially? This paper develops a theory of long-run everyday-price persistence that distinguishes the consumer's remembered transaction standard from the firm's evolving cost base."
+        },
+        {
+          "order": 4,
+          "slug": "innovation-under-price-resistance",
+          "title": "Innovation under Price Resistance",
+          "subtitle": "Consumer-Demand Discipline, Productive Adaptation, and the Economics of Affordable Progress",
+          "description": "When consumers are unwilling to accept large increases in the prices of familiar goods and services, firms cannot always restore margins by raising posted prices. Does the resulting pressure induce productive innovation, or does it destroy the financial capacity needed for investment?"
+        },
+        {
+          "order": 5,
+          "slug": "inflation-anchored-from-below",
+          "title": "Inflation Anchored from Below",
+          "subtitle": "Endogenous Consumer Discipline, Productive Adaptation, and the Architecture of Monetary Stability",
+          "description": "Inflation is conventionally analyzed through monetary conditions, expectations, production costs, aggregate demand, and the adjustment of firms' prices. This paper examines an additional mechanism: familiar transaction prices can become decentralized constraints on sellers' preferred adjustments when consumers become more price sensitive beyond a remembered threshold."
         }
       ]
     }
