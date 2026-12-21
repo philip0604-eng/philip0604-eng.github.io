@@ -784,7 +784,44 @@ body.sky-home .hero .hero-feature.sig-card .sig-link{margin:0}
 body.sky-home .hero .hero-feature.sig-card .sig-title{font-size:clamp(24px,3.3vw,51px);font-size:min(59px,12cqw);line-height:1.08;}
 .sig-card .sig-title span{white-space:nowrap;}
 </style>
-<style id="finance-topic-links-r56">#featured a.finance-topic-card{text-decoration:none;color:inherit}#featured a.finance-topic-card:focus-visible{outline:2px solid #2b584b;outline-offset:4px}#featured .finance-topic-arrow{width:33px;height:33px;border-radius:50%;border:1px solid #dbe4dc;color:#34594b;background:#f8fbf8;flex-shrink:0;display:flex;align-items:center;justify-content:center}#featured a.finance-topic-card:hover .finance-topic-arrow,#featured a.finance-topic-card:focus-visible .finance-topic-arrow{background:#e5ede6}</style></head><body class="sky-home"><header class="site-header" id="site-header">
+<style id="finance-topic-links-r56">#featured a.finance-topic-card{text-decoration:none;color:inherit}#featured a.finance-topic-card:focus-visible{outline:2px solid #2b584b;outline-offset:4px}#featured .finance-topic-arrow{width:33px;height:33px;border-radius:50%;border:1px solid #dbe4dc;color:#34594b;background:#f8fbf8;flex-shrink:0;display:flex;align-items:center;justify-content:center}#featured a.finance-topic-card:hover .finance-topic-arrow,#featured a.finance-topic-card:focus-visible .finance-topic-arrow{background:#e5ede6}
+/* r57 — Finance topic cards: same blue hover treatment as the approved demo. */
+#featured {
+  --topic-hover-blue: #244BA4;
+  --topic-hover-white: #FFFFFF;
+}
+#featured a.finance-topic-card {
+  transition: background-color .22s ease, color .22s ease, transform .22s ease,
+              border-color .22s ease, box-shadow .22s ease;
+}
+#featured a.finance-topic-card :is(.focus-number,.focus-number small,.focus-category,.focus-kicker,h3,.focus-description,.focus-bottom,.finance-topic-arrow) {
+  transition: color .22s ease, background-color .22s ease, border-color .22s ease;
+}
+#featured a.finance-topic-card:is(:hover,:focus-visible) {
+  background-color: var(--topic-hover-blue) !important;
+  border-color: var(--topic-hover-blue) !important;
+  color: var(--topic-hover-white) !important;
+  box-shadow: 0 16px 38px rgba(36,75,164,.18) !important;
+}
+#featured a.finance-topic-card:is(:hover,:focus-visible) :is(.focus-number,.focus-number small,.focus-category,.focus-kicker,h3,.focus-description,.focus-bottom,.focus-bottom span,.finance-topic-arrow) {
+  color: var(--topic-hover-white) !important;
+}
+#featured a.finance-topic-card:is(:hover,:focus-visible) .focus-bottom {
+  border-top-color: rgba(255,255,255,.38) !important;
+}
+#featured a.finance-topic-card:is(:hover,:focus-visible) .finance-topic-arrow {
+  background-color: rgba(255,255,255,.12) !important;
+  border-color: rgba(255,255,255,.68) !important;
+}
+#featured a.finance-topic-card:focus-visible {
+  outline-color: var(--topic-hover-blue);
+}
+@media (prefers-reduced-motion: reduce) {
+  #featured a.finance-topic-card, #featured a.finance-topic-card * {
+    transition: none !important;
+  }
+}
+</style></head><body class="sky-home"><header class="site-header" id="site-header">
 <div class="header-inner wrap">
 <a aria-label="Donghyun Lee home" class="brand" href="index.html"><span class="brand-mark">D<span class="brand-mark-sep">/</span>L<span class="brand-mark-dot">.</span></span><span class="brand-text"><strong>DONGHYUN LEE</strong><small>INDEPENDENT RESEARCH</small></span></a>
 <button aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation" class="menu-toggle" id="menu-toggle" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="22"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
