@@ -184,23 +184,9 @@
   ],
   "homepage_collective_choice_caption": "Democracy & Collective Choice · 2 selected papers",
   "focus_selection_count": 12,
-  "focus_selection_slugs": [
-    "monetary-design-and-inflation",
-    "beyond-interest-rates",
-    "liquidity-segmentation-and-welfare-resilience",
-    "precision-monetary-policy",
-    "global-sovereign-debt-resets-and-fiscal-resilience",
-    "productivity-linked-purpose-bound-money-and-sovereign-debt-sustainability",
-    "countercyclical-credit-creation",
-    "a-new-architecture-for-financial-stability",
-    "microfoundations-of-systemic-market-restoration",
-    "unity-in-diversity",
-    "the-global-credit-archive",
-    "the-unification-of-public-finance"
-  ],
-  "focus_selection_policy": "author-selected Finance spotlight; twelve identically styled cards; may be changed later",
-  "focus_title": "Finance",
-  "focus_description": "Selected research on monetary architecture, credit creation, sovereign debt, and financial resilience.",
+  "focus_selection_policy": "Twelve topical research selectors. Series and papers may overlap across themes; each theme counts unique papers; editorial selection from the 400-paper archive.",
+  "focus_title": "The Architecture of Finance",
+  "focus_description": "Twelve research themes exploring money, capital, financial institutions, and economic stability.",
   "six_connected_fields": {
     "Monetary Architecture": 90,
     "Global Development": 50,
@@ -724,5 +710,111 @@
     "beyond-conventional-economics": 50,
     "policy-without-precedent": 50,
     "the-art-of-economic-design": 50
-  }
+  },
+  "previous_focus_selection_slugs": [
+    "monetary-design-and-inflation",
+    "beyond-interest-rates",
+    "liquidity-segmentation-and-welfare-resilience",
+    "precision-monetary-policy",
+    "global-sovereign-debt-resets-and-fiscal-resilience",
+    "productivity-linked-purpose-bound-money-and-sovereign-debt-sustainability",
+    "countercyclical-credit-creation",
+    "a-new-architecture-for-financial-stability",
+    "microfoundations-of-systemic-market-restoration",
+    "unity-in-diversity",
+    "the-global-credit-archive",
+    "the-unification-of-public-finance"
+  ],
+  "focus_selection_slugs": [
+    "monetary-architecture",
+    "interest-rate-policy",
+    "inflation-price-stability",
+    "credit-money-creation",
+    "sovereign-debt",
+    "sovereign-wealth",
+    "central-banking",
+    "global-monetary-systems",
+    "financial-stability",
+    "investment-capital",
+    "guarantees-risk-sharing",
+    "ai-finance"
+  ],
+  "focus_selection_kind": "finance_topics",
+  "finance_explorer_release": "2026-12-21-finance-explorer-r56",
+  "finance_explorer_unique_series": 32,
+  "finance_explorer_unique_papers": 200,
+  "finance_topics": [
+    {
+      "slug": "monetary-architecture",
+      "title": "Monetary Architecture",
+      "series": 3,
+      "papers": 23
+    },
+    {
+      "slug": "interest-rate-policy",
+      "title": "Interest Rate Policy",
+      "series": 7,
+      "papers": 37
+    },
+    {
+      "slug": "inflation-price-stability",
+      "title": "Inflation & Price Stability",
+      "series": 6,
+      "papers": 36
+    },
+    {
+      "slug": "credit-money-creation",
+      "title": "Credit & Money Creation",
+      "series": 4,
+      "papers": 25
+    },
+    {
+      "slug": "sovereign-debt",
+      "title": "Sovereign Debt",
+      "series": 3,
+      "papers": 19
+    },
+    {
+      "slug": "sovereign-wealth",
+      "title": "Sovereign Wealth & Public Capital",
+      "series": 5,
+      "papers": 29
+    },
+    {
+      "slug": "central-banking",
+      "title": "Central Banking",
+      "series": 5,
+      "papers": 29
+    },
+    {
+      "slug": "global-monetary-systems",
+      "title": "Global Monetary Systems",
+      "series": 4,
+      "papers": 26
+    },
+    {
+      "slug": "financial-stability",
+      "title": "Financial Stability & Crisis Prevention",
+      "series": 5,
+      "papers": 32
+    },
+    {
+      "slug": "investment-capital",
+      "title": "Investment & Capital Formation",
+      "series": 6,
+      "papers": 34
+    },
+    {
+      "slug": "guarantees-risk-sharing",
+      "title": "Financial Guarantees & Risk Sharing",
+      "series": 3,
+      "papers": 19
+    },
+    {
+      "slug": "ai-finance",
+      "title": "Finance in the AI Economy",
+      "series": 3,
+      "papers": 20
+    }
+  ]
 }
