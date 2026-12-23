@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-24-400-papers-r61",
+  "release": "2026-12-24-400-papers-r62",
   "total_papers": 400,
   "previous_papers": 350,
   "new_papers": 50,
@@ -63,7 +63,7 @@
     "innovation-guarantees": 31,
     "collective-choice": 7
   },
-  "note": "Restored original r59 Research Register colors after r60; all 400 manuscripts, search functionality and latest signature PDF unchanged.",
+  "note": "Mobile-only alternating card background contrast in From the archive and Read with questions; desktop and all other archive content unchanged from r61.",
   "new_pdf_sha256": {
     "beyond-the-economy-of-ideas": "2af5d3b008a9cde33e9e4b7152a60bc347e93a9aa6f63de1bfe9923f2d0aef15",
     "the-architecture-of-accumulation": "0027f80641d3697b6b149809f92f2ec1bbf2b0ea9279096cf2593f73e0fd9b6f",
@@ -1096,7 +1096,11 @@
     "research_series": 62,
     "detail_page": "research-pathways/index.html",
     "unique_connected_papers": 400,
-    "preview_links": 753
+    "preview_links": 753,
+    "mobile_row_background": {
+      "max_width_px": 600,
+      "even_card_background": "#DADDE0"
+    }
   },
   "signature_manuscript": {
     "slug": "reframing-global-fiscal-architecture",

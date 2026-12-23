@@ -1,0 +1,7 @@
+/* r62: Mobile-only alternating card contrast in the homepage Research Register. */
+@media (max-width: 600px) {
+  .rr-scope .rr-home #from-the-archive .thread-card:nth-child(even),
+  .rr-scope .rr-home #ai-reading-guide .note-card:nth-child(even) {
+    background-color: #DADDE0;
+  }
+}
