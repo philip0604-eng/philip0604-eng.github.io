@@ -1,0 +1,65 @@
+/* r60: reproduce the approved two background demos without changing card styles.
+   From the archive: red inner register panel. Read with questions: yellow section.
+   Selected reading pathways and reading-guide details use their matching palette. */
+:is(#from-the-archive,#archive) .pathways, #detail .detail .pathways {
+  --green:#C40000;
+  --surface-ink:#FFFFFF;
+  --surface-rule:rgba(255,255,255,.62);
+  background:#C40000;
+  border-color:var(--surface-rule);
+  border-left-color:var(--surface-rule);
+}
+:is(#ai-reading-guide,#guide), #detail .detail.green {
+  --green:#FFCB05;
+  --surface-ink:#192C29;
+  --surface-rule:rgba(29,33,24,.40);
+  background:#FFCB05;
+}
+:is(#from-the-archive,#archive) .pathways>.eyebrow,
+:is(#from-the-archive,#archive) .pathways>.path-title,
+:is(#from-the-archive,#archive) .pathways>.intro,
+:is(#from-the-archive,#archive) .pathways>.path-title>.dot,
+#detail .detail .pathways>.eyebrow,
+#detail .detail .pathways>.path-title,
+#detail .detail .pathways>.intro,
+#detail .detail .pathways>.path-title>.dot {
+  color:#FFFFFF;
+}
+:is(#ai-reading-guide,#guide)>.wrap>.section-heading :is(h1,h2,.eyebrow,p,.total,.total strong),
+:is(#ai-reading-guide,#guide)>.wrap>.section-heading :is(h1,h2)>.dot,
+#detail .detail.green>.wrap>.detail-heading :is(h1,.eyebrow,.subtitle,.intro),
+#detail .detail.green>.wrap>.detail-heading h1>.dot,
+#detail .detail.green>.wrap>.crumb,
+#detail .detail.green>.wrap>.crumb a,
+#detail .detail.green>.wrap>.subheader :is(h2,span),
+#detail .detail.green>.wrap>.subheader h2>.dot {
+  color:#192C29;
+}
+:is(#from-the-archive,#archive) .pathways :is(.resultbar,.resultbar strong),
+:is(#ai-reading-guide,#guide) :is(.resultbar,.resultbar strong) {
+  color:var(--surface-ink);
+}
+:is(#from-the-archive,#archive) .pathways .pagination button,
+:is(#ai-reading-guide,#guide) .pagination button {
+  border-color:var(--surface-rule);
+  color:var(--surface-ink);
+}
+:is(#from-the-archive,#archive) .pathways .pagination button.active,
+:is(#ai-reading-guide,#guide) .pagination button.active,
+:is(#from-the-archive,#archive) .pathways .pagination button:hover:not(:disabled):not(.active),
+:is(#ai-reading-guide,#guide) .pagination button:hover:not(:disabled):not(.active) {
+  background:#fffefa;
+  color:#192c29;
+  border-color:#fffefa;
+}
+:is(#from-the-archive,#archive) .pathways .pagination .ellipsis,
+:is(#ai-reading-guide,#guide) .pagination .ellipsis {
+  color:var(--surface-ink);
+}
+:is(#from-the-archive,#archive) .pathways .grid,
+:is(#ai-reading-guide,#guide) .grid {
+  border-top-color:var(--surface-rule);
+}
+#detail .detail.green>.wrap>.paper-list {border-top-color:var(--surface-rule)}
+#detail .detail.green>.wrap>.paper-list .paper-row {border-bottom-color:var(--surface-rule)}
+#detail .detail.green>.wrap>.paper-list .paper-row :is(h3,p,.num,.rowlink) {color:#192C29}
