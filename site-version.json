@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-24-400-papers-r63",
+  "release": "2026-12-24-400-papers-r64",
   "total_papers": 400,
   "previous_papers": 350,
   "new_papers": 50,
@@ -63,7 +63,7 @@
     "innovation-guarantees": 31,
     "collective-choice": 7
   },
-  "note": "Approved red-white alternate homepage cards on all viewport widths in From the archive and Read with questions; all other archive content and functionality unchanged from r62.",
+  "note": "Finance topic cards now highlight in #FFCC00 with #111111 text and arrows; previous red/white homepage cards and other archive content unchanged.",
   "new_pdf_sha256": {
     "beyond-the-economy-of-ideas": "2af5d3b008a9cde33e9e4b7152a60bc347e93a9aa6f63de1bfe9923f2d0aef15",
     "the-architecture-of-accumulation": "0027f80641d3697b6b149809f92f2ec1bbf2b0ea9279096cf2593f73e0fd9b6f",
@@ -1062,7 +1062,12 @@
   },
   "homepage_interactions": {
     "contact": "Native dialog with copy, mail app and Gmail; about anchor fallback",
-    "finance_touch_highlight": "500 ms touch feedback before navigation (r58 retained)"
+    "finance_touch_highlight": "500 ms touch feedback before navigation (r58 retained)",
+    "finance_selection_palette": {
+      "background": "#FFCC00",
+      "text_and_arrow": "#111111",
+      "mobile_touch_delay_ms": 500
+    }
   },
   "homepage_signature_research": {
     "label": "SIGNATURE RESEARCH",
