@@ -1,0 +1,13 @@
+/* r63 — approved red and white alternating homepage cards, all viewport widths. */
+.rr-scope .rr-home :is(#from-the-archive .thread-card:nth-child(even), #ai-reading-guide .note-card:nth-child(even)) {
+    background-color: #C6000B;
+    color: #FFFFFF;
+    border-color: #C6000B;
+  }
+  .rr-scope .rr-home :is(#from-the-archive .thread-card:nth-child(even), #ai-reading-guide .note-card:nth-child(even)) * {
+    color: #FFFFFF !important;
+    border-color: rgba(255,255,255,.46);
+  }
+  .rr-scope .rr-home :is(#from-the-archive .thread-card:nth-child(even), #ai-reading-guide .note-card:nth-child(even)) a:focus-visible {
+    outline-color: #FFFFFF;
+  }

@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-24-400-papers-r62",
+  "release": "2026-12-24-400-papers-r63",
   "total_papers": 400,
   "previous_papers": 350,
   "new_papers": 50,
@@ -63,7 +63,7 @@
     "innovation-guarantees": 31,
     "collective-choice": 7
   },
-  "note": "Mobile-only alternating card background contrast in From the archive and Read with questions; desktop and all other archive content unchanged from r61.",
+  "note": "Approved red-white alternate homepage cards on all viewport widths in From the archive and Read with questions; all other archive content and functionality unchanged from r62.",
   "new_pdf_sha256": {
     "beyond-the-economy-of-ideas": "2af5d3b008a9cde33e9e4b7152a60bc347e93a9aa6f63de1bfe9923f2d0aef15",
     "the-architecture-of-accumulation": "0027f80641d3697b6b149809f92f2ec1bbf2b0ea9279096cf2593f73e0fd9b6f",
@@ -1097,9 +1097,11 @@
     "detail_page": "research-pathways/index.html",
     "unique_connected_papers": 400,
     "preview_links": 753,
-    "mobile_row_background": {
-      "max_width_px": 600,
-      "even_card_background": "#DADDE0"
+    "alternating_home_card_background": {
+      "screen_sizes": "all",
+      "even_card_background": "#C6000B",
+      "even_card_text": "#FFFFFF",
+      "odd_card_background": "unchanged"
     }
   },
   "signature_manuscript": {
