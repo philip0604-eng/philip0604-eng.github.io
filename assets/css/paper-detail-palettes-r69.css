@@ -1,0 +1,70 @@
+/* r69 — individual paper hero themes; no layout or global theme changes. */
+.article-hero[data-paper-palette="navy"] {
+  --paper-hero-bg: #101D36;
+  --paper-hero-ink: #FFFFFF;
+  --paper-hero-border: #3D485D;
+  --paper-hero-shadow: #0B1528;
+}
+.article-hero[data-paper-palette="red"] {
+  --paper-hero-bg: #C0000D;
+  --paper-hero-ink: #FFFFFF;
+  --paper-hero-border: #E64B54;
+  --paper-hero-shadow: #94000A;
+}
+.article-hero[data-paper-palette="yellow"] {
+  --paper-hero-bg: #FFCC00;
+  --paper-hero-ink: #111111;
+  --paper-hero-border: #A98700;
+  --paper-hero-shadow: #CCA300;
+}
+
+.article-hero[data-paper-palette] {
+  background: var(--paper-hero-bg);
+  color: var(--paper-hero-ink);
+  border-bottom-color: var(--paper-hero-bg);
+}
+/* On small screens, retain the existing article layout and responsive cover visibility. */
+.article-hero[data-paper-palette] h1,
+.article-hero[data-paper-palette] .article-subtitle,
+.article-hero[data-paper-palette] .article-meta,
+.article-hero[data-paper-palette] .article-author strong,
+.article-hero[data-paper-palette] .article-author span,
+.article-hero[data-paper-palette] .breadcrumbs,
+.article-hero[data-paper-palette] .breadcrumbs a,
+.article-hero[data-paper-palette] .breadcrumbs span,
+.article-hero[data-paper-palette] .category-chip {
+  color: var(--paper-hero-ink);
+}
+.article-hero[data-paper-palette] .breadcrumbs span:nth-child(even) {
+  color: var(--paper-hero-ink);
+  opacity: 1;
+}
+.article-hero[data-paper-palette] .breadcrumbs a:hover {
+  color: var(--paper-hero-ink);
+  text-decoration: underline;
+}
+.article-hero[data-paper-palette] a:focus-visible {
+  outline-color: var(--paper-hero-ink);
+}
+.article-hero[data-paper-palette] .category-chip,
+.article-hero[data-paper-palette] .author-monogram {
+  background: transparent;
+  color: var(--paper-hero-ink);
+  border: 1px solid var(--paper-hero-border);
+}
+/* Uniform white cover with black typography and black, softly weighted orbit lines. */
+.article-hero[data-paper-palette] .article-cover-frame {
+  background: #FFFFFF;
+  color: #111111;
+  outline: 1px solid #E0E0E0;
+  outline-offset: -1px;
+  box-shadow: 16px 20px 0 var(--paper-hero-shadow);
+}
+.article-hero[data-paper-palette] .cover-top,
+.article-hero[data-paper-palette] .cover-foot,
+.article-hero[data-paper-palette] .cover-mark {
+  color: #111111;
+}
+.article-hero[data-paper-palette] .cover-ring {
+  border-color: rgba(17,17,17,.4);
+}

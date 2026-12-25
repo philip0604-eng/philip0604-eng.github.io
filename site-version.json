@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-25-400-papers-r68",
+  "release": "2026-12-25-400-papers-r69",
   "total_papers": 400,
   "previous_papers": 350,
   "new_papers": 50,
@@ -1160,5 +1160,47 @@
     "title_at_565px": 37,
     "subtitle_at_790px": 25,
     "preserves_r67_design": true
+  },
+  "paper_detail_r69": {
+    "scope": "Individual manuscript detail hero only",
+    "paper_count": 400,
+    "field_palette": {
+      "Monetary Architecture": "navy",
+      "Fiscal & Financial Stability": "navy",
+      "Inequality": "red",
+      "Political Economy": "red",
+      "Global Development": "yellow",
+      "Innovation": "yellow"
+    },
+    "palettes": {
+      "navy": {
+        "background": "#101D36",
+        "foreground": "#FFFFFF",
+        "shadow": "#0B1528",
+        "border": "#3D485D"
+      },
+      "red": {
+        "background": "#C0000D",
+        "foreground": "#FFFFFF",
+        "shadow": "#94000A",
+        "border": "#E64B54"
+      },
+      "yellow": {
+        "background": "#FFCC00",
+        "foreground": "#111111",
+        "shadow": "#CCA300",
+        "border": "#A98700"
+      }
+    },
+    "paper_counts": {
+      "navy": 155,
+      "yellow": 122,
+      "red": 123
+    },
+    "cover_background": "#FFFFFF",
+    "cover_foreground": "#111111",
+    "responsive_layout": "unchanged",
+    "pdfs": "unchanged",
+    "rollback": "r69 restore package restores r68 article HTML and release metadata"
   }
 }
