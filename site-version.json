@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-25-400-papers-r67",
+  "release": "2026-12-25-400-papers-r68",
   "total_papers": 400,
   "previous_papers": 350,
   "new_papers": 50,
@@ -63,7 +63,7 @@
     "innovation-guarantees": 31,
     "collective-choice": 7
   },
-  "note": "Section 07 homepage: Extended Editorial (Design 01). Compact heading and statistics, search across the full archive, six field cards, three selected series, and six selected individual papers. All other sections, routes, data and manuscripts retained.",
+  "note": "Section 07 homepage retains Design 01 Extended Editorial (r67); title and subtitle sizes restored to r66 responsive typography. All other content and behavior preserved.",
   "new_pdf_sha256": {
     "beyond-the-economy-of-ideas": "2af5d3b008a9cde33e9e4b7152a60bc347e93a9aa6f63de1bfe9923f2d0aef15",
     "the-architecture-of-accumulation": "0027f80641d3697b6b149809f92f2ec1bbf2b0ea9279096cf2593f73e0fd9b6f",
@@ -1151,5 +1151,14 @@
     "click_feedback_ms": 500,
     "existing_feature_rotation_preserved": true,
     "scope": "Section 07 homepage only"
+  },
+  "archive_home_r68": {
+    "scope": "Section 07 title and subtitle font sizes only",
+    "title_desktop": "clamp(37px, 4.4vw, 62px)",
+    "subtitle_desktop_px": 29,
+    "title_at_790px": 42,
+    "title_at_565px": 37,
+    "subtitle_at_790px": 25,
+    "preserves_r67_design": true
   }
 }
