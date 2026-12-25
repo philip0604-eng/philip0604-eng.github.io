@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-25-400-papers-r66",
+  "release": "2026-12-25-400-papers-r67",
   "total_papers": 400,
   "previous_papers": 350,
   "new_papers": 50,
@@ -63,7 +63,7 @@
     "innovation-guarantees": 31,
     "collective-choice": 7
   },
-  "note": "Sections 07 and 08: white background, black typography, Midnight Navy selection, common section width and 500 ms click/touch feedback. All existing research content and other sections retained.",
+  "note": "Section 07 homepage: Extended Editorial (Design 01). Compact heading and statistics, search across the full archive, six field cards, three selected series, and six selected individual papers. All other sections, routes, data and manuscripts retained.",
   "new_pdf_sha256": {
     "beyond-the-economy-of-ideas": "2af5d3b008a9cde33e9e4b7152a60bc347e93a9aa6f63de1bfe9923f2d0aef15",
     "the-architecture-of-accumulation": "0027f80641d3697b6b149809f92f2ec1bbf2b0ea9279096cf2593f73e0fd9b6f",
@@ -1134,5 +1134,22 @@
     "dialogue_count": 92,
     "distinct_dialogue_papers": 271,
     "rollback": "r65 original index and entry pages"
+  },
+  "archive_home_r67": {
+    "design": "01 Extended Editorial",
+    "fields": 6,
+    "initial_series": 3,
+    "initial_individual_papers": 6,
+    "search_papers": 400,
+    "search_series": 62,
+    "palette": {
+      "base": "#FFFFFF",
+      "ink": "#000000",
+      "selection": "#101D36",
+      "selection_text": "#FFFFFF"
+    },
+    "click_feedback_ms": 500,
+    "existing_feature_rotation_preserved": true,
+    "scope": "Section 07 homepage only"
   }
 }
