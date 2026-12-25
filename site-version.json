@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-26-400-papers-r71",
+  "release": "2026-12-26-400-papers-r72",
   "total_papers": 400,
   "previous_papers": 350,
   "new_papers": 50,
@@ -1209,5 +1209,5 @@
     "yellow_label_background": "#111111",
     "preserves_existing_paper_palettes": true
   },
-  "archive_stability": "Section 07 only: synchronous embedded existing CSS; guarded 500 ms navigation; versioned catalogue URL; styled recovery links on failure. No manuscript changes."
+  "archive_stability": "Sections 07 and 08: synchronous original CSS, guarded 500 ms navigation, versioned assets, and readable recovery links if loading fails. All 400 manuscripts, 62 series and 92 dialogues retained."
 }
