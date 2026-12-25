@@ -68,3 +68,14 @@
 .article-hero[data-paper-palette] .cover-ring {
   border-color: rgba(17,17,17,.4);
 }
+
+/* r70 — research series position label only. */
+.article-hero[data-paper-palette] .series-article-mark {
+  color: #FFFFFF;
+}
+.article-hero[data-paper-palette="yellow"] .series-article-mark {
+  background-color: #111111;
+  width: fit-content;
+  max-width: 100%;
+  padding-inline: 6px;
+}

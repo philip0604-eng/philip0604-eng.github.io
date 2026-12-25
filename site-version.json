@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-25-400-papers-r69",
+  "release": "2026-12-25-400-papers-r70",
   "total_papers": 400,
   "previous_papers": 350,
   "new_papers": 50,
@@ -1202,5 +1202,11 @@
     "responsive_layout": "unchanged",
     "pdfs": "unchanged",
     "rollback": "r69 restore package restores r68 article HTML and release metadata"
+  },
+  "paper_detail_series_label_r70": {
+    "scope": "Research series position marker on individual paper hero only",
+    "foreground": "#FFFFFF",
+    "yellow_label_background": "#111111",
+    "preserves_existing_paper_palettes": true
   }
 }
