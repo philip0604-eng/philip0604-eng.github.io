@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-24-400-papers-r65",
+  "release": "2026-12-25-400-papers-r66",
   "total_papers": 400,
   "previous_papers": 350,
   "new_papers": 50,
@@ -63,7 +63,7 @@
     "innovation-guarantees": 31,
     "collective-choice": 7
   },
-  "note": "Finance topic cards now highlight in Midnight Navy (#101D36) with #FFFFFF text and arrows; previous red/white homepage cards and other archive content unchanged.",
+  "note": "Sections 07 and 08: white background, black typography, Midnight Navy selection, common section width and 500 ms click/touch feedback. All existing research content and other sections retained.",
   "new_pdf_sha256": {
     "beyond-the-economy-of-ideas": "2af5d3b008a9cde33e9e4b7152a60bc347e93a9aa6f63de1bfe9923f2d0aef15",
     "the-architecture-of-accumulation": "0027f80641d3697b6b149809f92f2ec1bbf2b0ea9279096cf2593f73e0fd9b6f",
@@ -1117,5 +1117,22 @@
     "edition": "Mathematically and Empirically Enhanced Edition",
     "edition_date": "2026-12-24"
   },
-  "update_new_papers": 0
+  "update_new_papers": 0,
+  "editorial_sections_r66": {
+    "sections": [
+      "07 Explore the Archive",
+      "08 Papers in Dialogue"
+    ],
+    "palette": {
+      "base": "#FFFFFF",
+      "text": "#000000",
+      "selection": "#101D36",
+      "selection_text": "#FFFFFF"
+    },
+    "click_feedback_ms": 500,
+    "common_wrap_max_width_px": 1320,
+    "dialogue_count": 92,
+    "distinct_dialogue_papers": 271,
+    "rollback": "r65 original index and entry pages"
+  }
 }
