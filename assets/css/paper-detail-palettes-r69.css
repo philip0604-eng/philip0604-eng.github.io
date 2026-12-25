@@ -79,3 +79,14 @@
   max-width: 100%;
   padding-inline: 6px;
 }
+
+/* r73 — only the manuscript's sidebar Download PDF link.
+   Preserve other controls, including View in browser. */
+.article-aside .aside-panel a.btn.btn-dark.btn-full[download],
+.article-aside .aside-panel a.btn.btn-dark.btn-full[download]:hover,
+.article-aside .aside-panel a.btn.btn-dark.btn-full[download]:focus-visible,
+.article-aside .aside-panel a.btn.btn-dark.btn-full[download]:active {
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #000000;
+}
