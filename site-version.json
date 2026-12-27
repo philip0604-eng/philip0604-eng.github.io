@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-28-450-papers-r74",
+  "release": "2026-12-28-450-papers-r75",
   "total_papers": 450,
   "previous_papers": 400,
   "new_papers": 50,
@@ -63,7 +63,7 @@
     "innovation-guarantees": 46,
     "institutional-access": 54
   },
-  "note": "450 verified manuscript files; 50 new papers, 10 new five-paper series. Existing r73 design and earlier controls retained.",
+  "note": "450 manuscripts; r74 collection retained. Five existing PDFs in The Economics of AI Monetization replaced with author-supplied reformatted files and associated length/size metadata updated. No new papers in r75.",
   "new_pdf_sha256": {
     "the-economics-of-financial-memory": "e022114a171e3ab7e7957e836318510d9d0a21accb38917c391a35c84daaa5fa",
     "the-economics-of-randomized-financial-data-distribution": "8a8fb30c93c263ce251678d4ac73358866eb19586f7c68a04aa20f20ee0235d2",
@@ -1363,6 +1363,49 @@
   },
   "archive_stability": "Sections 07 and 08: synchronous original CSS, guarded 500 ms navigation, versioned assets, and readable recovery links if loading fails. All 450 manuscripts, 72 series and 102 dialogues supported.",
   "paper_download_button": "All 450 manuscript sidebar Download PDF buttons: #FFFFFF background, #000000 text and border; existing icons inherit black. Other controls and article content unchanged.",
-  "original_400_pdfs_unchanged": true,
-  "r74_classification_note": "New series assigned to six existing fields based on manuscript topics; existing 400 classifications retained."
+  "original_400_pdfs_unchanged": false,
+  "r74_classification_note": "New series assigned to six existing fields based on manuscript topics; existing 400 classifications retained.",
+  "r75_reformatted_manuscripts": {
+    "the-ai-portal-economy": {
+      "title": "The AI Portal Economy",
+      "old_pages": 108,
+      "pages": 75,
+      "old_bytes": 865723,
+      "bytes": 783049,
+      "sha256": "687919078e48aae22e4737ef7f9f0a484fe4a3edb5311a611d86df31790d25bd"
+    },
+    "the-global-subscription-economy": {
+      "title": "The Global Subscription Economy",
+      "old_pages": 100,
+      "pages": 76,
+      "old_bytes": 1371950,
+      "bytes": 793161,
+      "sha256": "01e4d75f80f209d7135a3fa65b40f63a1eb9c76ea7d656f3900dcd02219149b1"
+    },
+    "the-ai-software-economy": {
+      "title": "The AI Software Economy",
+      "old_pages": 100,
+      "pages": 79,
+      "old_bytes": 1495152,
+      "bytes": 824720,
+      "sha256": "25db848b69f810afbab160b7a22d3c456672c0ba035d7771d2316f0bac85e230"
+    },
+    "the-ai-finance-economy": {
+      "title": "The AI Finance Economy",
+      "old_pages": 100,
+      "pages": 78,
+      "old_bytes": 1303004,
+      "bytes": 787722,
+      "sha256": "ae515e5f1d0f97bc78e92f6bebd47ea5c1acaac812296ca9bfc94f6ad04e1bac"
+    },
+    "the-ai-enterprise-economy": {
+      "title": "The AI Enterprise Economy",
+      "old_pages": 100,
+      "pages": 70,
+      "old_bytes": 1352693,
+      "bytes": 751486,
+      "sha256": "c9d7a9b42c358a44e99ae9c2412c6d4917dc62f8409343effc7bdc451c27da86"
+    }
+  },
+  "r75_other_pdfs_unchanged": 445
 }
