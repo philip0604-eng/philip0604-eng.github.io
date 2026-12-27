@@ -1,0 +1,25 @@
+{
+  "papers": 450,
+  "pdfs": 450,
+  "individual_html": 450,
+  "new_pdf_hashes_match": 50,
+  "series": 72,
+  "series_papers": 360,
+  "fields": {
+    "Monetary Architecture": 95,
+    "Global Development": 55,
+    "Inequality": 96,
+    "Fiscal & Financial Stability": 70,
+    "Innovation": 92,
+    "Political Economy": 42
+  },
+  "idea_topics": 90,
+  "idea_papers": 450,
+  "register_threads": 70,
+  "register_reading_guides": 450,
+  "dialogues": 102,
+  "finance_topics": 12,
+  "local_missing_links": 0,
+  "inline_scripts_checked": 10,
+  "visual_browser_test": "not run — Chromium executable unavailable"
+}

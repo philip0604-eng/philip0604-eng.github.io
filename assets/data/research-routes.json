@@ -2,7 +2,7 @@
   "monetary-architecture": {
     "label": "Monetary Architecture",
     "title": "How does monetary architecture change economic outcomes?",
-    "intro": "This research field contains 90 manuscripts. Money shapes outcomes through the rights attached to purchasing power, the transmission of interest rates, direct intervention and the capacity of production to respond. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
+    "intro": "This research field contains 95 manuscripts. Money shapes outcomes through the rights attached to purchasing power, the transmission of interest rates, direct intervention and the capacity of production to respond. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
     "papers": [
       [
         "a-dynamic-general-equilibrium-theory-of-purpose-bound-money",
@@ -453,13 +453,38 @@
         "the-economics-of-preservation-oriented-monetary-policy",
         "SELECTED MANUSCRIPT",
         "A monetary authority does not stabilize an economy by controlling only the current deviation of aggregate demand from an estimate of potential output. Its decisions can also influence the conditions under which future production, employment, and household incomes are sustained."
+      ],
+      [
+        "beyond-the-necessity-of-savings",
+        "MONETARY GROWTH",
+        "Does economic growth require households to withhold consumption before firms can accumulate capital? This paper distinguishes the real resource constraint on capital formation from the monetary financing constraint that governs the selection and timing of investment projects."
+      ],
+      [
+        "consumption-as-a-compass-for-capital",
+        "MONETARY GROWTH",
+        "A consumer's act of purchase has two economically distinct consequences: it acquires a good or service for the household and provides evidence concerning the kinds of production that may be valuable in the future. Firms, by contrast, can coordinate concentrated financial resources into large, technically coherent investments."
+      ],
+      [
+        "the-sectoral-architecture-of-monetary-growth",
+        "MONETARY GROWTH",
+        "Monetary policy typically controls a common short-term interest-rate environment even as inflation, the availability of production inputs, credit risks, and investment opportunities differ across industries. This paper develops a conditional theory of sectoral monetary accommodation: new productive credit should be made available through competing financial institutions at differentiated funding terms, subject to a common price-stability anchor and enforceable financial and real-resource constraints."
+      ],
+      [
+        "the-endogenous-expansion-of-monetary-space",
+        "MONETARY GROWTH",
+        "Technological progress does more than increase the quantity and quality of goods that an economy can produce. When higher productivity lowers the cost of supplying a given standard of living, it can also enlarge the amount of additional nominal expenditure consistent with stable prices."
+      ],
+      [
+        "the-architecture-of-growth-oriented-monetary-stability",
+        "MONETARY GROWTH",
+        "The objective of monetary institutions should not be to maximize money creation, the accumulation of nominal financial wealth, or even the growth of measured production independently of the welfare of citizens. A well-functioning monetary system preserves the reliability of money and the resilience of financial intermediation while allowing economically useful investment and consumption to develop."
       ]
     ]
   },
   "global-development": {
     "label": "Global Development",
     "title": "What expands opportunity in developing economies?",
-    "intro": "This research field contains 50 manuscripts. Development depends on access to productive capabilities, global enterprise networks, appropriately sequenced trade integration and affordable environmental technology. Scalable urban opportunity and coordinated international adjustment.",
+    "intro": "This research field contains 55 manuscripts. Development depends on access to productive capabilities, global enterprise networks, appropriately sequenced trade integration and affordable environmental technology. Scalable urban opportunity and coordinated international adjustment.",
     "papers": [
       [
         "access-over-output",
@@ -710,13 +735,38 @@
         "central-banking-beyond-politics",
         "SELECTED MANUSCRIPT",
         "The international issuer of a dominant currency faces a governance challenge: participants need credible emergency financing precisely when political incentives to withhold or redirect it may be strongest. This paper proposes a legislatively bounded international stabilization function housed in the Federal Reserve, separating democratic authorization and the allocation of public risk from independent, case-level economic administration."
+      ],
+      [
+        "the-decoupling-of-wages-and-labor-income",
+        "GLOBAL PRODUCTION",
+        "This paper asks whether a high-income economy can narrow internationally relevant manufacturing cost gaps without lowering domestic workers’ living standards. It separates the contractual wage from the effective labor cost borne by employers and the total income received by workers."
+      ],
+      [
+        "the-domestic-production-floor",
+        "GLOBAL PRODUCTION",
+        "This paper proposes a domestic production floor as a prospective institutional response to the loss of productive opportunities associated with international relocation. Rather than prohibit foreign manufacturing, the proposal requires a defined share of a covered enterprise’s production to remain domestic, subject to feasibility, social value, and legal constraints."
+      ],
+      [
+        "the-social-dividend-of-globalization",
+        "GLOBAL PRODUCTION",
+        "Global production may increase corporate profitability while weakening the labor income of communities formerly dependent on domestic production. This paper develops a fiscal architecture in which a portion of the identifiable economic gains from overseas production is transferred to low-income households."
+      ],
+      [
+        "the-state-as-a-partner-in-production",
+        "GLOBAL PRODUCTION",
+        "A country can retain the gains from specialization and international exchange without accepting the permanent exclusion of workers whose productive opportunities have moved abroad. This paper studies a particular institutional response: the public sector invests in industrial assets, employs workers who face limited access to stable private employment, and supplies manufacturing services to individual companies through negotiated, enterprise-specific production contracts."
+      ],
+      [
+        "beyond-reshoring",
+        "GLOBAL PRODUCTION",
+        "The relocation of manufacturing from the United States to lower-cost foreign locations creates a policy question that cannot be answered solely by demanding the return of the same factories. Industrial capacity can also be replenished by attracting foreign enterprises whose productive activities are compatible with American labor, institutions, infrastructure, and markets."
       ]
     ]
   },
   "inequality": {
     "label": "Inequality",
     "title": "How can structural inequality be reduced?",
-    "intro": "This research field contains 86 manuscripts. Disadvantage accumulates across the lifecycle; pension design, accessible cultural infrastructure and personalized welfare delivery can help interrupt that process. Educational connectivity, catastrophic medical protection and shared professional capacity.",
+    "intro": "This research field contains 96 manuscripts. Disadvantage accumulates across the lifecycle; pension design, accessible cultural infrastructure and personalized welfare delivery can help interrupt that process. Educational connectivity, catastrophic medical protection and shared professional capacity.",
     "papers": [
       [
         "beyond-universal-basic-income-can-purpose-bound-transfers-deliver-more-welfare-with-less-inflation",
@@ -1147,13 +1197,63 @@
         "the-human-capital-infrastructure-state",
         "SELECTED MANUSCRIPT",
         "International economic integration connects production, capital, technology, and consumers across countries, yet access to employment and entrepreneurial opportunity remains conditioned by national boundaries, occupational classifications, recruitment networks, immigration rules, unfamiliar living conditions, and imperfect recognition of capabilities. The international movement of workers is commonly examined through opportunities for people from lower-income countries to enter higher-income labor markets."
+      ],
+      [
+        "beyond-r-g-the-structural-diversity-of-wealth-accumulation",
+        "WEALTH & DISTRIBUTION",
+        "A rising stock of private wealth need not imply a common process of accumulation. Two households with identical initial net worth may possess claims governed by different economic mechanisms: deposit interest, entrepreneurial profit, equity revaluation, land scarcity, housing services, or labor earnings converted into savings."
+      ],
+      [
+        "inflation-as-a-mechanism-of-wealth-redistribution",
+        "WEALTH & DISTRIBUTION",
+        "Inflation redistributes purchasing power through assets and liabilities whose contractual and economic structures respond differently to changing prices. A common increase in consumer prices can erode bank deposits and fixed nominal claims, reduce the real principal of debt, change nominal profits and wage income, and alter the valuation of productive capital and scarce residential property."
+      ],
+      [
+        "the-unequal-ownership-of-technological-progress",
+        "WEALTH & DISTRIBUTION",
+        "Technological progress enlarges the productive possibilities of an economy without automatically distributing the resulting wealth in proportion to either population, labor income, or prior net worth. This paper develops an ownership-centered account of the distributional consequences of innovation."
+      ],
+      [
+        "the-structural-limits-of-wage-based-wealth-accumulation",
+        "WEALTH & DISTRIBUTION",
+        "Wage income can sustain consumption and create wealth through retained saving, but it does not automatically confer participation in the appreciation of productive capital, financial claims, or scarce land. This paper develops a stock-flow account of the structural limits of wage-based wealth accumulation."
+      ],
+      [
+        "democratizing-the-pathways-to-wealth",
+        "WEALTH & DISTRIBUTION",
+        "Broadening the ownership of assets is often described as a way of sharing prosperity. Yet a household can own financial assets without participating materially in the value created by technological progress, can benefit from rising residential prices without gaining spendable income, and can hold pension entitlements that protect retirement consumption without financing present emergencies."
+      ],
+      [
+        "the-optimization-of-lifetime-happiness",
+        "HUMAN FLOURISHING",
+        "Why might a person with very little income devote scarce resources to a television rather than to a more immediately consumable good? The question is often posed as a puzzle about the rationality of poor households."
+      ],
+      [
+        "the-scalability-of-human-enjoyment",
+        "HUMAN FLOURISHING",
+        "A cultural experience can be enjoyed by many people at the same time without requiring the same multiplication of physical equipment. This property creates an opportunity to expand discretionary well-being in communities where individually owned devices, reliable electricity, connectivity and authorized cultural content are costly relative to disposable resources."
+      ],
+      [
+        "the-foundations-of-human-hope",
+        "HUMAN FLOURISHING",
+        "Poverty can restrict not only the consumption that is possible today but also the experiences, plans and expectations that give the future value. A person can look forward to a concert, match, film or community gathering independently of whether the event raises income."
+      ],
+      [
+        "the-self-financing-architecture-of-happiness",
+        "HUMAN FLOURISHING",
+        "A community may lack individual access to cultural experiences even when presenting an additional film, concert, sporting competition or news program to a shared audience is inexpensive. The institutional difficulty is financing a recurring service rather than merely delivering a screen."
+      ],
+      [
+        "the-universalization-of-cultural-access",
+        "HUMAN FLOURISHING",
+        "Cultural participation is often constrained not by a lack of interest but by the absence of a safe, reachable, affordable and suitable opportunity. This paper proposes an international, locally governed framework for expanding such opportunities through shared audiovisual venues, small community facilities, mobile services and assisted digital access."
       ]
     ]
   },
   "fiscal-financial-stability": {
     "label": "Fiscal & Financial Stability",
     "title": "What strengthens fiscal and financial resilience?",
-    "intro": "This research field contains 65 manuscripts. Financial resilience requires distinguishing liquidity from solvency and combining credible guarantees, public capital, fiscal safeguards and disciplined market intervention. Portfolio-based global reserve money and multilateral liquidity.",
+    "intro": "This research field contains 70 manuscripts. Financial resilience requires distinguishing liquidity from solvency and combining credible guarantees, public capital, fiscal safeguards and disciplined market intervention. Portfolio-based global reserve money and multilateral liquidity.",
     "papers": [
       [
         "a-new-architecture-for-financial-stability",
@@ -1479,13 +1579,38 @@
         "the-architecture-of-endogenous-price-stability",
         "SELECTED MANUSCRIPT",
         "The future price of a particular article and the future expense of maintaining a standard of living are economically distinct objects. A market exposed to continuing nominal price pressure can generate a sequence of less expensive ways to satisfy a consumer's existing needs through independent price competition, lower distribution costs, productive innovation, and the recurrent introduction of substitutes."
+      ],
+      [
+        "the-economics-of-financial-memory",
+        "FINANCIAL RESILIENCE",
+        "A financial transaction changes the distribution of enforceable claims, but its economic consequences depend on the continued existence of reliable evidence. Modern finance concentrates the creation, authentication, and custody of that evidence within specialized institutions."
+      ],
+      [
+        "the-economics-of-randomized-financial-data-distribution",
+        "FINANCIAL RESILIENCE",
+        "This paper studies the economics of allocating a supplementary financial-record archive among a large population by a one-time randomized lottery. The protected corpus is divided into a fixed number of logical types, and every distinct eligible participant receives one type permanently."
+      ],
+      [
+        "financial-resilience-through-universal-participation",
+        "FINANCIAL RESILIENCE",
+        "Financial resilience depends not only on the continuity of transactions but also on the ability to recover the evidence of transactions when ordinary services are impaired. This paper develops an economic model of a supplementary financial archive in which distinct participants collectively preserve randomly allocated encrypted portions of a legally authorized financial record."
+      ],
+      [
+        "financial-information-as-a-global-public-good",
+        "FINANCIAL RESILIENCE",
+        "This paper examines the preservation of financial information as a potential global public good. Its central distinction is between the confidentiality of individual transaction records and the collective value of an institution's capacity to recover authentic financial evidence."
+      ],
+      [
+        "the-universal-distributed-financial-ledger",
+        "FINANCIAL RESILIENCE",
+        "This paper proposes the Universal Distributed Financial Ledger (UDFL) as an institutional architecture for preserving financial evidence without transferring the authority to issue money, recognize financial claims, authorize transactions, or settle obligations. The proposed system supplements existing financial infrastructures by distributing encrypted, legally authorized backup portions through individual custodianship and maintaining independently accountable evidence of provenance."
       ]
     ]
   },
   "innovation": {
     "label": "Innovation",
     "title": "How can institutions accelerate innovation?",
-    "intro": "This research field contains 72 manuscripts. Innovation depends on complementary knowledge, inclusive entrepreneurship, strategic market design and ownership structures that finance technology while preserving competition. Information obsolescence, technological investment cycles and innovation capabilities.",
+    "intro": "This research field contains 92 manuscripts. Innovation depends on complementary knowledge, inclusive entrepreneurship, strategic market design and ownership structures that finance technology while preserving competition. Information obsolescence, technological investment cycles and innovation capabilities.",
     "papers": [
       [
         "market-design-for-shared-ai-infrastructure",
@@ -1846,13 +1971,113 @@
         "the-elasticity-oriented-economy",
         "SELECTED MANUSCRIPT",
         "Economic stabilization usually treats the responsiveness of supply and demand as given. This paper proposes an elasticity-oriented economy in which governments and private institutions can endogenously transform the capabilities that shape those responses."
+      ],
+      [
+        "beyond-equal-access-to-capital",
+        "ENTREPRENEURIAL CAPITAL",
+        "The democratization of entrepreneurial finance is frequently treated as a route to both inclusive opportunity and aggregate innovation. Yet finance is only one input into entrepreneurial production."
+      ],
+      [
+        "the-preconditions-of-innovation",
+        "ENTREPRENEURIAL CAPITAL",
+        "Innovation does not begin at the point at which an individual receives venture capital. It begins with the formation of the ability to recognize valuable problems, understand existing technologies, test proposed solutions, and obtain complementary inputs."
+      ],
+      [
+        "the-organizational-foundations-of-entrepreneurship",
+        "ENTREPRENEURIAL CAPITAL",
+        "Policy debates about entrepreneurial capital often begin with a prospective founder who already knows what to build and has a team capable of building it. This paper treats the existence of that team as an economic outcome rather than an initial condition."
+      ],
+      [
+        "the-geography-of-entrepreneurial-capital",
+        "ENTREPRENEURIAL CAPITAL",
+        "Should public venture funding be distributed across places in proportion to population, or concentrated where existing capabilities make commercialization most productive? This paper develops an alternative to that binary choice."
+      ],
+      [
+        "the-institutional-design-of-entrepreneurial-capital",
+        "ENTREPRENEURIAL CAPITAL",
+        "An economy can expand entrepreneurial opportunity without assuming that every interested person is ready to establish an innovative venture or that every region should receive the same commercialization instrument. The institutional challenge is to direct scarce capital toward productive activities while discovering viable opportunities that conventional selection processes might miss."
+      ],
+      [
+        "the-economics-of-desire-design",
+        "MARKET DESIGN",
+        "A firm is often understood as an organization that supplies goods for existing preferences. This paper develops a complementary view: firms can discover dimensions of satisfaction that prevailing offers leave unserved and can help consumers form durable, informed preferences through the experience of a new offer."
+      ],
+      [
+        "the-economics-of-brand-coherence",
+        "MARKET DESIGN",
+        "The durability of a blue ocean depends not only on whether a firm’s offer differs from existing offers, but also on whether successive offers sustain the meaning that customers have learned to associate with the firm. This paper develops an economic theory of brand coherence in which customer attachment is an accumulated demand asset, corporate ownership and customer-facing identity are distinct organizational choices, and an otherwise viable new market can destroy part of the value of an established market without taking a single customer from it through ordinary product substitution."
+      ],
+      [
+        "from-niche-to-mass-market",
+        "MARKET DESIGN",
+        "A small enterprise can survive by satisfying a narrow demand that incumbent suppliers neglect, yet survival in a niche does not by itself explain how the enterprise can reach customers at scale. This article studies the intermediate economic process through which a distinctive, initially intensive experience becomes a repeatable commercial offering."
+      ],
+      [
+        "beyond-imitation",
+        "MARKET DESIGN",
+        "Imitation is often treated as the event that converts a market-creating strategy into ordinary price competition. This paper distinguishes replication of the observable offer from the reproduction of the value customers acquire through repeated voluntary experience."
+      ],
+      [
+        "growth-beyond-technological-progress",
+        "MARKET DESIGN",
+        "Economic development need not coincide with the rate at which new production technologies are invented. A society can acquire additional ways of satisfying heterogeneous needs by reorganizing known capabilities into propositions that were previously unavailable, inaccessible or commercially unattractive."
+      ],
+      [
+        "the-internalization-of-disruptive-innovation",
+        "DISRUPTIVE INNOVATION",
+        "Technological discontinuities often lead to displacement of firms, yet displacement of a production method need not entail displacement of the organization that owns it. This paper develops a theory of disruptive innovation internalization: an incumbent can adopt a technology that initially serves low-price or underserved customers through an autonomous operating brand, while retaining ownership of the new enterprise and furnishing transferable resources."
+      ],
+      [
+        "the-economics-of-strategic-self-cannibalization",
+        "DISRUPTIVE INNOVATION",
+        "When an incumbent introduces a product that competes with its own established product, the resulting reduction in legacy sales is often treated as a cost of innovation. Yet the proper economic cost is the difference between the firm’s attainable future cash flows with and without the introduction, not the difference between current cash flows and an imagined perpetuation of today’s market position."
+      ],
+      [
+        "the-asymmetric-economics-of-disruptive-competition",
+        "DISRUPTIVE INNOVATION",
+        "Disruptive competition is frequently described as a contest between agile entrants and established firms constrained by the economic logic of their existing businesses. The asymmetry is real, but its sign is not predetermined."
+      ],
+      [
+        "the-architecture-of-corporate-regeneration",
+        "DISRUPTIVE INNOVATION",
+        "The commercial success of an autonomous venture is not yet the regeneration of an established enterprise. Regeneration occurs when a corporation can repeatedly convert the economic returns of mature businesses into productive capabilities that can assume leadership in later technological generations."
+      ],
+      [
+        "the-economics-of-corporate-continuity",
+        "DISRUPTIVE INNOVATION",
+        "Technological discontinuity does not necessarily imply corporate discontinuity. An economy can replace its production methods, products and industrial capabilities without replacing the owners of every affected enterprise."
+      ],
+      [
+        "beyond-the-aggregate-supply-and-demand-curves",
+        "MARKET DYNAMICS",
+        "This paper develops a firm-level alternative to the conventional two-curve representation of a market. The central distinction is between aggregation as an accounting operation and aggregation as a sufficient description of market adjustment."
+      ],
+      [
+        "the-architecture-of-heterogeneous-demand",
+        "MARKET DYNAMICS",
+        "The market demand curve of a product can change even when no individual consumer changes his or her preferences. This paper develops a theory and graphical architecture in which each producer faces a family of conditional demand curves, indexed by consumer type, and the observed market curve is constructed by aggregating quantities across a distribution of heterogeneous buyers."
+      ],
+      [
+        "the-mutual-acceleration-of-production-and-consumption",
+        "MARKET DYNAMICS",
+        "Production and consumption are ordinarily represented as opposing sides of a market-clearing condition. Yet today's production can change the availability, cost, familiarity, and accessibility of tomorrow's consumption opportunities, while today's purchases can alter the profitability, expected sales, and productive capacity of tomorrow's firms."
+      ],
+      [
+        "the-endogenous-transformation-of-consumer-composition",
+        "MARKET DYNAMICS",
+        "This paper develops a distribution-sensitive framework for the endogenous transformation of consumer composition. A market is not populated by a permanent set of low-, middle-, and highdemand individuals whose purchasing capacities evolve proportionately."
+      ],
+      [
+        "from-market-equilibrium-to-market-evolution",
+        "MARKET DYNAMICS",
+        "This paper presents a unified dynamic framework for the evolution of interacting supply and demand curves. It develops the preceding four papers in The Endogenous Dynamics of Supply and Demand by replacing an isolated product-market subsystem with a resource-constrained, multisector economy."
       ]
     ]
   },
   "political-economy": {
     "label": "Political Economy",
     "title": "How should incentives and collective choices be organized?",
-    "intro": "This research field contains 37 manuscripts. Economic activity is shaped by occupational identity, competition, tax incentives, social cooperation and the institutions that organize collective choices. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
+    "intro": "This research field contains 42 manuscripts. Economic activity is shaped by occupational identity, competition, tax incentives, social cooperation and the institutions that organize collective choices. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
     "papers": [
       [
         "life-beyond-monetary-scarcity",
@@ -2038,6 +2263,31 @@
         "inflation-anchored-from-below",
         "SELECTED MANUSCRIPT",
         "Inflation is conventionally analyzed through monetary conditions, expectations, production costs, aggregate demand, and the adjustment of firms' prices. This paper examines an additional mechanism: familiar transaction prices can become decentralized constraints on sellers' preferred adjustments when consumers become more price sensitive beyond a remembered threshold."
+      ],
+      [
+        "the-evolution-of-self-interest",
+        "OPTIMAL TAXATION",
+        "Why do some individuals continue to organize production and pursue innovation after accumulating wealth far beyond any plausible lifetime consumption requirement? This paper develops a theory of the evolution of self-interest in which the marginal reward from personal monetary income is not necessarily the dominant determinant of entrepreneurial activity at every stage of wealth accumulation."
+      ],
+      [
+        "the-competitive-neutrality-of-taxation",
+        "OPTIMAL TAXATION",
+        "The analysis of optimal taxation commonly treats the response of a firm to a tax as a function of the reduction in its own after-tax return. This perspective is incomplete when firms innovate in response to the behavior of competitors and when entrepreneurial accomplishment, organizational survival, and relative technological position provide rewards beyond immediate personal remuneration."
+      ],
+      [
+        "the-origin-and-destination-of-wealth",
+        "OPTIMAL TAXATION",
+        "The analysis of capital taxation requires more than a distinction between the rich and the poor or between labor income and capital income. Individuals with equal net wealth may have acquired their financial capacity through radically different pathways, while individuals with equal income may allocate the resources remaining after tax to radically different economic uses."
+      ],
+      [
+        "the-productive-circulation-of-taxation",
+        "OPTIMAL TAXATION",
+        "A tax system is usually evaluated by the resources it raises, the distribution of the burden, and the distortions it creates. The productive destination of the resources after collection frequently enters the analysis as a separate policy decision."
+      ],
+      [
+        "the-developmental-theory-of-optimal-taxation",
+        "OPTIMAL TAXATION",
+        "This paper proposes a developmental theory of optimal taxation in which the relevant policy choice is not a single revenue-maximizing rate but a coordinated system that converts economic success into the conditions for further productive success. The framework distinguishes three related but nonidentical margins: the capacity of wealthy people to contribute collective resources, the incentives to undertake new productive activity, and the ability of public institutions to deploy the resources they collect."
       ]
     ]
   }

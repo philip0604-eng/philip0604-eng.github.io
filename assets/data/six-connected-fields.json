@@ -1,20 +1,20 @@
 {
-  "release": "2026-12-21-400-papers-r55",
+  "release": "2026-12-28-450-papers-r74",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 400,
-  "unique_papers": 400,
+  "total_papers": 450,
+  "unique_papers": 450,
   "field_counts": {
-    "Monetary Architecture": 90,
-    "Global Development": 50,
-    "Inequality": 86,
-    "Fiscal & Financial Stability": 65,
-    "Innovation": 72,
-    "Political Economy": 37
+    "Monetary Architecture": 95,
+    "Global Development": 55,
+    "Inequality": 96,
+    "Fiscal & Financial Stability": 70,
+    "Innovation": 92,
+    "Political Economy": 42
   },
   "fields": [
     {
       "field": "Monetary Architecture",
-      "count": 90,
+      "count": 95,
       "description": "Monetary design, interest rates, direct intervention, stabilization reserves and purpose-oriented allocation. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
       "papers": [
         {
@@ -466,12 +466,37 @@
           "order": 90,
           "slug": "the-economics-of-preservation-oriented-monetary-policy",
           "title": "The Economics of Preservation-Oriented Monetary Policy"
+        },
+        {
+          "order": 91,
+          "slug": "beyond-the-necessity-of-savings",
+          "title": "Beyond the Necessity of Savings"
+        },
+        {
+          "order": 92,
+          "slug": "consumption-as-a-compass-for-capital",
+          "title": "Consumption as a Compass for Capital"
+        },
+        {
+          "order": 93,
+          "slug": "the-sectoral-architecture-of-monetary-growth",
+          "title": "The Sectoral Architecture of Monetary Growth"
+        },
+        {
+          "order": 94,
+          "slug": "the-endogenous-expansion-of-monetary-space",
+          "title": "The Endogenous Expansion of Monetary Space"
+        },
+        {
+          "order": 95,
+          "slug": "the-architecture-of-growth-oriented-monetary-stability",
+          "title": "The Architecture of Growth-Oriented Monetary Stability"
         }
       ]
     },
     {
       "field": "Global Development",
-      "count": 50,
+      "count": 55,
       "description": "Global production networks, trade integration, industrial incubation, environmental technology and development. Scalable urban opportunity and coordinated international adjustment.",
       "papers": [
         {
@@ -723,12 +748,37 @@
           "order": 50,
           "slug": "central-banking-beyond-politics",
           "title": "Central Banking beyond Politics"
+        },
+        {
+          "order": 51,
+          "slug": "the-decoupling-of-wages-and-labor-income",
+          "title": "The Decoupling of Wages and Labor Income"
+        },
+        {
+          "order": 52,
+          "slug": "the-domestic-production-floor",
+          "title": "The Domestic Production Floor"
+        },
+        {
+          "order": 53,
+          "slug": "the-social-dividend-of-globalization",
+          "title": "The Social Dividend of Globalization"
+        },
+        {
+          "order": 54,
+          "slug": "the-state-as-a-partner-in-production",
+          "title": "The State as a Partner in Production"
+        },
+        {
+          "order": 55,
+          "slug": "beyond-reshoring",
+          "title": "Beyond Reshoring"
         }
       ]
     },
     {
       "field": "Inequality",
-      "count": 86,
+      "count": 96,
       "description": "Lifecycle poverty, retirement security, welfare delivery and access to a flourishing life. Educational connectivity, catastrophic medical protection and shared professional capacity.",
       "papers": [
         {
@@ -1160,12 +1210,62 @@
           "order": 86,
           "slug": "the-human-capital-infrastructure-state",
           "title": "The Human Capital Infrastructure State"
+        },
+        {
+          "order": 87,
+          "slug": "beyond-r-g-the-structural-diversity-of-wealth-accumulation",
+          "title": "Beyond r > g"
+        },
+        {
+          "order": 88,
+          "slug": "inflation-as-a-mechanism-of-wealth-redistribution",
+          "title": "Inflation as a Mechanism of Wealth Redistribution"
+        },
+        {
+          "order": 89,
+          "slug": "the-unequal-ownership-of-technological-progress",
+          "title": "The Unequal Ownership of Technological Progress"
+        },
+        {
+          "order": 90,
+          "slug": "the-structural-limits-of-wage-based-wealth-accumulation",
+          "title": "The Structural Limits of Wage-Based Wealth Accumulation"
+        },
+        {
+          "order": 91,
+          "slug": "democratizing-the-pathways-to-wealth",
+          "title": "Democratizing the Pathways to Wealth"
+        },
+        {
+          "order": 92,
+          "slug": "the-optimization-of-lifetime-happiness",
+          "title": "The Optimization of Lifetime Happiness"
+        },
+        {
+          "order": 93,
+          "slug": "the-scalability-of-human-enjoyment",
+          "title": "The Scalability of Human Enjoyment"
+        },
+        {
+          "order": 94,
+          "slug": "the-foundations-of-human-hope",
+          "title": "The Foundations of Human Hope"
+        },
+        {
+          "order": 95,
+          "slug": "the-self-financing-architecture-of-happiness",
+          "title": "The Self-Financing Architecture of Happiness"
+        },
+        {
+          "order": 96,
+          "slug": "the-universalization-of-cultural-access",
+          "title": "The Universalization of Cultural Access"
         }
       ]
     },
     {
       "field": "Fiscal & Financial Stability",
-      "count": 65,
+      "count": 70,
       "description": "Sovereign finance, public capital, credit guarantees, banking resilience and countercyclical intervention. Portfolio-based global reserve money and multilateral liquidity.",
       "papers": [
         {
@@ -1492,12 +1592,37 @@
           "order": 65,
           "slug": "the-architecture-of-endogenous-price-stability",
           "title": "The Architecture of Endogenous Price Stability"
+        },
+        {
+          "order": 66,
+          "slug": "the-economics-of-financial-memory",
+          "title": "The Economics of Financial Memory"
+        },
+        {
+          "order": 67,
+          "slug": "the-economics-of-randomized-financial-data-distribution",
+          "title": "The Economics of Randomized Financial Data Distribution"
+        },
+        {
+          "order": 68,
+          "slug": "financial-resilience-through-universal-participation",
+          "title": "Financial Resilience through Universal Participation"
+        },
+        {
+          "order": 69,
+          "slug": "financial-information-as-a-global-public-good",
+          "title": "Financial Information as a Global Public Good"
+        },
+        {
+          "order": 70,
+          "slug": "the-universal-distributed-financial-ledger",
+          "title": "The Universal Distributed Financial Ledger"
         }
       ]
     },
     {
       "field": "Innovation",
-      "count": 72,
+      "count": 92,
       "description": "AI ownership, entrepreneurship, education, strategic market creation and productive investment. Information obsolescence, technological investment cycles and innovation capabilities.",
       "papers": [
         {
@@ -1859,12 +1984,112 @@
           "order": 72,
           "slug": "the-elasticity-oriented-economy",
           "title": "The Elasticity-Oriented Economy"
+        },
+        {
+          "order": 73,
+          "slug": "beyond-equal-access-to-capital",
+          "title": "Beyond Equal Access to Capital"
+        },
+        {
+          "order": 74,
+          "slug": "the-preconditions-of-innovation",
+          "title": "The Preconditions of Innovation"
+        },
+        {
+          "order": 75,
+          "slug": "the-organizational-foundations-of-entrepreneurship",
+          "title": "The Organizational Foundations of Entrepreneurship"
+        },
+        {
+          "order": 76,
+          "slug": "the-geography-of-entrepreneurial-capital",
+          "title": "The Geography of Entrepreneurial Capital"
+        },
+        {
+          "order": 77,
+          "slug": "the-institutional-design-of-entrepreneurial-capital",
+          "title": "The Institutional Design of Entrepreneurial Capital"
+        },
+        {
+          "order": 78,
+          "slug": "the-economics-of-desire-design",
+          "title": "The Economics of Desire Design"
+        },
+        {
+          "order": 79,
+          "slug": "the-economics-of-brand-coherence",
+          "title": "The Economics of Brand Coherence"
+        },
+        {
+          "order": 80,
+          "slug": "from-niche-to-mass-market",
+          "title": "From Niche to Mass Market"
+        },
+        {
+          "order": 81,
+          "slug": "beyond-imitation",
+          "title": "Beyond Imitation"
+        },
+        {
+          "order": 82,
+          "slug": "growth-beyond-technological-progress",
+          "title": "Growth Beyond Technological Progress"
+        },
+        {
+          "order": 83,
+          "slug": "the-internalization-of-disruptive-innovation",
+          "title": "The Internalization of Disruptive Innovation"
+        },
+        {
+          "order": 84,
+          "slug": "the-economics-of-strategic-self-cannibalization",
+          "title": "The Economics of Strategic Self-Cannibalization"
+        },
+        {
+          "order": 85,
+          "slug": "the-asymmetric-economics-of-disruptive-competition",
+          "title": "The Asymmetric Economics of Disruptive Competition"
+        },
+        {
+          "order": 86,
+          "slug": "the-architecture-of-corporate-regeneration",
+          "title": "The Architecture of Corporate Regeneration"
+        },
+        {
+          "order": 87,
+          "slug": "the-economics-of-corporate-continuity",
+          "title": "The Economics of Corporate Continuity"
+        },
+        {
+          "order": 88,
+          "slug": "beyond-the-aggregate-supply-and-demand-curves",
+          "title": "Beyond the Aggregate Supply and Demand Curves"
+        },
+        {
+          "order": 89,
+          "slug": "the-architecture-of-heterogeneous-demand",
+          "title": "The Architecture of Heterogeneous Demand"
+        },
+        {
+          "order": 90,
+          "slug": "the-mutual-acceleration-of-production-and-consumption",
+          "title": "The Mutual Acceleration of Production and Consumption"
+        },
+        {
+          "order": 91,
+          "slug": "the-endogenous-transformation-of-consumer-composition",
+          "title": "The Endogenous Transformation of Consumer Composition"
+        },
+        {
+          "order": 92,
+          "slug": "from-market-equilibrium-to-market-evolution",
+          "title": "From Market Equilibrium to Market Evolution"
         }
       ]
     },
     {
       "field": "Political Economy",
-      "count": 37,
+      "count": 42,
       "description": "Taxation, occupational identity, strategic behavior, collective choice and human cooperation. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
       "papers": [
         {
@@ -2051,11 +2276,36 @@
           "order": 37,
           "slug": "inflation-anchored-from-below",
           "title": "Inflation Anchored from Below"
+        },
+        {
+          "order": 38,
+          "slug": "the-evolution-of-self-interest",
+          "title": "The Evolution of Self-Interest"
+        },
+        {
+          "order": 39,
+          "slug": "the-competitive-neutrality-of-taxation",
+          "title": "The Competitive Neutrality of Taxation"
+        },
+        {
+          "order": 40,
+          "slug": "the-origin-and-destination-of-wealth",
+          "title": "The Origin and Destination of Wealth"
+        },
+        {
+          "order": 41,
+          "slug": "the-productive-circulation-of-taxation",
+          "title": "The Productive Circulation of Taxation"
+        },
+        {
+          "order": 42,
+          "slug": "the-developmental-theory-of-optimal-taxation",
+          "title": "The Developmental Theory of Optimal Taxation"
         }
       ]
     }
   ],
-  "special_note": "350 unique papers; 52 five-paper research series; existing curated sections retained and expanded.",
+  "special_note": "450 unique papers; 72 five-paper research series; existing field placement retained and expanded.",
   "unchanged": "Existing field placement, finance spotlight and signature research retained.",
   "base_release": "2026-12-19-350-papers-r54"
 }
