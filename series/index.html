@@ -44,6 +44,30 @@ body{margin:0;background:#fdfaf6;color:#111} #site-header .wrap,.site-footer .wr
 .rs39 .r39-detail-top{background:var(--accent);color:var(--accent-contrast)}.rs39 .r39-detail-top .r39-label{color:var(--accent-contrast)}.rs39 .r39-detail-top h2{border-left-color:var(--accent-contrast)}
 .rs39 .r39-cta{background:var(--accent);color:var(--accent-contrast)}.rs39 .r39-filter-row input{accent-color:var(--accent)}.rs39 button:focus-visible,.rs39 a:focus-visible,.rs39 input:focus-visible{outline-color:var(--accent)}
 </style>
+<style id="series-explorer-sticky-r79">
+/* Explorer only: keep the selected series below the sticky site navigation. */
+#research-series.rs39{--r39-header-height:100px;--r39-sticky-offset:calc(var(--r39-header-height) + 14px)}
+#research-series.rs39 #r39-detail{scroll-margin-top:var(--r39-sticky-offset)}
+@media(min-width:1151px) and (min-height:360px){
+ #research-series.rs39 #r39-detail{
+  position:sticky;
+  top:var(--r39-sticky-offset);
+  align-self:start;
+  max-height:calc(100vh - var(--r39-sticky-offset) - 14px);
+  max-height:calc(100dvh - var(--r39-sticky-offset) - 14px);
+  overflow-x:hidden;
+  overflow-y:auto;
+  scrollbar-width:thin;
+ }
+}
+@media(max-width:1150px), (max-height:359px){
+ #research-series.rs39 #r39-detail{
+  position:static;
+  max-height:none;
+  overflow:hidden;
+ }
+}
+</style>
 </head><body><header class="site-header" id="site-header">
 <div class="header-inner wrap">
 <a aria-label="Donghyun Lee home" class="brand" href="../index.html"><span class="brand-mark">D<span class="brand-mark-sep">/</span>L<span class="brand-mark-dot">.</span></span><span class="brand-text"><strong>DONGHYUN LEE</strong><small>INDEPENDENT RESEARCH</small></span></a>
@@ -59,7 +83,7 @@ body{margin:0;background:#fdfaf6;color:#111} #site-header .wrap,.site-footer .wr
 <div class="r39-wrap"><div class="r39-hero"><div><a class="r39-back" href="../index.html#research-series">← Back to research series</a><div class="r39-kicker">RESEARCH SERIES / EXPLORER</div><h1 id="series-heading">RESEARCH SERIES<br><em>EXPLORER.</em></h1></div><div class="r39-intro"><p>A map of Donghyun Lee’s research series, organized by major fields and their thematic connections. Explore the structure, trace ideas across fields, and dive into individual studies.</p><div class="r39-hero-stats"><span><b id="r39-h-fields">6</b> FIELDS</span><span><b id="r39-h-series">82</b> SERIES</span><span><b id="r39-h-papers">410</b> PAPERS</span></div></div></div>
 <div class="r39-layout"><aside aria-label="Explorer navigation" class="r39-sidebar"><h2 class="r39-label">EXPLORE SERIES</h2><div class="r39-nav"><button aria-pressed="true" data-mode="tree" type="button">Thematic Map</button><button aria-pressed="false" data-mode="list" type="button">All Series <span id="r39-all-count">(82)</span></button><a href="../research/index.html">Full Research Library ↗</a></div><h2 class="r39-label">FILTER BY RESEARCH FIELD</h2><div id="r39-filters"></div><button class="r39-reset" id="r39-reset" type="button">Clear filters</button><h2 class="r39-label">AT A GLANCE</h2><div id="r39-glance"></div></aside>
 <div class="r39-center"><div class="r39-mapbar"><h2 class="r39-label" id="r39-map-title">THEMATIC MAP / RESEARCH SERIES TREE</h2><div class="r39-controls" id="r39-expand-controls"><button id="r39-expand" type="button">Expand all +</button><button id="r39-collapse" type="button">Collapse all −</button></div></div><div class="r39-search"><label class="r39-sr" for="r39-search">Search research series or papers</label><input id="r39-search" placeholder="Search series, papers, or keywords…" type="search"><span id="r39-results" role="status"></span></div><div id="r39-map"></div><noscript><p>Enable JavaScript to explore the interactive map. Browse the series directly:</p><ul><li><a href="purpose-bound-money.html">Purpose-Bound Money</a></li><li><a href="precision-monetary-policy.html">Precision Monetary Policy</a></li><li><a href="sovereign-debt-resets.html">Sovereign Debt Resets</a></li><li><a href="central-bank-equity-intervention.html">Central Bank Equity Intervention</a></li><li><a href="economics-of-ai-monetization.html">The Economics of AI Monetization</a></li><li><a href="economics-of-human-nature.html">The Economics of Human Nature</a></li><li><a href="the-theory-of-optimal-monetary-control.html">The Theory of Optimal Monetary Control</a></li><li><a href="the-economics-of-public-capital-accumulation.html">The Economics of Public Capital Accumulation</a></li><li><a href="the-architecture-of-financial-guarantees.html">The Architecture of Financial Guarantees</a></li><li><a href="breaking-the-chain-of-poverty.html">Breaking the Chain of Poverty</a></li><li><a href="the-economics-of-redistributive-pensions.html">The Economics of Redistributive Pensions</a></li><li><a href="the-economics-of-inclusive-entrepreneurship.html">The Economics of Inclusive Entrepreneurship</a></li><li><a href="the-economics-of-a-flourishing-life.html">The Economics of a Flourishing Life</a></li><li><a href="the-economics-of-education-and-growth.html">The Economics of Education and Growth</a></li><li><a href="beyond-the-laws-of-supply-and-demand.html">Beyond the Laws of Supply and Demand</a></li><li><a href="the-ownership-architecture-of-the-ai-economy.html">The Ownership Architecture of the AI Economy</a></li><li><a href="from-industrial-accumulation-to-global-orchestration.html">From Industrial Accumulation to Global Orchestration</a></li><li><a href="the-economics-of-taxation-beyond-monetary-incentives.html">The Economics of Taxation Beyond Monetary Incentives</a></li><li><a href="the-new-architecture-of-welfare-delivery.html">The New Architecture of Welfare Delivery</a></li><li><a href="beyond-carbon-taxation.html">Beyond Carbon Taxation</a></li><li><a href="the-economics-of-optimal-globalization.html">The Economics of Optimal Globalization</a></li><li><a href="the-countercyclical-investment-state.html">The Countercyclical Investment State</a></li><li><a href="beyond-zero-sum-economics.html">Beyond Zero-Sum Economics</a></li><li><a href="beyond-private-insurance.html">Beyond Private Insurance</a></li><li><a href="the-economics-of-self-invalidating-information.html">The Economics of Self-Invalidating Information</a></li><li><a href="beyond-incentive-economics.html">Beyond Incentive Economics</a></li><li><a href="beyond-moving-to-opportunity.html">Beyond Moving to Opportunity</a></li><li><a href="the-inflation-decelerator.html">The Inflation Decelerator</a></li><li><a href="beyond-scalar-optimization.html">Beyond Scalar Optimization</a></li><li><a href="the-economics-of-coordinated-adjustment.html">The Economics of Coordinated Adjustment</a></li><li><a href="beyond-income-redistribution.html">Beyond Income Redistribution</a></li><li><a href="the-portfolio-architecture-of-global-money.html">The Portfolio Architecture of Global Money</a></li><li><a href="the-economics-of-strategic-retrenchment.html">The Economics of Strategic Retrenchment</a></li><li><a href="beyond-the-business-cycle.html">Beyond the Business Cycle</a></li><li><a href="from-cost-reduction-to-capability-expansion.html">From Cost Reduction to Capability Expansion</a></li><li><a href="the-economics-of-sequential-policy-architecture.html">The Economics of Sequential Policy Architecture</a></li><li><a href="the-origins-of-investment.html">The Origins of Investment</a></li><li><a href="beyond-economic-efficiency.html">Beyond Economic Efficiency</a></li><li><a href="reimagining-the-luxury-society.html">Reimagining the Luxury Society</a></li><li><a href="the-unequal-transmission-of-economic-booms.html">The Unequal Transmission of Economic Booms</a></li><li><a href="the-production-of-shared-prosperity.html">The Production of Shared Prosperity</a></li><li><a href="the-intergenerational-pension-architecture.html">The Intergenerational Pension Architecture</a></li><li><a href="beyond-the-laffer-curve.html">Beyond the Laffer Curve</a></li><li><a href="the-unrealized-economy.html">The Unrealized Economy</a></li><li><a href="the-progressive-consumption-society.html">The Progressive Consumption Society</a></li><li><a href="from-sovereign-debt-to-sovereign-equity.html">From Sovereign Debt to Sovereign Equity</a></li><li><a href="sovereign-counterassets.html">Sovereign Counterassets</a></li><li><a href="the-federal-reserve-and-the-future-of-global-stability.html">The Federal Reserve and the Future of Global Stability</a></li><li><a href="financing-the-future-without-debt.html">Financing the Future without Debt</a></li><li><a href="beyond-debt-based-money.html">Beyond Debt-Based Money</a></li><li><a href="the-geography-of-educational-excellence.html">The Geography of Educational Excellence</a></li><li><a href="connecting-to-opportunity.html">Connecting to Opportunity</a></li><li><a href="the-multiple-foundations-of-economic-growth.html">The Multiple Foundations of Economic Growth</a></li><li><a href="the-corporate-foundations-of-macroeconomics.html">The Corporate Foundations of Macroeconomics</a></li><li><a href="the-national-employment-and-venture-platform.html">The National Employment and Venture Platform</a></li><li><a href="beyond-contractionary-monetary-policy.html">Beyond Contractionary Monetary Policy</a></li><li><a href="the-upper-bound-of-monetary-policy.html">The Upper Bound of Monetary Policy</a></li><li><a href="beyond-shifting-curves.html">Beyond Shifting Curves</a></li><li><a href="beyond-zero.html">Beyond Zero</a></li><li><a href="high-frequency-monetary-policy.html">High-Frequency Monetary Policy</a></li><li><a href="the-endogenous-limits-of-inflation.html">The Endogenous Limits of Inflation</a></li><li><a href="the-psychological-limits-of-inflation.html">The Psychological Limits of Inflation</a></li></ul></noscript></div>
-<aside aria-label="Selected research series" aria-live="polite" class="r39-detail" id="r39-detail"></aside></div></div></section></main><footer class="site-footer"><div class="wrap footer-upper">
+<aside aria-label="Selected research series" aria-live="polite" class="r39-detail" id="r39-detail" tabindex="0"></aside></div></div></section></main><footer class="site-footer"><div class="wrap footer-upper">
 <div class="footer-identity"><div class="footer-wordmark">DL<span>.</span></div><p>Independent research on money, institutions, development, and the future of economic coordination.</p></div>
 <div class="footer-links"><span class="eyebrow light">EXPLORE</span><a href="../research/index.html">Research archive</a><a href="../index.html#reading-guide">Reading guide</a><a href="../index.html#themes">Research areas</a><a href="../index.html#about">About the author</a><a href="../index.html#ai-reading-guide">AI reading guide</a></div>
 <div class="footer-links"><span class="eyebrow light">CONNECT</span><a href="mailto:philip0604@gmail.com">philip0604@gmail.com</a><a href="../index.html#reading-guide">Reading guide</a><span class="footer-disclaimer">Research manuscripts are shared for discussion and are not presented as peer-reviewed publications.</span></div>
@@ -74,4 +98,30 @@ $('r39-filters').addEventListener('change',e=>{if(e.target.matches('input')){e.t
 // Read the maintained site manifest on a deployed site; embedded copy allows offline previews.
 if(location.protocol==='https:'||location.protocol==='http:'){fetch('../assets/data/research-series.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(!d||!Array.isArray(d.series)||!d.series.length)return;rows=d.series.map(x=>({...x,subtheme:x.subtheme||subMap.get(x.slug)||x.category}));summaries();render();}).catch(()=>{});}
 })();
-</script></body></html>
+</script><script id="series-explorer-sticky-script-r79">
+(()=>{'use strict';
+ const root=document.getElementById('research-series'),header=document.getElementById('site-header'),panel=document.getElementById('r39-detail');
+ if(!root||!panel)return;
+ function syncHeader(){
+  const height=header?Math.ceil(header.getBoundingClientRect().height):0;
+  root.style.setProperty('--r39-header-height',Math.max(0,height)+'px');
+ }
+ syncHeader();
+ window.addEventListener('resize',syncHeader,{passive:true});
+ window.addEventListener('load',syncHeader,{once:true});
+ if(header&&typeof ResizeObserver==='function'){
+  const observer=new ResizeObserver(syncHeader);
+  observer.observe(header);
+ }
+ // Replacing the selected series must not inherit the previous series' inner scroll.
+ let selectedTitle=panel.querySelector('.r39-detail-top h2')?.textContent||'';
+ if(typeof MutationObserver==='function'){
+  const observer=new MutationObserver(()=>{
+   const nextTitle=panel.querySelector('.r39-detail-top h2')?.textContent||'';
+   if(nextTitle!==selectedTitle){panel.scrollTop=0;selectedTitle=nextTitle;}
+  });
+  observer.observe(panel,{childList:true});
+ }
+})();
+</script>
+</body></html>

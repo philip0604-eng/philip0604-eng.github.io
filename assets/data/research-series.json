@@ -9,7 +9,7 @@
       "title": "Purpose-Bound Money",
       "category": "MONETARY DESIGN",
       "theme": "Monetary Architecture",
-      "desc": "How targeted purchasing rights reshape labor, competition, monetary issuance, and economic behavior.",
+      "desc": "Examines how purpose-bound purchasing rights shape worker mobility, firm entry and the allocation of money. It connects issuance discipline and household behavior to the transition toward programmable monetary claims.",
       "intro": "This sequence examines money as a set of enforceable economic rights rather than solely a universally spendable balance. It moves from labor allocation and competitive markets through issuance discipline, behavioral decision-making and the practical transition to programmable claims.",
       "angle": "The five papers ask whether more precise spending rights can increase real access without disguising fiscal liabilities or constraining choice unnecessarily. Their shared challenge is to connect institutional restrictions to productive capacity, market incentives and observable welfare.",
       "papers": [
@@ -55,7 +55,7 @@
       "title": "Precision Monetary Policy",
       "category": "MONETARY POLICY",
       "theme": "Monetary Architecture",
-      "desc": "A more granular framework for capital allocation, nonbank finance, distribution, information, and policy timing.",
+      "desc": "Explores a more precise approach to monetary transmission through capital allocation, nonbank credit, distributional effects, information and policy timing, accounting for differences across households and firms.",
       "intro": "A single policy rate reaches an economy through highly unequal balance sheets, markets and contracting horizons. These studies investigate how the monetary-policy toolkit can account for differences in the allocation of capital, nonbank credit supply, household exposure, policy information and the timing of rate transmission.",
       "angle": "Together the papers distinguish useful policy granularity from institutional complexity for its own sake. Precision is justified only when better targeting produces measurable benefits after fiscal, informational and financial-stability costs.",
       "papers": [
@@ -101,7 +101,7 @@
       "title": "Sovereign Debt Resets",
       "category": "SOVEREIGN DEBT",
       "theme": "Fiscal & Financial Stability",
-      "desc": "New approaches to debt redemption, issuance rights, inflation control, and fiscal resilience.",
+      "desc": "Examines proposed mechanisms for sovereign debt redemption, international monetary issuance rights, the protection of real purchasing power and the conditions under which debt resets might improve fiscal resilience.",
       "intro": "Sovereign debt management is not simply a matter of reducing the reported stock of government bonds. Debt intervention changes the composition of public liabilities, the availability of safe collateral, monetary implementation and the incentives of creditors and governments.",
       "angle": "This sequence builds from real purchasing-power safeguards to precautionary fiscal reserves, cross-country issuance rights, strategic debt restructuring and the accounting economics of redemption. It treats crisis programs as conditional instruments rather than promises of costless relief.",
       "papers": [
@@ -147,7 +147,7 @@
       "title": "Central Bank Equity Intervention",
       "category": "FINANCIAL STABILITY",
       "theme": "Fiscal & Financial Stability",
-      "desc": "From lender-of-last-resort functions to public equity support, contagion control, and rescue incentives.",
+      "desc": "Explores whether central banks could supplement lender-of-last-resort functions with public equity support, examining financial contagion, rescue incentives, public ownership and safeguards against distorted incentives.",
       "intro": "Emergency liquidity provision cannot always repair the capital losses that threaten the continuity of banking and payment functions. This sequence treats temporary public equity participation as a distinct, fiscally accountable crisis instrument and studies its consequences across networks, incentives, ownership and monetary operations.",
       "angle": "The five articles follow an intervention from initial diagnosis through systemic capital allocation, security valuation and exit, bank incentives, and the institutional division between central-bank liquidity and public fiscal risk-bearing.",
       "papers": [
@@ -193,7 +193,7 @@
       "title": "The Economics of AI Monetization",
       "category": "AI ECONOMICS",
       "theme": "Innovation",
-      "desc": "Portal economies, subscriptions, software, finance, and enterprise adoption in the age of AI.",
+      "desc": "Examines five distinct AI revenue architectures spanning portals, subscriptions, software, finance and enterprise applications, exploring how durable products and adoption can convert AI capabilities into economic value.",
       "intro": "As artificial intelligence becomes an expensive general-purpose input, its economic future depends on durable products and transactions through which users, suppliers and institutions capture genuine value. The series analyzes five different revenue architectures rather than treating model usage as a single undifferentiated market.",
       "angle": "Each paper asks what the firm actually sells, who supplies complementary assets, how the contract captures incremental value, and what safeguards protect customers and competitive markets. The sequence moves from consumer discovery and cultural subscriptions to workspaces, financial intermediation and customized enterprise systems.",
       "papers": [
@@ -239,7 +239,7 @@
       "title": "The Economics of Human Nature",
       "category": "HUMAN NATURE",
       "theme": "Political Economy",
-      "desc": "The expansive self, empathy, purpose, cooperation, and the institutionalization of human goodness.",
+      "desc": "Examines how empathy, human purpose and cooperation coexist with self-interest, exploring how scarcity, social distance and institutional arrangements might shape the expression of concern for other people.",
       "intro": "Human economic behavior cannot be understood by reading self-interest directly from the observed allocation of money and effort. These studies distinguish latent concern for others from the scarcity, social distance, obligations and competitive institutions that shape how that concern is expressed.",
       "angle": "The sequence builds an economic account of expansive preferences, empathy, meaningful contribution, the evolution of cooperation and institutional arrangements that make helping feasible without assuming universal benevolence. It combines social preferences and evolutionary games with household, labor and public economics.",
       "papers": [
@@ -285,7 +285,7 @@
       "title": "The Theory of Optimal Monetary Control",
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
-      "desc": "Interest rates, direct monetary intervention, stabilization reserves and purpose-oriented allocation.",
+      "desc": "Examines the limits of interest-rate policy and the potential role of direct monetary intervention, stabilization reserves and purpose-oriented allocation in designing a coordinated framework for monetary control.",
       "intro": "Interest rates, direct monetary intervention, stabilization reserves and purpose-oriented allocation.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -331,7 +331,7 @@
       "title": "The Economics of Public Capital Accumulation",
       "category": "FISCAL & FINANCIAL STABILITY",
       "theme": "Fiscal & Financial Stability",
-      "desc": "Tax-funded public wealth, optimal taxation, sovereign investment, hedging and fiscal withdrawals.",
+      "desc": "Examines the accumulation of tax-funded public wealth through optimal taxation, sovereign investment, hedging and fiscal withdrawals, considering how public capital returns could diversify government financing.",
       "intro": "Tax-funded public wealth, optimal taxation, sovereign investment, hedging and fiscal withdrawals.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -377,7 +377,7 @@
       "title": "The Architecture of Financial Guarantees",
       "category": "FISCAL & FINANCIAL STABILITY",
       "theme": "Fiscal & Financial Stability",
-      "desc": "Human entitlement, countercyclical credit guarantees, enterprise continuity and international risk sharing.",
+      "desc": "Explores financial guarantees as an alternative to access based only on creditworthiness, examining countercyclical protection, enterprise continuity, international risk sharing and monetary arrangements.",
       "intro": "Human entitlement, countercyclical credit guarantees, enterprise continuity and international risk sharing.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -423,7 +423,7 @@
       "title": "Breaking the Chain of Poverty",
       "category": "INEQUALITY",
       "theme": "Inequality",
-      "desc": "Institutional responses to disadvantage from childhood through education, employment, low earnings and retirement.",
+      "desc": "Examines how economic disadvantage can persist from childhood through education, unemployment, low earnings and retirement, and explores institutional responses designed to interrupt these interconnected risks.",
       "intro": "Institutional responses to disadvantage from childhood through education, employment, low earnings and retirement.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -469,7 +469,7 @@
       "title": "The Economics of Redistributive Pensions",
       "category": "INEQUALITY",
       "theme": "Inequality",
-      "desc": "Compulsory investment, need-sensitive retirement entitlements, incentives and automation.",
+      "desc": "Explores pension architectures beyond individual contributions through compulsory investment, need-sensitive retirement entitlements and incentive design, particularly as automation reshapes labor and pension finance.",
       "intro": "Compulsory investment, need-sensitive retirement entitlements, incentives and automation.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -515,7 +515,7 @@
       "title": "The Economics of Inclusive Entrepreneurship",
       "category": "INNOVATION",
       "theme": "Innovation",
-      "desc": "Public entrepreneurship platforms, credit guarantees, entry coordination, shared services and productive transition.",
+      "desc": "Explores public entrepreneurship platforms, credit guarantees, coordinated market entry and shared business infrastructure, examining how these institutions might widen access to productive entrepreneurial activity.",
       "intro": "Public entrepreneurship platforms, credit guarantees, entry coordination, shared services and productive transition.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -561,7 +561,7 @@
       "title": "The Economics of a Flourishing Life",
       "category": "INEQUALITY",
       "theme": "Inequality",
-      "desc": "Cultural access, family experiences, ecological capital, shared leisure and spiritual well-being.",
+      "desc": "Examines the economic institutions that might broaden access to culture, family experiences, ecological amenities, shared leisure and spiritual well-being, treating quality of life as a distinct dimension of prosperity.",
       "intro": "Cultural access, family experiences, ecological capital, shared leisure and spiritual well-being.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -607,7 +607,7 @@
       "title": "The Economics of Education and Growth",
       "category": "INNOVATION",
       "theme": "Innovation",
-      "desc": "The economic returns to mathematics, engineering, economics, management and humanistic knowledge.",
+      "desc": "Examines the differentiated economic contributions of mathematics, engineering, economics, management and humanistic education, exploring how diverse forms of knowledge might support innovation and growth.",
       "intro": "The economic returns to mathematics, engineering, economics, management and humanistic knowledge.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -653,7 +653,7 @@
       "title": "Beyond the Laws of Supply and Demand",
       "category": "INNOVATION",
       "theme": "Innovation",
-      "desc": "A managerial perspective on consumer valuation, strategic prices, production, market creation and equilibrium.",
+      "desc": "Explores how firms shape consumer valuation, pricing, production and market creation, examining whether strategic choices can alter perceived value and market equilibrium beyond conventional supply and demand analysis.",
       "intro": "A managerial perspective on consumer valuation, strategic prices, production, market creation and equilibrium.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -699,7 +699,7 @@
       "title": "The Ownership Architecture of the AI Economy",
       "category": "INNOVATION",
       "theme": "Innovation",
-      "desc": "Independent capital, strategic financial ownership, sovereign equity, social dividends and competition.",
+      "desc": "Examines the ownership of AI capital through independent financing, strategic financial stakes and sovereign shareholding, exploring competition and social dividends as potential channels for sharing economic returns.",
       "intro": "Independent capital, strategic financial ownership, sovereign equity, social dividends and competition.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -745,7 +745,7 @@
       "title": "From Industrial Accumulation to Global Orchestration",
       "category": "GLOBAL DEVELOPMENT",
       "theme": "Global Development",
-      "desc": "Distributed enterprise networks, knowledge circulation, global talent matching and industrial convergence.",
+      "desc": "Explores alternatives to conventional industrialization through globally assembled enterprises, distributed production, knowledge circulation and talent matching, examining pathways toward industrial convergence.",
       "intro": "Distributed enterprise networks, knowledge circulation, global talent matching and industrial convergence.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -791,7 +791,7 @@
       "title": "The Economics of Taxation Beyond Monetary Incentives",
       "category": "POLITICAL ECONOMY",
       "theme": "Political Economy",
-      "desc": "Tax resistance, status-based work, strategic investment, revenue curves and productive public expenditure.",
+      "desc": "Explores tax resistance, status-based labor supply and corporate strategic investment, examining how nonmonetary motivations and productive public expenditure may alter the design of optimal taxation.",
       "intro": "Tax resistance, status-based work, strategic investment, revenue curves and productive public expenditure.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -837,7 +837,7 @@
       "title": "The New Architecture of Welfare Delivery",
       "category": "INEQUALITY",
       "theme": "Inequality",
-      "desc": "Purpose-bound entitlements through existing payments, personalized support, provider networks and stabilization.",
+      "desc": "Explores the delivery of personalized, purpose-bound social entitlements through existing payment systems and provider networks, examining welfare distribution, access and the potential for macroeconomic stabilization.",
       "intro": "Purpose-bound entitlements through existing payments, personalized support, provider networks and stabilization.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -883,7 +883,7 @@
       "title": "Beyond Carbon Taxation",
       "category": "GLOBAL DEVELOPMENT",
       "theme": "Global Development",
-      "desc": "Historical asymmetry, international profit levies, green technology access and enforceable standards.",
+      "desc": "Examines historical differences in green industrialization, international corporate profit levies, technology diffusion and enforceable environmental standards as components of a coordinated climate policy framework.",
       "intro": "Historical asymmetry, international profit levies, green technology access and enforceable standards.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -929,7 +929,7 @@
       "title": "The Economics of Optimal Globalization",
       "category": "GLOBAL DEVELOPMENT",
       "theme": "Global Development",
-      "desc": "Geoeconomic fragmentation, opening speed, industrial incubation, trade diversion and conditional integration.",
+      "desc": "Studies geoeconomic fragmentation, industrial incubation and the appropriate speed of market opening. It considers trade diversion and conditional integration as routes toward a more developmental global trade order.",
       "intro": "Geoeconomic fragmentation, opening speed, industrial incubation, trade diversion and conditional integration.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -975,7 +975,7 @@
       "title": "The Countercyclical Investment State",
       "category": "FISCAL & FINANCIAL STABILITY",
       "theme": "Fiscal & Financial Stability",
-      "desc": "Pre-funded two-sided sovereign investment, capital flows, public wealth, portfolio intervention and crisis resilience.",
+      "desc": "Examines pre-funded sovereign investment, two-sided portfolio intervention and the management of capital flows, exploring how accumulated public wealth might strengthen financial stability during economic crises.",
       "intro": "Pre-funded two-sided sovereign investment, capital flows, public wealth, portfolio intervention and crisis resilience.",
       "angle": "Five independent working papers examine the institutional mechanisms, their limits and conditions for implementation. Numerical scenarios are illustrative unless the manuscript explicitly reports observed evidence.",
       "papers": [
@@ -1022,7 +1022,7 @@
       "category": "GLOBAL DEVELOPMENT",
       "theme": "Global Development",
       "subtheme": "Housing and spatial opportunity",
-      "desc": "Producing new opportunities through affordable housing, planned settlements, transport connectivity and revolving public development capital.",
+      "desc": "Explores how affordable housing, planned settlements, transport connectivity and revolving public development capital might create new economic opportunities rather than merely redistribute existing ones.",
       "intro": "Producing new opportunities through affordable housing, planned settlements, transport connectivity and revolving public development capital.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1069,7 +1069,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Health insurance and access",
-      "desc": "Collective catastrophic medical protection, automatic entitlement, national risk funds and the redesign of private insurance.",
+      "desc": "Examines collective catastrophic medical protection, automatic coverage and national medical risk funds, considering how private insurance could be reorganized around broader risk sharing and durable access to care.",
       "intro": "Collective catastrophic medical protection, automatic entitlement, national risk funds and the redesign of private insurance.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1116,7 +1116,7 @@
       "category": "INNOVATION",
       "theme": "Innovation",
       "subtheme": "Information and investment cycles",
-      "desc": "How accurate information can lose decision validity as collective investment changes opportunities, capacity and financial returns.",
+      "desc": "Examines how initially accurate information may lose its decision value when rational imitation and collective investment alter opportunities, capacity and returns, with implications for technology investment bubbles.",
       "intro": "How accurate information can lose decision validity as collective investment changes opportunities, capacity and financial returns.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1163,7 +1163,7 @@
       "category": "INNOVATION",
       "theme": "Innovation",
       "subtheme": "Innovation capabilities and institutions",
-      "desc": "Moving beyond tax incentives to organizational capabilities, shared technological infrastructure and adaptive innovation policy.",
+      "desc": "Examines the limits of tax-based innovation incentives, exploring organizational capabilities, corporate life-cycle taxation and shared technological infrastructure as components of adaptive innovation policy.",
       "intro": "Moving beyond tax incentives to organizational capabilities, shared technological infrastructure and adaptive innovation policy.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1210,7 +1210,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Education and spatial opportunity",
-      "desc": "Expanding educational access without residential relocation through connectivity, institutional diffusion and regional school networks.",
+      "desc": "Explores how educational access might expand without residential relocation, through connectivity, technology transfer, school networks and institutional diffusion that could narrow regional disparities in opportunity.",
       "intro": "Expanding educational access without residential relocation through connectivity, institutional diffusion and regional school networks.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1257,7 +1257,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Inflation and monetary stabilization",
-      "desc": "Sector-specific excess-profit taxation, purpose-matched purchasing power and payment-based welfare delivery as conditional stabilization instruments.",
+      "desc": "Studies whether taxation of inflationary excess profits, sector-specific purchasing power and purpose-bound welfare payments could moderate prices while protecting access to essentials and preserving productive capacity.",
       "intro": "Sector-specific excess-profit taxation, purpose-matched purchasing power and payment-based welfare delivery as conditional stabilization instruments.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1304,7 +1304,7 @@
       "category": "POLITICAL ECONOMY",
       "theme": "Political Economy",
       "subtheme": "Welfare criteria and institutional change",
-      "desc": "Independent social objectives, third-factor innovation, non-compensatory welfare and the expansion of feasible economic outcomes.",
+      "desc": "Examines economic objectives that cannot be reduced to a single measure, exploring third-factor innovation, non-compensatory welfare and the expansion of feasible outcomes to support simultaneous prosperity.",
       "intro": "Independent social objectives, third-factor innovation, non-compensatory welfare and the expansion of feasible economic outcomes.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1351,7 +1351,7 @@
       "category": "GLOBAL DEVELOPMENT",
       "theme": "Global Development",
       "subtheme": "International adjustment and resilience",
-      "desc": "Coordinated commodity prices and exchange rates, productive expectations, adaptation and international arrangements to limit stagflation.",
+      "desc": "Examines how coordinated adjustment of commodity prices and exchange rates, productive expectations and institutional adaptation might mitigate stagflation and improve the management of international economic shocks.",
       "intro": "Coordinated commodity prices and exchange rates, productive expectations, adaptation and international arrangements to limit stagflation.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1398,7 +1398,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Professional services and access",
-      "desc": "Sharing professional human capital through medical and legal service networks, career-long contributions and prospective institutional reform.",
+      "desc": "Examines how professional human capital could be shared through medical and legal service networks, career-long contributions and generational institutional reform, extending redistribution beyond monetary transfers.",
       "intro": "Sharing professional human capital through medical and legal service networks, career-long contributions and prospective institutional reform.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1445,7 +1445,7 @@
       "category": "FISCAL & FINANCIAL STABILITY",
       "theme": "Fiscal & Financial Stability",
       "subtheme": "International money and reserve systems",
-      "desc": "Diversified reserve currencies, enforceable monetary claims, separately funded international liquidity and the proposed Global Reserve Bank.",
+      "desc": "Explores diversified reserve currencies, enforceable international monetary claims and separately funded cross-border liquidity, examining dynamic reserve allocation and the proposed Global Reserve Bank.",
       "intro": "Diversified reserve currencies, enforceable monetary claims, separately funded international liquidity and the proposed Global Reserve Bank.",
       "angle": "Five independent working papers examine the proposed mechanisms, implementation conditions and limitations. Numerical illustrations are synthetic unless the original manuscript explicitly identifies observed evidence.",
       "papers": [
@@ -1492,7 +1492,7 @@
       "category": "FISCAL & FINANCIAL STABILITY",
       "theme": "Fiscal & Financial Stability",
       "subtheme": "Adjustment and productive renewal",
-      "desc": "Selective fiscal adjustment, corporate liquidity, productive renewal and recovery-oriented international assistance.",
+      "desc": "Examines selective fiscal adjustment, the protection of welfare and corporate liquidity under monetary tightening, exploring productive renewal during recessions and recovery-oriented international assistance.",
       "intro": "Selective fiscal adjustment, corporate liquidity, productive renewal and recovery-oriented international assistance.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1539,7 +1539,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Preventive macroeconomic stabilization",
-      "desc": "Preventive capacity formation, sectoral bottlenecks, reinvestment and employment-preserving stabilization.",
+      "desc": "Explores how preventive investment, supply expansion and the reinvestment of prosperity might reduce recurring instability. It considers sectoral bottlenecks and alternatives to employment-reducing stabilization.",
       "intro": "Preventive capacity formation, sectoral bottlenecks, reinvestment and employment-preserving stabilization.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1586,7 +1586,7 @@
       "category": "INNOVATION",
       "theme": "Innovation",
       "subtheme": "Firm capabilities and organization",
-      "desc": "Rethinking the nature, growth and social purpose of the firm through capabilities, organization and diversification.",
+      "desc": "Explores the firm as a collection of capabilities, examining organizational learning, scalable structures and strategic diversification as mechanisms of growth and value creation beyond cost reduction alone.",
       "intro": "Rethinking the nature, growth and social purpose of the firm through capabilities, organization and diversification.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1633,7 +1633,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Expectations and policy design",
-      "desc": "Anticipatory policy design, expectation-driven market dynamics, disclosure calendars and institutional readiness.",
+      "desc": "Examines how anticipatory policy design, disclosure schedules and expectations influence supply and demand. It evaluates the timing and sequencing of interventions in relation to institutional readiness.",
       "intro": "Anticipatory policy design, expectation-driven market dynamics, disclosure calendars and institutional readiness.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1680,7 +1680,7 @@
       "category": "INNOVATION",
       "theme": "Innovation",
       "subtheme": "Investment opportunities and fiscal competition",
-      "desc": "Opportunity formation, corporate capability, fiscal competition and the limits of tax-induced investment.",
+      "desc": "Examines where investment opportunities originate, how corporate capabilities shape investment decisions and why fiscal competition may be limited, exploring policies that create rather than merely attract capital.",
       "intro": "Opportunity formation, corporate capability, fiscal competition and the limits of tax-induced investment.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1727,7 +1727,7 @@
       "category": "POLITICAL ECONOMY",
       "theme": "Political Economy",
       "subtheme": "Welfare measurement and value creation",
-      "desc": "Value creation, measurement asymmetry, invisible welfare and the expansion of human capabilities.",
+      "desc": "Explores measurement asymmetries, invisible welfare and capability creation, examining how value-oriented investment might expand economic and human possibilities beyond the conventional objective of cost minimization.",
       "intro": "Value creation, measurement asymmetry, invisible welfare and the expansion of human capabilities.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1774,7 +1774,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Experiential welfare and access",
-      "desc": "Experiential welfare, spare service capacity, anticipatory investment and privacy-preserving progressive access.",
+      "desc": "Explores how spare service capacity, anticipatory investment and privacy-preserving access could extend cultural, leisure and luxury experiences while maintaining service quality and voluntary participation.",
       "intro": "Experiential welfare, spare service capacity, anticipatory investment and privacy-preserving progressive access.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1821,7 +1821,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Distribution and inflation",
-      "desc": "Unequal income transmission, household exclusion, corporate inflation exposure and sustainable expansion.",
+      "desc": "Investigates why the gains from expansion may reach firms and households unevenly, how exclusion and inflation exposure can weaken economic booms, and what conditions might sustain more broadly shared prosperity.",
       "intro": "Unequal income transmission, household exclusion, corporate inflation exposure and sustainable expansion.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1868,7 +1868,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Productive welfare and essential goods",
-      "desc": "Public capital, economies of scale and the joint production of profit and equal-quality social welfare.",
+      "desc": "Examines how public capital, economies of scale and the joint production of profit and social welfare might address unmet demand through separate access channels offering goods and services of equal quality.",
       "intro": "Public capital, economies of scale and the joint production of profit and equal-quality social welfare.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1915,7 +1915,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Intergenerational retirement security",
-      "desc": "Real retirement parity, cash-and-service contracts, public capital and sustainable intergenerational security.",
+      "desc": "Explores retirement security through cash and service entitlements, public capital and productive welfare, examining how real living standards might be protected across generations amid demographic change.",
       "intro": "Real retirement parity, cash-and-service contracts, public capital and sustainable intergenerational security.",
       "angle": "Five independent working papers develop conditional theoretical mechanisms, institutional safeguards and prospective empirical tests. Numerical exercises are illustrative rather than observed causal estimates.",
       "papers": [
@@ -1962,7 +1962,7 @@
       "category": "POLITICAL ECONOMY",
       "theme": "Political Economy",
       "subtheme": "Tax incidence and income formation",
-      "desc": "Progressive taxation, compensation bargaining, endogenous tax bases and consolidated fiscal incidence.",
+      "desc": "Examines how progressive taxation interacts with income preservation, compensation bargaining and endogenous tax bases, exploring fiscal spillovers and optimal taxation when earnings can adjust strategically.",
       "intro": "Progressive taxation, compensation bargaining, endogenous tax bases and consolidated fiscal incidence.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2009,7 +2009,7 @@
       "category": "INNOVATION",
       "theme": "Innovation",
       "subtheme": "Market creation and capabilities",
-      "desc": "Knowledge realization, niche markets, capability recombination and prosperity without relying exclusively on technological breakthroughs.",
+      "desc": "Investigates unrealized economic value in existing knowledge, niche markets and combinations of capabilities, exploring how market creation might support prosperity and fiscal sustainability without major breakthroughs.",
       "intro": "Knowledge realization, niche markets, capability recombination and prosperity without relying exclusively on technological breakthroughs.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2056,7 +2056,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Progressive consumption and access",
-      "desc": "A two-sided system of consumer price adjustments, cultural access, personalized payment infrastructure and fiscal recycling.",
+      "desc": "Examines progressive adjustments to consumer prices, positive and negative consumption taxes, personalized payment infrastructure and fiscal recycling as possible means of expanding cultural and material access.",
       "intro": "A two-sided system of consumer price adjustments, cultural access, personalized payment infrastructure and fiscal recycling.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2103,7 +2103,7 @@
       "category": "FISCAL & FINANCIAL STABILITY",
       "theme": "Fiscal & Financial Stability",
       "subtheme": "Sovereign capital markets",
-      "desc": "Dual sovereign financing, sectoral residual claims, public capital returns and the conditional retirement of public debt.",
+      "desc": "Explores dual sovereign financing through traditional debt and sectoral equity claims, examining public capital returns, growth-related fiscal revenue and the conditions for retiring existing public debt.",
       "intro": "Dual sovereign financing, sectoral residual claims, public capital returns and the conditional retirement of public debt.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2150,7 +2150,7 @@
       "category": "FISCAL & FINANCIAL STABILITY",
       "theme": "Fiscal & Financial Stability",
       "subtheme": "Public assets and fiscal resilience",
-      "desc": "Public investment value capture, asset-liability matching, compounding fiscal returns and debt sustainability.",
+      "desc": "Examines how public investment returns, asset-liability matching and the compounding of fiscal assets might offset sovereign obligations, reframing debt sustainability in relation to accumulated public wealth.",
       "intro": "Public investment value capture, asset-liability matching, compounding fiscal returns and debt sustainability.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2197,7 +2197,7 @@
       "category": "GLOBAL DEVELOPMENT",
       "theme": "Global Development",
       "subtheme": "International monetary governance",
-      "desc": "Humanitarian issuance, sovereign stabilization, monetary trust and independent governance under proposed statutory authority.",
+      "desc": "Explores proposed humanitarian monetary issuance, sovereign stabilization and alternatives to conditional assistance, examining global monetary trust and independent central-bank governance under statutory authority.",
       "intro": "Humanitarian issuance, sovereign stabilization, monetary trust and independent governance under proposed statutory authority.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2244,7 +2244,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Productive monetary issuance",
-      "desc": "Non-repayable productive monetary grants, industrial capacity, project selection, resource constraints and central bank accountability.",
+      "desc": "Explores non-repayable monetary grants for productive projects that markets undersupply, examining project selection, industrial capacity, resource constraints, inflation risks and developmental central-bank governance.",
       "intro": "Non-repayable productive monetary grants, industrial capacity, project selection, resource constraints and central bank accountability.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2291,7 +2291,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Innovation-linked monetary creation",
-      "desc": "Credit and debt accumulation, supply-linked monetary headroom, optimal issuance and broad household capital formation.",
+      "desc": "Studies how money and debt accumulate asymmetrically and how innovation might expand monetary capacity. It considers optimal issuance, dual financing channels and broader household access to productive capital.",
       "intro": "Credit and debt accumulation, supply-linked monetary headroom, optimal issuance and broad household capital formation.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2338,7 +2338,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Regional educational opportunity",
-      "desc": "Comprehensive schools, quality-preserving competition, progressive finance and evaluation of regional educational access.",
+      "desc": "Explores comprehensive schools, quality-preserving competition and progressive funding as means of reducing regional inequalities in education, with evaluation of whether expanded opportunities remain effective.",
       "intro": "Comprehensive schools, quality-preserving competition, progressive finance and evaluation of regional educational access.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2385,7 +2385,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Social networks and mobility",
-      "desc": "Usable opportunity networks, social capital formation, regional access and welfare institutions without compulsory relocation.",
+      "desc": "Examines usable opportunity networks, social capital formation and regional connectivity, considering how networked welfare institutions might extend access to economic opportunities without compulsory relocation.",
       "intro": "Usable opportunity networks, social capital formation, regional access and welfare institutions without compulsory relocation.",
       "angle": "Five independent working papers examine conditional theoretical mechanisms, institutional design and prospective empirical evaluation. Model illustrations are not observed policy effects.",
       "papers": [
@@ -2432,7 +2432,7 @@
       "category": "INNOVATION",
       "theme": "Innovation",
       "subtheme": "Sector-specific growth and capabilities",
-      "desc": "Growth depends on more than the diffusion of ideas. These five papers distinguish experience, financial capacity, installed capital, scientific validation and reputation; they ask how firms and networks combine those assets. Read the sequence as a framework for comparing sector-specific mechanisms, rather than a single estimated growth law.",
+      "desc": "Examines experience, financial capacity, installed capital, scientific validation and reputation as distinct sources of growth, exploring how firms and networks combine these assets across different sectors.",
       "intro": "Growth depends on more than the diffusion of ideas. These five papers distinguish experience, financial capacity, installed capital, scientific validation and reputation; they ask how firms and networks combine those assets. Read the sequence as a framework for comparing sector-specific mechanisms, rather than a single estimated growth law.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2479,7 +2479,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Corporate authority and monetary transmission",
-      "desc": "The sequence starts from the asymmetry between household choice and corporate authority over employment, pay, investment and prices. It examines how exposure to corporate decisions can synchronize activity, and how changing corporate finance may limit traditional interest-rate transmission. The structural claims are hypotheses to examine against the evidence in each paper.",
+      "desc": "Examines how corporate authority over employment, pay, investment and prices shapes household demand and economic synchronization, and how these structural asymmetries may constrain conventional monetary transmission.",
       "intro": "The sequence starts from the asymmetry between household choice and corporate authority over employment, pay, investment and prices. It examines how exposure to corporate decisions can synchronize activity, and how changing corporate finance may limit traditional interest-rate transmission. The structural claims are hypotheses to examine against the evidence in each paper.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2526,7 +2526,7 @@
       "category": "INEQUALITY",
       "theme": "Inequality",
       "subtheme": "Employment access and career capital",
-      "desc": "These papers consider an employment platform that goes beyond matching existing job vacancies. They explore latent labor supply, venture formation before incorporation, portable career records and wider capability networks. The proposed institutions raise questions about privacy, voluntary participation, additional employment and the cost of delivery.",
+      "desc": "Explores latent labor supply, venture formation before incorporation, portable career records and capability networks, considering how a public platform might support employment beyond existing vacancies.",
       "intro": "These papers consider an employment platform that goes beyond matching existing job vacancies. They explore latent labor supply, venture formation before incorporation, portable career records and wider capability networks. The proposed institutions raise questions about privacy, voluntary participation, additional employment and the cost of delivery.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2573,7 +2573,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Supply-expanding disinflation",
-      "desc": "The sequence compares demand restraint with policies aimed at expanding productive capacity. It investigates the investment costs of tightening, the timing and additionality of supply expansion, and the coordination of employment, demand and capacity. The proposed alternative is conditional on financing, implementation and the lag before new supply arrives.",
+      "desc": "Compares demand restraint with supply-expanding stabilization, examining the investment costs of monetary tightening, the timing of new capacity and the coordination of production, demand and employment.",
       "intro": "The sequence compares demand restraint with policies aimed at expanding productive capacity. It investigates the investment costs of tightening, the timing and additionality of supply expansion, and the coordination of employment, demand and capacity. The proposed alternative is conditional on financing, implementation and the lag before new supply arrives.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2620,7 +2620,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Interest-rate ceilings and capital formation",
-      "desc": "These papers examine possible upper bounds on interest rates, rate predictability and the investment horizon. They ask how other policy instruments might stabilize prices when interest-rate changes threaten productive capacity. The sequence proposes conditional bounds and institutional alternatives, not an empirically universal ceiling.",
+      "desc": "Investigates possible limits to interest-rate increases, the role of predictable financing in long-term investment and alternative stabilization tools when monetary tightening threatens productive capacity.",
       "intro": "These papers examine possible upper bounds on interest rates, rate predictability and the investment horizon. They ask how other policy instruments might stabilize prices when interest-rate changes threaten productive capacity. The sequence proposes conditional bounds and institutional alternatives, not an empirically universal ceiling.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2667,7 +2667,7 @@
       "category": "INNOVATION",
       "theme": "Innovation",
       "subtheme": "Elasticity engineering and market design",
-      "desc": "Instead of treating the shape of supply and demand curves as fixed, this sequence studies structural changes to productive flexibility, substitution opportunities and consumer choice. It connects both sides of the market to resilience and price stability. Consider how the proposed mechanisms differ by sector and whether the additional options are genuinely usable.",
+      "desc": "Examines changes to the shape of supply and demand curves through productive flexibility, substitution opportunities and expanded consumer choice, exploring how structural elasticity might strengthen market resilience.",
       "intro": "Instead of treating the shape of supply and demand curves as fixed, this sequence studies structural changes to productive flexibility, substitution opportunities and consumer choice. It connects both sides of the market to resilience and price stability. Consider how the proposed mechanisms differ by sector and whether the additional options are genuinely usable.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2714,7 +2714,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Sectoral negative interest rates",
-      "desc": "These papers explore sector-specific financing incentives, including conditional negative rates, as a means of expanding capacity. They discuss investment timing, performance verification and central-bank governance. Read alongside the risks of subsidy leakage, delayed supply, financial losses and conflicts with conventional stabilization objectives.",
+      "desc": "Examines sector-specific financing rates, including conditional negative interest, as possible incentives for productive investment. It considers performance verification, inflation risks and central-bank governance.",
       "intro": "These papers explore sector-specific financing incentives, including conditional negative rates, as a means of expanding capacity. They discuss investment timing, performance verification and central-bank governance. Read alongside the risks of subsidy leakage, delayed supply, financial losses and conflicts with conventional stabilization objectives.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2761,7 +2761,7 @@
       "category": "MONETARY ARCHITECTURE",
       "theme": "Monetary Architecture",
       "subtheme": "Policy timing and transmission lags",
-      "desc": "The sequence investigates financial repricing, corporate decisions, household income and consumption as distinct stages of transmission. It asks whether frequent review and state-contingent adjustment could reduce avoidable damage to productive capacity. Frequent review is not equivalent to frequent rate changes; the papers distinguish timing, information and governance.",
+      "desc": "Studies the timing, lags and asymmetry of monetary transmission across financial markets, corporate decisions and household income. It evaluates frequent review and adaptive policies to preserve productive capacity.",
       "intro": "The sequence investigates financial repricing, corporate decisions, household income and consumption as distinct stages of transmission. It asks whether frequent review and state-contingent adjustment could reduce avoidable damage to productive capacity. Frequent review is not equivalent to frequent rate changes; the papers distinguish timing, information and governance.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2808,7 +2808,7 @@
       "category": "FISCAL & FINANCIAL STABILITY",
       "theme": "Fiscal & Financial Stability",
       "subtheme": "Competition, substitution and affordability",
-      "desc": "These papers examine retailers, innovation, alternative products and switching costs as endogenous influences on affordability. They distinguish functional living costs from nominal prices and consider the conditions under which competition and capacity adaptation may moderate inflation. Such mechanisms need not guarantee aggregate monetary stability.",
+      "desc": "Examines how retailers, innovation, competition and consumer substitution may influence functional living costs, exploring when these mechanisms could moderate inflation without guaranteeing stability.",
       "intro": "These papers examine retailers, innovation, alternative products and switching costs as endogenous influences on affordability. They distinguish functional living costs from nominal prices and consider the conditions under which competition and capacity adaptation may moderate inflation. Such mechanisms need not guarantee aggregate monetary stability.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2855,7 +2855,7 @@
       "category": "POLITICAL ECONOMY",
       "theme": "Political Economy",
       "subtheme": "Consumer price resistance and reference prices",
-      "desc": "The sequence examines acceptable-price thresholds, reference prices, persistent everyday prices and producer adaptation. It explores how consumers may resist price increases and how firms may respond with innovation rather than higher prices. The proposed discipline is conditional, not a permanent nominal price ceiling or a replacement for monetary stability.",
+      "desc": "Examines acceptable-price thresholds, reference prices and persistent everyday prices, exploring how consumer resistance and producer innovation may discipline price increases under particular market conditions.",
       "intro": "The sequence examines acceptable-price thresholds, reference prices, persistent everyday prices and producer adaptation. It explores how consumers may resist price increases and how firms may respond with innovation rather than higher prices. The proposed discipline is conditional, not a permanent nominal price ceiling or a replacement for monetary stability.",
       "angle": "Five independent working papers examine theoretical mechanisms, institutional design and prospective empirical evaluation. Illustrative calculations are not established policy effects.",
       "papers": [
@@ -2996,7 +2996,7 @@
       "category": "MONETARY GROWTH",
       "theme": "Monetary Architecture",
       "subtheme": "Money creation and endogenous growth",
-      "desc": "Examines the proposed role of monetary creation, consumption signals, sectoral financing and capacity expansion in sustained real growth under inflation constraints.",
+      "desc": "Examines how monetary creation, consumption signals and sector-specific financing might support endogenous growth, exploring whether innovation and capacity could expand monetary headroom without destabilizing prices.",
       "intro": "Examines the proposed role of monetary creation, consumption signals, sectoral financing and capacity expansion in sustained real growth under inflation constraints.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3043,7 +3043,7 @@
       "category": "OPTIMAL TAXATION",
       "theme": "Political Economy",
       "subtheme": "Tax incentives and productive capital",
-      "desc": "Explores the changing motivations of wealthy entrepreneurs, competitive neutrality, the sources and uses of capital, and the productive circulation of tax revenue.",
+      "desc": "Examines the changing motivations of wealthy entrepreneurs, competitive neutrality and the origin and destination of wealth, exploring the productive circulation of tax revenue in developmental fiscal policy.",
       "intro": "Explores the changing motivations of wealthy entrepreneurs, competitive neutrality, the sources and uses of capital, and the productive circulation of tax revenue.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3137,7 +3137,7 @@
       "category": "HUMAN FLOURISHING",
       "theme": "Inequality",
       "subtheme": "Cultural access and lifetime well-being",
-      "desc": "Considers lifetime happiness, shared cultural experiences, hope and self-financing cultural infrastructure as institutional routes toward broad and voluntary participation.",
+      "desc": "Explores lifetime happiness, shared cultural experiences, the formation of hope and self-financing cultural infrastructure as institutional pathways toward broad, voluntary participation in meaningful activities.",
       "intro": "Considers lifetime happiness, shared cultural experiences, hope and self-financing cultural infrastructure as institutional routes toward broad and voluntary participation.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3184,7 +3184,7 @@
       "category": "MARKET DESIGN",
       "theme": "Innovation",
       "subtheme": "Value innovation and market expansion",
-      "desc": "Studies how preference formation, brand coherence, scaling of distinctive experiences, strategic differentiation and diffusion can expand competitive space and economic welfare.",
+      "desc": "Examines preference formation, brand coherence and the scaling of distinctive experiences, exploring how strategic differentiation and diffusion may create new competitive space and increase economic welfare.",
       "intro": "Studies how preference formation, brand coherence, scaling of distinctive experiences, strategic differentiation and diffusion can expand competitive space and economic welfare.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3231,7 +3231,7 @@
       "category": "DISRUPTIVE INNOVATION",
       "theme": "Innovation",
       "subtheme": "Disruptive competition and corporate regeneration",
-      "desc": "Examines how incumbent companies might incorporate disruptive innovation, self-cannibalize, support autonomous brands and regenerate without sacrificing organizational continuity.",
+      "desc": "Explores how incumbent firms might internalize disruptive innovation, pursue strategic self-cannibalization, establish autonomous brands and regenerate their capabilities while maintaining organizational continuity.",
       "intro": "Examines how incumbent companies might incorporate disruptive innovation, self-cannibalize, support autonomous brands and regenerate without sacrificing organizational continuity.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3419,7 +3419,7 @@
       "category": "EMPLOYMENT ELASTICITY",
       "theme": "Inequality",
       "subtheme": "Labor-market resilience and monetary transmission",
-      "desc": "Studies heterogeneous employment responses to monetary tightening, asymmetric job recovery, consumption elasticity and preventive protection of vulnerable workers.",
+      "desc": "Investigates heterogeneous employment responses to monetary tightening, asymmetric job recovery and the resulting effects on consumption, exploring preventive measures to protect particularly vulnerable workers.",
       "intro": "Studies heterogeneous employment responses to monetary tightening, asymmetric job recovery, consumption elasticity and preventive protection of vulnerable workers.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3466,7 +3466,7 @@
       "category": "RETIREMENT SECURITY",
       "theme": "Inequality",
       "subtheme": "Affordable living costs and pension eligibility",
-      "desc": "Explores the pre-pension income gap, age-differentiated prices, senior-oriented product innovation and the institutional and fiscal design of retirement security.",
+      "desc": "Examines the pre-pension income gap, age-differentiated prices and senior-oriented product innovation, considering how fiscal and institutional arrangements might support more secure and sustainable retirement.",
       "intro": "Explores the pre-pension income gap, age-differentiated prices, senior-oriented product innovation and the institutional and fiscal design of retirement security.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3513,7 +3513,7 @@
       "category": "UNIVERSAL PENSIONS",
       "theme": "Inequality",
       "subtheme": "Birth capital and recoverable monetary finance",
-      "desc": "Analyzes birth-based capital rights, recoverable monetary issuance, long-run investment, pension income and fiscal accountability under real-capacity and risk constraints.",
+      "desc": "Explores birth-based capital rights, recoverable monetary issuance and long-term investment for pension income, examining the conditions for universal retirement provision under real-capacity and fiscal-risk constraints.",
       "intro": "Analyzes birth-based capital rights, recoverable monetary issuance, long-run investment, pension income and fiscal accountability under real-capacity and risk constraints.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3607,7 +3607,7 @@
       "category": "STAGFLATION",
       "theme": "Monetary Architecture",
       "subtheme": "External inflation and dual expansion",
-      "desc": "Examines external supply shocks, the limits of demand contraction, the joint expansion of purchasing power and productive capacity, and conditional monetary and fiscal stabilization.",
+      "desc": "Studies external supply shocks and the limits of demand contraction, exploring the simultaneous expansion of purchasing power and productive capacity and the conditions for monetary and fiscal accommodation.",
       "intro": "Examines external supply shocks, the limits of demand contraction, the joint expansion of purchasing power and productive capacity, and conditional monetary and fiscal stabilization.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3654,7 +3654,7 @@
       "category": "CLIMATE FINANCE",
       "theme": "Global Development",
       "subtheme": "Differentiated carbon taxation and development",
-      "desc": "Studies historical carbon wealth, differentiated fiscal contributions, the composition of climate taxation, industrial development and international climate settlement.",
+      "desc": "Examines the historical accumulation of carbon wealth and differentiated tax contributions, exploring how the composition of climate taxation could support industrial development and international climate settlement.",
       "intro": "Studies historical carbon wealth, differentiated fiscal contributions, the composition of climate taxation, industrial development and international climate settlement.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3701,7 +3701,7 @@
       "category": "COMPETITIVE SAVINGS",
       "theme": "Fiscal & Financial Stability",
       "subtheme": "Deposit competition and financial-return recycling",
-      "desc": "Examines conditional limits of saving, competition through consumption benefits, savings-linked spending, the distribution of financial returns and aggregate stabilization.",
+      "desc": "Examines the limits of saving, bank competition through consumption benefits, savings-linked spending and the recycling of financial returns, considering possible effects on consumption and aggregate stability.",
       "intro": "Examines conditional limits of saving, competition through consumption benefits, savings-linked spending, the distribution of financial returns and aggregate stabilization.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3748,7 +3748,7 @@
       "category": "INTEREST RATE DESIGN",
       "theme": "Monetary Architecture",
       "subtheme": "Differentiated financing and borrowing capacity",
-      "desc": "Develops a framework for multiple interest rates, heterogeneous borrowing demand, the differentiated pricing of credit and inflation control under central-bank safeguards.",
+      "desc": "Develops a framework for differentiated interest rates based on heterogeneous borrowing demand, credit pricing and borrowing capacity, considering sector-specific inflation control under central-bank safeguards.",
       "intro": "Develops a framework for multiple interest rates, heterogeneous borrowing demand, the differentiated pricing of credit and inflation control under central-bank safeguards.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
@@ -3795,7 +3795,7 @@
       "category": "ASYMMETRIC STAGFLATION",
       "theme": "Fiscal & Financial Stability",
       "subtheme": "Profit redistribution and market concentration",
-      "desc": "Examines heterogeneous sectoral profits, consumer substitution, market concentration, the distinction between windfall rents and productive gains, and asymmetric stabilization.",
+      "desc": "Investigates uneven sectoral profits, consumer substitution and market concentration during stagflation, distinguishing windfall rents from productive gains and exploring differentiated stabilization policies.",
       "intro": "Examines heterogeneous sectoral profits, consumer substitution, market concentration, the distinction between windfall rents and productive gains, and asymmetric stabilization.",
       "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
       "papers": [
