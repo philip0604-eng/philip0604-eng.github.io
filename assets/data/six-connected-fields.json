@@ -1,20 +1,20 @@
 {
-  "release": "2026-12-28-450-papers-r74",
+  "release": "2026-12-30-500-papers-r76",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 450,
-  "unique_papers": 450,
+  "total_papers": 500,
+  "unique_papers": 500,
   "field_counts": {
-    "Monetary Architecture": 95,
-    "Global Development": 55,
-    "Inequality": 96,
-    "Fiscal & Financial Stability": 70,
+    "Monetary Architecture": 110,
+    "Global Development": 60,
+    "Inequality": 111,
+    "Fiscal & Financial Stability": 80,
     "Innovation": 92,
-    "Political Economy": 42
+    "Political Economy": 47
   },
   "fields": [
     {
       "field": "Monetary Architecture",
-      "count": 95,
+      "count": 110,
       "description": "Monetary design, interest rates, direct intervention, stabilization reserves and purpose-oriented allocation. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
       "papers": [
         {
@@ -491,12 +491,87 @@
           "order": 95,
           "slug": "the-architecture-of-growth-oriented-monetary-stability",
           "title": "The Architecture of Growth-Oriented Monetary Stability"
+        },
+        {
+          "order": 96,
+          "slug": "the-endogenous-origins-of-recessions",
+          "title": "The Endogenous Origins of Recessions"
+        },
+        {
+          "order": 97,
+          "slug": "the-architecture-of-interest-rate-linked-funds",
+          "title": "The Architecture of Interest Rate-Linked Funds"
+        },
+        {
+          "order": 98,
+          "slug": "the-countercyclical-architecture-of-essential-goods",
+          "title": "The Countercyclical Architecture of Essential Goods"
+        },
+        {
+          "order": 99,
+          "slug": "the-asymmetric-elasticity-of-employment",
+          "title": "The Asymmetric Elasticity of Employment"
+        },
+        {
+          "order": 100,
+          "slug": "monetary-stability-without-economic-contraction",
+          "title": "Monetary Stability without Economic Contraction"
+        },
+        {
+          "order": 101,
+          "slug": "the-external-origins-of-inflation",
+          "title": "The External Origins of Inflation"
+        },
+        {
+          "order": 102,
+          "slug": "the-limits-of-monetary-contraction",
+          "title": "The Limits of Monetary Contraction"
+        },
+        {
+          "order": 103,
+          "slug": "the-theory-of-dual-expansion",
+          "title": "The Theory of Dual Expansion"
+        },
+        {
+          "order": 104,
+          "slug": "the-conditional-case-for-monetary-accommodation",
+          "title": "The Conditional Case for Monetary Accommodation"
+        },
+        {
+          "order": 105,
+          "slug": "the-architecture-of-stagflation-stabilization",
+          "title": "The Architecture of Stagflation Stabilization"
+        },
+        {
+          "order": 106,
+          "slug": "beyond-the-single-policy-rate",
+          "title": "Beyond the Single Policy Rate"
+        },
+        {
+          "order": 107,
+          "slug": "the-inverse-pricing-of-capital",
+          "title": "The Inverse Pricing of Capital"
+        },
+        {
+          "order": 108,
+          "slug": "the-optimal-pricing-of-borrowing-capacity",
+          "title": "The Optimal Pricing of Borrowing Capacity"
+        },
+        {
+          "order": 109,
+          "slug": "the-differentiated-control-of-inflation",
+          "title": "The Differentiated Control of Inflation"
+        },
+        {
+          "order": 110,
+          "slug": "the-architecture-of-endogenous-monetary-policy",
+          "title": "The Architecture of Endogenous Monetary Policy"
         }
       ]
     },
     {
       "field": "Global Development",
-      "count": 55,
+      "count": 60,
       "description": "Global production networks, trade integration, industrial incubation, environmental technology and development. Scalable urban opportunity and coordinated international adjustment.",
       "papers": [
         {
@@ -773,12 +848,37 @@
           "order": 55,
           "slug": "beyond-reshoring",
           "title": "Beyond Reshoring"
+        },
+        {
+          "order": 56,
+          "slug": "beyond-carbon-pricing",
+          "title": "Beyond Carbon Pricing"
+        },
+        {
+          "order": 57,
+          "slug": "the-historical-accumulation-of-carbon-wealth",
+          "title": "The Historical Accumulation of Carbon Wealth"
+        },
+        {
+          "order": 58,
+          "slug": "the-optimal-composition-of-carbon-taxation",
+          "title": "The Optimal Composition of Carbon Taxation"
+        },
+        {
+          "order": 59,
+          "slug": "carbon-taxation-and-industrial-development",
+          "title": "Carbon Taxation and Industrial Development"
+        },
+        {
+          "order": 60,
+          "slug": "the-institutional-design-of-global-carbon-taxation",
+          "title": "The Institutional Design of Global Carbon Taxation"
         }
       ]
     },
     {
       "field": "Inequality",
-      "count": 96,
+      "count": 111,
       "description": "Lifecycle poverty, retirement security, welfare delivery and access to a flourishing life. Educational connectivity, catastrophic medical protection and shared professional capacity.",
       "papers": [
         {
@@ -1260,12 +1360,87 @@
           "order": 96,
           "slug": "the-universalization-of-cultural-access",
           "title": "The Universalization of Cultural Access"
+        },
+        {
+          "order": 97,
+          "slug": "the-structural-heterogeneity-of-employment-elasticity",
+          "title": "The Structural Heterogeneity of Employment Elasticity"
+        },
+        {
+          "order": 98,
+          "slug": "the-asymmetric-reversibility-of-employment",
+          "title": "The Asymmetric Reversibility of Employment"
+        },
+        {
+          "order": 99,
+          "slug": "the-endogenous-formation-of-consumption-elasticity",
+          "title": "The Endogenous Formation of Consumption Elasticity"
+        },
+        {
+          "order": 100,
+          "slug": "the-endogenous-convergence-of-employment-elasticity",
+          "title": "The Endogenous Convergence of Employment Elasticity"
+        },
+        {
+          "order": 101,
+          "slug": "the-architecture-of-employment-stabilization",
+          "title": "The Architecture of Employment Stabilization"
+        },
+        {
+          "order": 102,
+          "slug": "the-economics-of-the-pre-pension-income-gap",
+          "title": "The Economics of the Pre-Pension Income Gap"
+        },
+        {
+          "order": 103,
+          "slug": "the-architecture-of-age-differentiated-pricing",
+          "title": "The Architecture of Age-Differentiated Pricing"
+        },
+        {
+          "order": 104,
+          "slug": "the-economics-of-senior-oriented-innovation",
+          "title": "The Economics of Senior-Oriented Innovation"
+        },
+        {
+          "order": 105,
+          "slug": "the-institutional-architecture-of-sustainable-retirement",
+          "title": "The Institutional Architecture of Sustainable Retirement"
+        },
+        {
+          "order": 106,
+          "slug": "the-fiscal-foundations-of-sustainable-retirement",
+          "title": "The Fiscal Foundations of Sustainable Retirement"
+        },
+        {
+          "order": 107,
+          "slug": "the-universalization-of-million-dollar-capital",
+          "title": "The Universalization of Million-Dollar Capital"
+        },
+        {
+          "order": 108,
+          "slug": "the-architecture-of-recoverable-monetary-capital",
+          "title": "The Architecture of Recoverable Monetary Capital"
+        },
+        {
+          "order": 109,
+          "slug": "the-macroeconomics-of-recoverable-monetary-issuance",
+          "title": "The Macroeconomics of Recoverable Monetary Issuance"
+        },
+        {
+          "order": 110,
+          "slug": "the-architecture-of-universal-pension-income",
+          "title": "The Architecture of Universal Pension Income"
+        },
+        {
+          "order": 111,
+          "slug": "the-institutional-foundations-of-sustainable-universal-pensions",
+          "title": "The Institutional Foundations of Sustainable Universal Pensions"
         }
       ]
     },
     {
       "field": "Fiscal & Financial Stability",
-      "count": 70,
+      "count": 80,
       "description": "Sovereign finance, public capital, credit guarantees, banking resilience and countercyclical intervention. Portfolio-based global reserve money and multilateral liquidity.",
       "papers": [
         {
@@ -1617,6 +1792,56 @@
           "order": 70,
           "slug": "the-universal-distributed-financial-ledger",
           "title": "The Universal Distributed Financial Ledger"
+        },
+        {
+          "order": 71,
+          "slug": "the-endogenous-limits-of-saving",
+          "title": "The Endogenous Limits of Saving"
+        },
+        {
+          "order": 72,
+          "slug": "competition-beyond-interest-rates",
+          "title": "Competition Beyond Interest Rates"
+        },
+        {
+          "order": 73,
+          "slug": "the-architecture-of-savings-linked-consumption",
+          "title": "The Architecture of Savings-Linked Consumption"
+        },
+        {
+          "order": 74,
+          "slug": "the-recycling-of-financial-returns",
+          "title": "The Recycling of Financial Returns"
+        },
+        {
+          "order": 75,
+          "slug": "the-macroeconomics-of-competitive-savings",
+          "title": "The Macroeconomics of Competitive Savings"
+        },
+        {
+          "order": 76,
+          "slug": "the-unequal-distribution-of-stagflation",
+          "title": "The Unequal Distribution of Stagflation"
+        },
+        {
+          "order": 77,
+          "slug": "the-economics-of-consumer-substitution",
+          "title": "The Economics of Consumer Substitution"
+        },
+        {
+          "order": 78,
+          "slug": "the-endogenous-concentration-of-markets",
+          "title": "The Endogenous Concentration of Markets"
+        },
+        {
+          "order": 79,
+          "slug": "beyond-windfall-profits",
+          "title": "Beyond Windfall Profits"
+        },
+        {
+          "order": 80,
+          "slug": "the-architecture-of-asymmetric-stabilization",
+          "title": "The Architecture of Asymmetric Stabilization"
         }
       ]
     },
@@ -2089,7 +2314,7 @@
     },
     {
       "field": "Political Economy",
-      "count": 42,
+      "count": 47,
       "description": "Taxation, occupational identity, strategic behavior, collective choice and human cooperation. Independent social objectives, non-compensatory welfare and feasible-set expansion.",
       "papers": [
         {
@@ -2301,11 +2526,36 @@
           "order": 42,
           "slug": "the-developmental-theory-of-optimal-taxation",
           "title": "The Developmental Theory of Optimal Taxation"
+        },
+        {
+          "order": 43,
+          "slug": "the-fiscal-transition-of-human-life",
+          "title": "The Fiscal Transition of Human Life"
+        },
+        {
+          "order": 44,
+          "slug": "the-age-asymmetry-of-fiscal-transmission",
+          "title": "The Age Asymmetry of Fiscal Transmission"
+        },
+        {
+          "order": 45,
+          "slug": "purchasing-power-beyond-employment",
+          "title": "Purchasing Power Beyond Employment"
+        },
+        {
+          "order": 46,
+          "slug": "from-welfare-to-market-creation",
+          "title": "From Welfare to Market Creation"
+        },
+        {
+          "order": 47,
+          "slug": "the-optimal-architecture-of-intergenerational-taxation",
+          "title": "The Optimal Architecture of Intergenerational Taxation"
         }
       ]
     }
   ],
   "special_note": "450 unique papers; 72 five-paper research series; existing field placement retained and expanded.",
   "unchanged": "Existing field placement, finance spotlight and signature research retained.",
-  "base_release": "2026-12-19-350-papers-r54"
+  "base_release": "2026-12-28-450-papers-r75"
 }

@@ -1,0 +1,25 @@
+{
+  "release": "2026-12-30-500-papers-r76",
+  "checked_2026_12_30": {
+    "paper_records": 500,
+    "pdf_files_verified_page_counts_and_bytes": 500,
+    "new_pdf_sha256_matches": 50,
+    "unique_paper_urls": 500,
+    "new_title_duplicates_against_previous_450": 0,
+    "existing_identical_main_titles_with_distinct_subtitles_and_urls": [
+      "Beyond the Laffer Curve (179, 303)"
+    ],
+    "series": 82,
+    "series_papers": 410,
+    "unique_idea_paper_links": 500,
+    "reading_chapters": 100,
+    "reading_guides": 500,
+    "research_pathways": 80,
+    "dialogue_entries": 112,
+    "curated_papers_per_section": 70,
+    "local_links_in_updated_html": "pass",
+    "javascript_syntax": "pass",
+    "homepage_inline_css_identical_to_r75": true,
+    "browser_visual_and_interaction_test": "not available; chromium executable missing in environment"
+  }
+}

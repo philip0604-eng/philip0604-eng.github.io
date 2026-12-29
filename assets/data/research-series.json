@@ -1,8 +1,8 @@
 {
-  "release": "2026-12-28-450-papers-r74",
-  "total_series": 72,
+  "release": "2026-12-30-500-papers-r76",
+  "total_series": 82,
   "papers_per_series": 5,
-  "total_series_papers": 360,
+  "total_series_papers": 410,
   "series": [
     {
       "slug": "purpose-bound-money",
@@ -3363,6 +3363,476 @@
           "title": "From Market Equilibrium to Market Evolution",
           "subtitle": "A Unified Dynamic Framework of Interacting Supply and Demand Curves",
           "description": "This paper presents a unified dynamic framework for the evolution of interacting supply and demand curves. It develops the preceding four papers in The Endogenous Dynamics of Supply and Demand by replacing an isolated product-market subsystem with a resource-constrained, multisector economy."
+        }
+      ]
+    },
+    {
+      "slug": "the-architecture-of-recession-prevention",
+      "title": "The Architecture of Recession Prevention",
+      "category": "RECESSION PREVENTION",
+      "theme": "Monetary Architecture",
+      "subtheme": "Purchasing power and preventive stabilization",
+      "desc": "Examines recession propagation through purchasing-power erosion, interest-rate-linked funds, affordable essential goods, employment heterogeneity and monetary stabilization without prolonged contraction.",
+      "intro": "Examines recession propagation through purchasing-power erosion, interest-rate-linked funds, affordable essential goods, employment heterogeneity and monetary stabilization without prolonged contraction.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-endogenous-origins-of-recessions",
+          "title": "The Endogenous Origins of Recessions",
+          "subtitle": "Price-Level Persistence, Purchasing Power Erosion, and the Asymmetric Dynamics of Monetary Tightening",
+          "description": "This paper develops a model of recession propagation in which the price level inherited from an inflationary expansion remains elevated while the cash-adjusted purchasing power of households declines during subsequent monetary tightening. Standard explanations emphasize the intertemporal substitution, interest-rate, credit, balance-sheet and expectations channels of monetary transmission."
+        },
+        {
+          "order": 2,
+          "slug": "the-architecture-of-interest-rate-linked-funds",
+          "title": "The Architecture of Interest Rate-Linked Funds",
+          "subtitle": "Countercyclical Reserve Finance, Conditional Purchasing-Power Protection, and Fiscal Sustainability",
+          "description": "This paper proposes an interest-rate-linked stabilization fund as a fiscal institution designed to protect vulnerable household purchasing capacity and economically viable employment during restrictive monetary phases."
+        },
+        {
+          "order": 3,
+          "slug": "the-countercyclical-architecture-of-essential-goods",
+          "title": "The Countercyclical Architecture of Essential Goods",
+          "subtitle": "Affordable Mass Production, Competitive Supply Expansion, and the Preservation of Purchasing Power",
+          "description": "This paper develops a policy architecture for preserving access to ordinary goods during a restrictive monetary transition. When an earlier inflationary episode leaves the price level elevated, higher borrowing costs and weakening labor income can reduce the real resources available for groceries, basic household products and other recurring necessities."
+        },
+        {
+          "order": 4,
+          "slug": "the-asymmetric-elasticity-of-employment",
+          "title": "The Asymmetric Elasticity of Employment",
+          "subtitle": "Firm Heterogeneity, Contractual Protection, and the Hysteresis of Monetary Tightening",
+          "description": "The monetary response to an inflationary expansion can make employment more fragile precisely when households need greater nominal resources to sustain their standards of living. This paper studies the heterogeneous elasticity of employment during that transition."
+        },
+        {
+          "order": 5,
+          "slug": "monetary-stability-without-economic-contraction",
+          "title": "Monetary Stability without Economic Contraction",
+          "subtitle": "An Integrated Model of Monetary Tightening, Stabilization Funds, Purchasing-Power Protection, and Supply Expansion",
+          "description": "Can monetary stability be achieved without turning an inflationary expansion into a prolonged contraction in economic participation? This paper develops an institutional and analytical framework for separating necessary nominal adjustment from avoidable destruction of employment, purchasing capacity and commercially viable supply."
+        }
+      ]
+    },
+    {
+      "slug": "the-asymmetric-elasticity-of-employment",
+      "title": "The Asymmetric Elasticity of Employment",
+      "category": "EMPLOYMENT ELASTICITY",
+      "theme": "Inequality",
+      "subtheme": "Labor-market resilience and monetary transmission",
+      "desc": "Studies heterogeneous employment responses to monetary tightening, asymmetric job recovery, consumption elasticity and preventive protection of vulnerable workers.",
+      "intro": "Studies heterogeneous employment responses to monetary tightening, asymmetric job recovery, consumption elasticity and preventive protection of vulnerable workers.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-structural-heterogeneity-of-employment-elasticity",
+          "title": "The Structural Heterogeneity of Employment Elasticity",
+          "subtitle": "Corporate Architecture, Institutional Protection, and Network-Dependent Employment Stability",
+          "description": "Uniform changes in policy rates do not imply uniform adjustments in employment. Workers are situated in firms with different contractual obligations, liquidity reserves, exposure to refinancing, customer portfolios, bargaining institutions, and abilities to preserve valuable matches."
+        },
+        {
+          "order": 2,
+          "slug": "the-asymmetric-reversibility-of-employment",
+          "title": "The Asymmetric Reversibility of Employment",
+          "subtitle": "Monetary Hysteresis, Employment Reconstruction, and the Limits of Symmetric Interest Rate Adjustment",
+          "description": "A central bank can reverse a change in its policy instrument without reversing the economic history generated by that change. This paper develops a framework for studying asymmetric employment destruction and reconstruction under monetary tightening and subsequent easing."
+        },
+        {
+          "order": 3,
+          "slug": "the-endogenous-formation-of-consumption-elasticity",
+          "title": "The Endogenous Formation of Consumption Elasticity",
+          "subtitle": "Employment Stability, Population-Based Demand, and the Segmentation of Price Formation",
+          "description": "Monetary tightening changes consumption partly by changing the employment and labor incomes from which consumption is financed. This paper develops a framework in which the interest-rate sensitivity of household demand is formed endogenously by employment exposure, income replacement, liquidity, the allocation of marginal expenditure, and the composition of product markets."
+        },
+        {
+          "order": 4,
+          "slug": "the-endogenous-convergence-of-employment-elasticity",
+          "title": "The Endogenous Convergence of Employment Elasticity",
+          "subtitle": "Cumulative Monetary Tightening, the Erosion of Employment Rigidity, and Downward Economic Convergence",
+          "description": "Employment sensitivity to monetary tightening need not remain constant throughout a restrictive episode. Financially constrained firms and weakly protected employment arrangements may experience early job and earnings losses, while employers with contractual commitments, financing access and accumulated resources initially absorb shocks."
+        },
+        {
+          "order": 5,
+          "slug": "the-architecture-of-employment-stabilization",
+          "title": "The Architecture of Employment Stabilization",
+          "subtitle": "Countercyclical Employment Funds, Preventive Labor Protection, and Sustainable Price Stability",
+          "description": "A uniform monetary-policy instrument distributes adjustment unevenly across firms, contracts, households, and time. Temporary cash-flow stress may destroy viable employment relationships, amplify income losses through consumption, and eventually weaken initially protected employers."
+        }
+      ]
+    },
+    {
+      "slug": "the-architecture-of-sustainable-retirement",
+      "title": "The Architecture of Sustainable Retirement",
+      "category": "RETIREMENT SECURITY",
+      "theme": "Inequality",
+      "subtheme": "Affordable living costs and pension eligibility",
+      "desc": "Explores the pre-pension income gap, age-differentiated prices, senior-oriented product innovation and the institutional and fiscal design of retirement security.",
+      "intro": "Explores the pre-pension income gap, age-differentiated prices, senior-oriented product innovation and the institutional and fiscal design of retirement security.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-economics-of-the-pre-pension-income-gap",
+          "title": "The Economics of the Pre-Pension Income Gap",
+          "subtitle": "A Price-Based Bridge between Labor-Market Exit and Pension Eligibility",
+          "description": "This paper develops a theory of the pre-pension income gap: the interval in which labor earnings may disappear before regular pension income begins."
+        },
+        {
+          "order": 2,
+          "slug": "the-architecture-of-age-differentiated-pricing",
+          "title": "The Architecture of Age-Differentiated Pricing",
+          "subtitle": "Minimum Discount Standards, Competitive Offers, and Means-Sensitive Purchasing Power",
+          "description": "This paper develops an institutional and competitive-market theory of age-differentiated prices as a complement to retirement income. Governments can define a minimum concession on a basic basket for people aged sixty and above, retain a stable age-related schedule until their pension reference age, and allow participating firms to compete through additional discounts and service quality."
+        },
+        {
+          "order": 3,
+          "slug": "the-economics-of-senior-oriented-innovation",
+          "title": "The Economics of Senior-Oriented Innovation",
+          "subtitle": "Affordable Product Design, Directed Investment, and the Productive Foundations of Retirement Security",
+          "description": "This paper develops a theory of senior-oriented innovation in which retirement security depends not only on income transfers and discounted existing goods but also on the design, production cost, and accessibility of new goods and services."
+        },
+        {
+          "order": 4,
+          "slug": "the-institutional-architecture-of-sustainable-retirement",
+          "title": "The Institutional Architecture of Sustainable Retirement",
+          "subtitle": "Public-Private Affordability Contracts, Productive Dividends, and Durable Fiscal Commitments",
+          "description": "This paper develops a contractual architecture for retirement security in which firms deliver verifiable reductions in the cost of essential consumption to people aged sixty and above, while public authorities provide competitively allocated support for the productive capacity required to sustain those reductions."
+        },
+        {
+          "order": 5,
+          "slug": "the-fiscal-foundations-of-sustainable-retirement",
+          "title": "The Fiscal Foundations of Sustainable Retirement",
+          "subtitle": "Minimum Pensions, Affordable Living Costs, and the Integration of Retirement Security",
+          "description": "This paper proposes an integrated fiscal architecture of retirement security combining earned pension rights, a resource-sensitive pre-pension cash bridge, a higher minimum old-age income guarantee, age-differentiated essential prices, and a priority share of verified productive savings."
+        }
+      ]
+    },
+    {
+      "slug": "the-monetary-foundations-of-universal-pensions",
+      "title": "The Monetary Foundations of Universal Pensions",
+      "category": "UNIVERSAL PENSIONS",
+      "theme": "Inequality",
+      "subtheme": "Birth capital and recoverable monetary finance",
+      "desc": "Analyzes birth-based capital rights, recoverable monetary issuance, long-run investment, pension income and fiscal accountability under real-capacity and risk constraints.",
+      "intro": "Analyzes birth-based capital rights, recoverable monetary issuance, long-run investment, pension income and fiscal accountability under real-capacity and risk constraints.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-universalization-of-million-dollar-capital",
+          "title": "The Universalization of Million-Dollar Capital",
+          "subtitle": "Birth-Based Capital Rights and the Transformation of Wealth Accumulation",
+          "description": "This paper develops an institutional theory of universal capital access based on the creation of a birth-linked, retirement-restricted beneficial claim. Each eligible newborn is associated with a nominal principal of one million United States dollars."
+        },
+        {
+          "order": 2,
+          "slug": "the-architecture-of-recoverable-monetary-capital",
+          "title": "The Architecture of Recoverable Monetary Capital",
+          "subtitle": "Sixty-Year Zero-Interest Financing, Principal Recovery, and the Institutional Design of Pension Investment",
+          "description": "Can a monetary authority make long-term capital widely available without transferring permanent ownership of the original principal? This paper proposes and examines a recoverable monetary capital contract."
+        },
+        {
+          "order": 3,
+          "slug": "the-macroeconomics-of-recoverable-monetary-issuance",
+          "title": "The Macroeconomics of Recoverable Monetary Issuance",
+          "subtitle": "Inflation, Interest Rates, Productive Capacity, and the Long-Term Circulation of Universal Pension Capital",
+          "description": "Does the eventual destruction of newly issued money make an exceptionally large monetary capital program safe from inflation and interest-rate instability? This paper examines a birth-linked universal pension proposal under which a central bank supplies one million ordinary United States dollars per eligible newborn to a regulated financial intermediary at zero contractual interest for sixty years."
+        },
+        {
+          "order": 4,
+          "slug": "the-architecture-of-universal-pension-income",
+          "title": "The Architecture of Universal Pension Income",
+          "subtitle": "From Recoverable Birth Capital to Lifelong Retirement Security",
+          "description": "The conversion of a monetary capital entitlement into a reliable pension is an economic problem distinct from the creation of money and the accumulation of financial assets."
+        },
+        {
+          "order": 5,
+          "slug": "the-institutional-foundations-of-sustainable-universal-pensions",
+          "title": "The Institutional Foundations of Sustainable Universal Pensions",
+          "subtitle": "Fiscal Accountability, Intergenerational Equity, and Capacity-Conditioned Monetary Design",
+          "description": "This paper investigates the institutional feasibility of a universal pension supplement financed by recoverable monetary capital. Under the proposed benchmark, the central bank originates one million ordinary United States dollars per eligible newborn at zero contractual interest to a regulated financial intermediary, which invests the funds over sixty years."
+        }
+      ]
+    },
+    {
+      "slug": "the-fiscal-foundations-of-economic-participation",
+      "title": "The Fiscal Foundations of Economic Participation",
+      "category": "LIFECYCLE FISCAL POLICY",
+      "theme": "Political Economy",
+      "subtheme": "Age and the distribution of fiscal participation",
+      "desc": "Considers lifecycle tax contributions, age-based fiscal entitlements, the transmission of corporate investment, purchasing power beyond employment and sustainable intergenerational taxation.",
+      "intro": "Considers lifecycle tax contributions, age-based fiscal entitlements, the transmission of corporate investment, purchasing power beyond employment and sustainable intergenerational taxation.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-fiscal-transition-of-human-life",
+          "title": "The Fiscal Transition of Human Life",
+          "subtitle": "From Tax Contribution to Fiscal Entitlement",
+          "description": "This paper examines a lifecycle-dependent fiscal contract under which individuals contribute to general public revenue before age sixty and become exempt from specified personal taxes thereafter, while receiving a noncontributory, income- and wealth-tested cash entitlement."
+        },
+        {
+          "order": 2,
+          "slug": "the-age-asymmetry-of-fiscal-transmission",
+          "title": "The Age Asymmetry of Fiscal Transmission",
+          "subtitle": "Corporate Investment, Employment Allocation, and the Distribution of Economic Growth",
+          "description": "A fiscal intervention that creates employment does not necessarily increase the purchasing power of people who are no longer employed. This paper studies the age asymmetry of fiscal transmission: the difference between the population whose economic resources a policy is intended to improve and the population to whom its first-round and subsequent income flows actually accrue."
+        },
+        {
+          "order": 3,
+          "slug": "purchasing-power-beyond-employment",
+          "title": "Purchasing Power Beyond Employment",
+          "subtitle": "Unconditional Age-Based Income and the Distribution of Economic Participation",
+          "description": "A person's exclusion from paid work need not entail exclusion from markets for goods and services. This paper investigates the fiscal distinction between employment participation and purchasing-power participation."
+        },
+        {
+          "order": 4,
+          "slug": "from-welfare-to-market-creation",
+          "title": "From Welfare to Market Creation",
+          "subtitle": "Elderly Purchasing Power, Endogenous Investment, and Consumption-Led Growth",
+          "description": "A redistribution of purchasing power to people aged sixty and above is generally assessed as social expenditure rather than as a potential source of market development. This paper asks when that separation is misleading."
+        },
+        {
+          "order": 5,
+          "slug": "the-optimal-architecture-of-intergenerational-taxation",
+          "title": "The Optimal Architecture of Intergenerational Taxation",
+          "subtitle": "Demographic Change, Fiscal Sustainability, and the Optimal Allocation of Public Revenue",
+          "description": "A fiscal transition at the age of sixty, involving exemption from taxation and income- and wealth-sensitive cash payments financed by other age groups, can directly address a loss of labour-income access. This paper investigates the institutional conditions under which that entitlement can be reconciled with intragenerational equity, payer protection and fiscal sustainability."
+        }
+      ]
+    },
+    {
+      "slug": "beyond-stagflation",
+      "title": "Beyond Stagflation",
+      "category": "STAGFLATION",
+      "theme": "Monetary Architecture",
+      "subtheme": "External inflation and dual expansion",
+      "desc": "Examines external supply shocks, the limits of demand contraction, the joint expansion of purchasing power and productive capacity, and conditional monetary and fiscal stabilization.",
+      "intro": "Examines external supply shocks, the limits of demand contraction, the joint expansion of purchasing power and productive capacity, and conditional monetary and fiscal stabilization.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-external-origins-of-inflation",
+          "title": "The External Origins of Inflation",
+          "subtitle": "Imported Cost Shocks, Domestic Propagation, and the Conditions for Productive Stabilization",
+          "description": "This paper develops an origin-sensitive account of inflation in economies exposed to external commodity-price shocks. An increase in the cost of imported energy can raise the consumer price level even when domestic expenditure, industrial output and real household income are contracting."
+        },
+        {
+          "order": 2,
+          "slug": "the-limits-of-monetary-contraction",
+          "title": "The Limits of Monetary Contraction",
+          "subtitle": "Financial Amplification, Capacity Impairment, and the Limits of Demand Restraint",
+          "description": "This paper investigates the limits of monetary contraction as the principal response to inflation originating in an external supply disturbance. An energy-price increase can simultaneously lower real income and usable productive capacity."
+        },
+        {
+          "order": 3,
+          "slug": "the-theory-of-dual-expansion",
+          "title": "The Theory of Dual Expansion",
+          "subtitle": "Purchasing Power, Productive Capacity, and the Fiscal Composition of Stabilization",
+          "description": "This paper develops a theory of dual expansion in response to externally induced stagflation. An external increase in the price of a necessary input can reduce households' real purchasing power at the same time as it reduces usable productive capacity."
+        },
+        {
+          "order": 4,
+          "slug": "the-conditional-case-for-monetary-accommodation",
+          "title": "The Conditional Case for Monetary Accommodation",
+          "subtitle": "Interest-Rate Policy, Exchange-Rate Constraints, and Credible Stabilization under External Supply Shocks",
+          "description": "This paper studies the circumstances under which holding or reducing a policy rate may improve stabilization after an external supply shock without abandoning a credible inflation objective. The argument is not that central banks should disregard externally initiated inflation."
+        },
+        {
+          "order": 5,
+          "slug": "the-architecture-of-stagflation-stabilization",
+          "title": "The Architecture of Stagflation Stabilization",
+          "subtitle": "State-Contingent Fiscal Expansion, Monetary Guardrails, and Productive Resilience",
+          "description": "External resource shocks can simultaneously raise prices, erode real purchasing power, and impair productive capacity. Neither generalized demand contraction nor unrestricted fiscal accommodation reliably addresses these distinct margins."
+        }
+      ]
+    },
+    {
+      "slug": "the-architecture-of-global-carbon-taxation",
+      "title": "The Architecture of Global Carbon Taxation",
+      "category": "CLIMATE FINANCE",
+      "theme": "Global Development",
+      "subtheme": "Differentiated carbon taxation and development",
+      "desc": "Studies historical carbon wealth, differentiated fiscal contributions, the composition of climate taxation, industrial development and international climate settlement.",
+      "intro": "Studies historical carbon wealth, differentiated fiscal contributions, the composition of climate taxation, industrial development and international climate settlement.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-carbon-pricing",
+          "title": "Beyond Carbon Pricing",
+          "subtitle": "Historical Responsibility, Wealth-Based Climate Finance, and the Differentiated Taxation of Industrial Development",
+          "description": "Carbon pricing has a compelling economic rationale: making the marginal cost of greenhouse gas emissions visible in private decisions encourages substitution, conservation, and innovation. Yet emitting today and possessing the wealth accumulated through past carbon-intensive industrialization are different economic phenomena."
+        },
+        {
+          "order": 2,
+          "slug": "the-historical-accumulation-of-carbon-wealth",
+          "title": "The Historical Accumulation of Carbon Wealth",
+          "subtitle": "Industrialization, Intertemporal Asset Formation, and the Economic Foundations of Differentiated Climate Responsibility",
+          "description": "Industrialization converted access to energy, labor, knowledge, natural resources, and capital goods into long-lasting productive capacity and private and public wealth. The use of fossil energy also generated greenhouse gas emissions whose climatic consequences outlast many of the assets and transactions associated with their production."
+        },
+        {
+          "order": 3,
+          "slug": "the-optimal-composition-of-carbon-taxation",
+          "title": "The Optimal Composition of Carbon Taxation",
+          "subtitle": "Developmental Heterogeneity, Net Wealth, Taxable Income, and the Constrained Design of Climate Finance",
+          "description": "An emissions price is designed to alter the marginal incentive to pollute, but it does not settle the financing and distribution of climate responsibility. An economy with an extensive stock of accumulated assets can possess a very different capacity to finance climate action from an economy whose productive assets are still being built."
+        },
+        {
+          "order": 4,
+          "slug": "carbon-taxation-and-industrial-development",
+          "title": "Carbon Taxation and Industrial Development",
+          "subtitle": "Financing the Low-Carbon Expansion of Productive Capacity under Differentiated Climate Responsibility",
+          "description": "A common climate objective does not imply that all economies face the same cost of constructing the productive capacity needed to attain it."
+        },
+        {
+          "order": 5,
+          "slug": "the-institutional-design-of-global-carbon-taxation",
+          "title": "The Institutional Design of Global Carbon Taxation",
+          "subtitle": "Historical Responsibility, Differentiated Fiscal Capacity, and the Architecture of International Climate Settlement",
+          "description": "The geography of present emissions is not necessarily that of accumulated wealth, historical economic benefits, or the financial capacity needed to construct cleaner productive systems."
+        }
+      ]
+    },
+    {
+      "slug": "the-architecture-of-competitive-savings",
+      "title": "The Architecture of Competitive Savings",
+      "category": "COMPETITIVE SAVINGS",
+      "theme": "Fiscal & Financial Stability",
+      "subtheme": "Deposit competition and financial-return recycling",
+      "desc": "Examines conditional limits of saving, competition through consumption benefits, savings-linked spending, the distribution of financial returns and aggregate stabilization.",
+      "intro": "Examines conditional limits of saving, competition through consumption benefits, savings-linked spending, the distribution of financial returns and aggregate stabilization.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-endogenous-limits-of-saving",
+          "title": "The Endogenous Limits of Saving",
+          "subtitle": "Excessive Saving, Sovereign Debt, and the Nonlinear Dynamics of Interest Rates",
+          "description": "Does an increase in saving always reduce the cost of financing public and private debt? The answer depends on which interest rate is measured, what induces saving, and whether financial resources are converted into expenditure and productive capacity."
+        },
+        {
+          "order": 2,
+          "slug": "competition-beyond-interest-rates",
+          "title": "Competition Beyond Interest Rates",
+          "subtitle": "Deposit-Linked Consumption Benefits and the Economics of Financial Competition",
+          "description": "When households supply stable deposits to financial institutions, competition for these deposits ordinarily occurs through interest payments, service quality and convenience. This paper develops a competitive alternative in which a bank also promises a funded, capped reduction in the price of ordinary purchases, implemented through a payment institution or merchant."
+        },
+        {
+          "order": 3,
+          "slug": "the-architecture-of-savings-linked-consumption",
+          "title": "The Architecture of Savings-Linked Consumption",
+          "subtitle": "Payment Partnerships, Household Purchasing Power, and the Economics of Cash Back",
+          "description": "A savings account is a claim on a financial institution, while a payment transaction is a purchase of current goods and services. Their separation is important for household security, but their economic relationship permits a new form of intermediation."
+        },
+        {
+          "order": 4,
+          "slug": "the-recycling-of-financial-returns",
+          "title": "The Recycling of Financial Returns",
+          "subtitle": "Profit Allocation, Risk-Bearing, and Effective Additional Expenditure",
+          "description": "The distribution of financial returns is a decision about both the purchasing capacity of households and the resilience of financial intermediaries. A bank can offer a funded purchase benefit to households maintaining savings accounts, rather than compete exclusively through cash interest."
+        },
+        {
+          "order": 5,
+          "slug": "the-macroeconomics-of-competitive-savings",
+          "title": "The Macroeconomics of Competitive Savings",
+          "subtitle": "Financial-Return Recycling, Interest-Rate Divergence, and Economic Stabilization",
+          "description": "The macroeconomic problem of saving is not exhausted by the supply of finance. An increase in desired saving can reduce the marginal cost of relationship funding and absorb public borrowing, yet contract firms' expected sales, worsen borrower risk and discourage expenditure."
+        }
+      ]
+    },
+    {
+      "slug": "the-endogenous-determination-of-interest-rates",
+      "title": "The Endogenous Determination of Interest Rates",
+      "category": "INTEREST RATE DESIGN",
+      "theme": "Monetary Architecture",
+      "subtheme": "Differentiated financing and borrowing capacity",
+      "desc": "Develops a framework for multiple interest rates, heterogeneous borrowing demand, the differentiated pricing of credit and inflation control under central-bank safeguards.",
+      "intro": "Develops a framework for multiple interest rates, heterogeneous borrowing demand, the differentiated pricing of credit and inflation control under central-bank safeguards.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-the-single-policy-rate",
+          "title": "Beyond the Single Policy Rate",
+          "subtitle": "The Structural Limits of Uniform Monetary Pricing",
+          "description": "This paper examines whether a central bank can achieve a desired aggregate monetary stance while permitting the marginal price of credit to vary systematically across economically distinct uses of funds. A single operational policy rate is useful: it supplies a common nominal anchor, simplifies implementation, and supports arbitrage in integrated money markets."
+        },
+        {
+          "order": 2,
+          "slug": "the-inverse-pricing-of-capital",
+          "title": "The Inverse Pricing of Capital",
+          "subtitle": "Capital Needs, Monetary Expansion, and Interest Rate Formation",
+          "description": "A rise in the demand for loanable funds ordinarily raises the equilibrium interest rate if the supply of credit remains fixed. This paper asks whether an endogenous monetary supply response can reverse that comparative-static relationship for verified productive financing requirements without abandoning a common nominal anchor."
+        },
+        {
+          "order": 3,
+          "slug": "the-optimal-pricing-of-borrowing-capacity",
+          "title": "The Optimal Pricing of Borrowing Capacity",
+          "subtitle": "Financial Competition and the Endogenous Allocation of Credit",
+          "description": "This paper develops a theory of borrowing-capacity pricing in which lenders compete over feasible contracts rather than charge a common retail rate or simply grant cheaper credit to the largest applicant. The relevant object is an interval: a lender's risk-adjusted break-even price is the lower bound, while a borrower's stressed debt-service capacity and reservation return jointly define an upper bound."
+        },
+        {
+          "order": 4,
+          "slug": "the-differentiated-control-of-inflation",
+          "title": "The Differentiated Control of Inflation",
+          "subtitle": "Sectoral Interest Rates and the Expansion of Productive Capacity",
+          "description": "This paper develops a framework for differentiated inflation control in which a central bank maintains a common nominal anchor while varying the effective financing cost of verifiable productive uses of credit. The premise is that an increase in the price of a scarce good can reflect excessive expenditure, insufficient capacity, rising input costs, or several forces simultaneously."
+        },
+        {
+          "order": 5,
+          "slug": "the-architecture-of-endogenous-monetary-policy",
+          "title": "The Architecture of Endogenous Monetary Policy",
+          "subtitle": "Redesigning Central Banking through Multiple Interest Rates",
+          "description": "A central bank need not choose between an undifferentiated price of liquidity and direct administrative pricing of every private loan. This paper proposes an architecture of endogenous monetary policy in which a common nominal anchor remains responsible for aggregate stability, while a limited contingent refinancing mechanism discovers the quantity and financing terms of qualified marginal credit."
+        }
+      ]
+    },
+    {
+      "slug": "the-asymmetric-economics-of-stagflation",
+      "title": "The Asymmetric Economics of Stagflation",
+      "category": "ASYMMETRIC STAGFLATION",
+      "theme": "Fiscal & Financial Stability",
+      "subtheme": "Profit redistribution and market concentration",
+      "desc": "Examines heterogeneous sectoral profits, consumer substitution, market concentration, the distinction between windfall rents and productive gains, and asymmetric stabilization.",
+      "intro": "Examines heterogeneous sectoral profits, consumer substitution, market concentration, the distinction between windfall rents and productive gains, and asymmetric stabilization.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-unequal-distribution-of-stagflation",
+          "title": "The Unequal Distribution of Stagflation",
+          "subtitle": "Sectoral Profit Divergence and the Redistribution of Economic Resources",
+          "description": "Stagflation is usually evaluated through aggregate inflation and real activity. This paper examines the distribution of real profitability within the corporate sector."
+        },
+        {
+          "order": 2,
+          "slug": "the-economics-of-consumer-substitution",
+          "title": "The Economics of Consumer Substitution",
+          "subtitle": "Declining Purchasing Power and the Expansion of Affordable Markets",
+          "description": "Stagflation changes the composition as well as the level of consumption. When essential bills increase faster than income, households may replace premium goods and services with lower-cost alternatives, search for discounts, buy private-label products, retain durable goods, or withdraw from markets altogether."
+        },
+        {
+          "order": 3,
+          "slug": "the-endogenous-concentration-of-markets",
+          "title": "The Endogenous Concentration of Markets",
+          "subtitle": "Corporate Resilience, Competitive Exit, and the Accumulation of Market Power",
+          "description": "Stagflation can change not only the distribution of contemporaneous profits but also the structure of future markets. This paper develops an endogenous theory of market concentration in which enterprises facing common input-cost, demand, and financing disturbances encounter heterogeneous survival constraints."
+        },
+        {
+          "order": 4,
+          "slug": "beyond-windfall-profits",
+          "title": "Beyond Windfall Profits",
+          "subtitle": "Distinguishing Scarcity Rents from Productive Economic Gains",
+          "description": "A surge in corporate profits during stagflation can reflect scarcity, increased market power, shifts in consumer expenditure, cost-reducing innovation, expansion of productive capacity, or financial exposure. These sources have different implications for welfare, taxation, investment, and inflation."
+        },
+        {
+          "order": 5,
+          "slug": "the-architecture-of-asymmetric-stabilization",
+          "title": "The Architecture of Asymmetric Stabilization",
+          "subtitle": "Industrial Profit Recycling and the Simultaneous Expansion of Supply and Demand",
+          "description": "Stagflation redistributes income and productive opportunities rather than imposing an equal loss on every enterprise and household."
         }
       ]
     }
