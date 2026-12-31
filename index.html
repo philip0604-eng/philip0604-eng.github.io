@@ -1188,7 +1188,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 #evidence-room .er-step p{font:15px/1.5 var(--er-serif)}
 #evidence-room .er-step-evidence{background:var(--er-navy);color:#fff}
 #evidence-room .er-step-evidence *{color:#fff}
-#evidence-room .er-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:23px}
+#evidence-room .er-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:24px 0 23px}
 #evidence-room .er-field{border:1px solid var(--er-line);background:#fff;color:var(--er-ink);text-align:left;min-height:60px;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:10px;font:600 18px/1.17 var(--er-serif)}
 #evidence-room .er-field small{display:block;font:600 9px/1.25 var(--er-sans);letter-spacing:.09em;margin-top:6px}
 #evidence-room .er-field[aria-pressed="true"],#evidence-room .er-topic[aria-pressed="true"]{background:var(--er-navy);color:#fff;border-color:var(--er-navy)}
@@ -1389,11 +1389,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
    <div><p class="er-kicker">RESEARCH EVIDENCE &amp; VALIDATION</p><h2 id="er-title">The Evidence <em>Room.</em></h2></div>
    <div class="er-intro"><p>From economic theory to empirical inquiry. Examine the evidence, assumptions and limitations behind research ideas.</p><div class="er-stats"><span><b>120</b> research topics</span><span><b>6</b> evidence areas</span></div></div>
   </header>
-  <div class="er-sequence">
-    <div class="er-step"><span class="er-meta">01 / THEORY</span><h3>Research question.</h3><p>State a proposition and its assumptions.</p></div>
-    <div class="er-step er-step-evidence"><span class="er-meta">02 / EVIDENCE</span><h3>Examine the evidence.</h3><p>Identify suitable data and methods.</p></div>
-    <div class="er-step"><span class="er-meta">03 / TEST</span><h3>Assess the claim.</h3><p>Distinguish evidence, uncertainty and limitations.</p></div>
-  </div>
   <nav class="er-fields" aria-label="Evidence areas"><button type="button" class="er-field" data-er-field="0" aria-pressed="true"><span>Empirical Evidence<small>20 TOPICS</small></span><span aria-hidden="true">→</span></button><button type="button" class="er-field" data-er-field="1" aria-pressed="false"><span>Historical Evidence<small>20 TOPICS</small></span><span aria-hidden="true">→</span></button><button type="button" class="er-field" data-er-field="2" aria-pressed="false"><span>Mathematical Foundations<small>20 TOPICS</small></span><span aria-hidden="true">→</span></button><button type="button" class="er-field" data-er-field="3" aria-pressed="false"><span>Comparative Evidence<small>20 TOPICS</small></span><span aria-hidden="true">→</span></button><button type="button" class="er-field" data-er-field="4" aria-pressed="false"><span>Robustness &amp; Limitations<small>20 TOPICS</small></span><span aria-hidden="true">→</span></button><button type="button" class="er-field" data-er-field="5" aria-pressed="false"><span>Testable Hypotheses<small>20 TOPICS</small></span><span aria-hidden="true">→</span></button></nav>
   <div class="er-selected"><div><p class="er-meta" id="er-field-label">SELECTED FIELD</p><h3 id="er-field-title">Empirical Evidence.</h3><p id="er-field-desc">Examine observable economic outcomes and the evidence required to evaluate research claims.</p></div><span class="er-meta" id="er-field-count">20 TOPICS</span></div>
   <div class="er-searchrow"><div class="er-search"><label for="er-search" class="er-visually-hidden">Search all evidence topics</label><input id="er-search" type="search" placeholder="Search all 120 evidence topics…" autocomplete="off"><button type="button" id="er-clear" hidden aria-label="Clear search">×</button></div><p id="er-range" role="status" aria-live="polite">Showing 1–6 of 20 topics</p></div>
