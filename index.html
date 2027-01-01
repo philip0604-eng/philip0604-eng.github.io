@@ -1735,31 +1735,31 @@ input.addEventListener('input',()=>{page=1;render()});sort.addEventListener('cha
  window.addEventListener('load',recover,{once:true});
  setTimeout(recover,6500);
 })();
-</script><script id="research-section-history-r99-script">
+</script><script id="research-section-history-r100-script">
 (function(){
 'use strict';
-// Same-document navigation for the two detail views and deliberate homepage section visits.
-const KEY='dlResearchSectionHistoryR98', controllers={};
+// One homepage entry, one current section entry, and at most one detail entry.
+const KEY='dlResearchSectionHistoryR100', OLD='dlResearchSectionHistoryR98', controllers={};
 const sectionKeys=['home','featured','research-series','themes','beyond-conventional-economics','policy-without-precedent','the-art-of-economic-design','from-the-archive','reading-guide','ai-reading-guide','discover-collection','compare-papers','economics-laboratory','counterfactual-economy','about'];
 const detailSection={lab:'economics-laboratory',cf:'counterfactual-economy'};
 const sections=new Map();
-let pendingClose=null,generation=0,registered=0,activeSection=null,lastPosition=null,scrollTimer=0,pausedUntil=0;
-const entry=()=>{const v=window.history.state?.[KEY];return v&&v.version===1&&v.views?v:null};
-function position(key=activeSection){
- const p={x:window.scrollX||0,y:window.scrollY||0},el=sections.get(key);
- if(el)p.offset=-el.getBoundingClientRect().top; // Position relative to the section, robust to layout changes.
- return p;
+let session=Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+let registered=0,activeSection='home',scrollTimer=0,pausedUntil=0,generation=0,pending=null,closeKey=null;
+const entry=()=>{const e=window.history.state?.[KEY];return e&&e.version===2&&[0,1,2].includes(e.level)&&e.views?e:null};
+function position(section=activeSection){
+ const x=window.scrollX||0,y=window.scrollY||0,el=sections.get(section);
+ return {x,y,...(el?{offset:-el.getBoundingClientRect().top}:{})};
 }
-function ownerOf(e){return e?.owner&&controllers[e.owner]?.isDetail()?e.owner:null}
-function snapshot(owner,scroll=position(),section=activeSection){
- const views={};for(const [key,c] of Object.entries(controllers))views[key]=c.capture();
- return {version:1,owner,views,scroll,section};
+function snapshot(level,section,owner=null,scroll=position(section)){
+ const views={};for(const [k,c] of Object.entries(controllers))views[k]=c.capture();
+ return {version:2,session,level,section,owner,views,scroll};
 }
-function write(method,value,url){
+function write(method,e,url){
  try{
-  const old=window.history.state;
-  const state={...((old&&typeof old==='object'&&!Array.isArray(old))?old:{}),[KEY]:value};
+  const old=window.history.state,state={...((old&&typeof old==='object'&&!Array.isArray(old))?old:{}),[KEY]:e};
+  delete state[OLD];
   if(url)window.history[method](state,'',url);else window.history[method](state,'');
+  if('scrollRestoration' in window.history)window.history.scrollRestoration='manual';
   return true;
  }catch(_){return false}
 }
@@ -1769,144 +1769,190 @@ function sectionAtViewport(){
  const vh=window.innerHeight||document.documentElement.clientHeight||800;
  const header=document.getElementById('site-header')?.getBoundingClientRect().height||0;
  const probe=Math.min(vh-1,Math.max(header+24,Math.min(vh*.31,header+170)));
- for(const [key,el] of sections){const r=el.getBoundingClientRect();if(r.top<=probe&&r.bottom>probe)return key}
- return null; // Do not record ornamental transition banners or the gaps between sections.
+ for(const [k,el] of sections){const r=el.getBoundingClientRect();if(r.top<=probe&&r.bottom>probe)return k}
+ return null;
 }
-function visit(key,where=position(key),url=null){
- if(!sections.has(key))return false;
- if(key===activeSection){
-  lastPosition=where;
-  if(url&&url!==window.location.href){
-   const e=entry();write('replaceState',snapshot(ownerOf(e),where,key),url);
-  }
-  return true;
- }
- const current=entry(),before=snapshot(ownerOf(current),lastPosition||position(),activeSection);
- const next=snapshot(null,where,key);
- // Keep previous scroll position before the browser records the new section.
- if(!write('replaceState',before))return false;
- if(!write('pushState',next,url||undefined))return false;
- generation++;activeSection=key;lastPosition=where;return true;
+function scrollToSection(section,where=null){
+ if(section==='home'){window.scrollTo({left:0,top:0,behavior:'instant'});return}
+ const el=sections.get(section);if(!el)return;
+ if(where&&Number.isFinite(where.y)){
+  const y=Number.isFinite(where.offset)?el.getBoundingClientRect().top+(window.scrollY||0)+where.offset:where.y;
+  window.scrollTo({left:where.x||0,top:Math.max(0,y),behavior:'instant'});
+ }else el.scrollIntoView({block:'start',behavior:'instant'});
 }
-function onScroll(){
- if(registered!==2)return;
- const key=sectionAtViewport();
- if(key===activeSection)lastPosition=position();
- clearTimeout(scrollTimer);
- if(Date.now()<pausedUntil||!key||key===activeSection)return;
- // Only record a section after scrolling has settled. No entries for sections merely passed.
- scrollTimer=setTimeout(()=>{
-  if(Date.now()<pausedUntil)return;
-  const settled=sectionAtViewport();
-  if(settled&&settled!==activeSection)visit(settled,position(settled));
- },700);
-}
-function scrollToSection(key){
- const el=sections.get(key);if(!el)return;
- if(key==='home')window.scrollTo({left:0,top:0,behavior:'instant'});
- else el.scrollIntoView({block:'start',behavior:'instant'});
-}
-function restore(e,closeKey=null){
- if(!e)return;
- const ticket=++generation;hold();
- activeSection=sections.has(e.section)?e.section:(e.owner?detailSection[e.owner]:sectionAtViewport());
- for(const [key,c] of Object.entries(controllers))if(e.views[key])c.restore(e.views[key]);
- if(closeKey&&controllers[closeKey]){
-  controllers[closeKey].close(false);
-  write('replaceState',snapshot(ownerOf(e),e.scroll,activeSection));
+function heroURL(){const u=new URL(window.location.href);u.hash='';return u.href}
+function restore(e,internalClose=null){
+ const ticket=++generation;hold();activeSection=e.level===0?'home':e.section;
+ for(const [k,c] of Object.entries(controllers))if(e.views[k])c.restore(e.views[k]);
+ if(internalClose&&controllers[internalClose]){
+  controllers[internalClose].close(false);
+  write('replaceState',snapshot(e.level,activeSection,e.owner,e.scroll));
  }
  window.requestAnimationFrame(()=>window.requestAnimationFrame(()=>{
-  if(ticket!==generation)return;
-  hold();
-  if(e.scroll&&Number.isFinite(e.scroll.y)){
-   const el=sections.get(activeSection),top=el&&Number.isFinite(e.scroll.offset)?el.getBoundingClientRect().top+(window.scrollY||0)+e.scroll.offset:e.scroll.y;
-   window.scrollTo({left:e.scroll.x||0,top:Math.max(0,top),behavior:'instant'});
-  }
-  else if(e.owner)controllers[e.owner]?.scrollToDetail();
-  else if(activeSection)scrollToSection(activeSection);
-  if(!e.section)activeSection=sectionAtViewport()||activeSection;
-  lastPosition=position();
+  if(ticket!==generation)return;hold();
+  if(e.level===0)scrollToSection('home');
+  else if(e.level===2&&!e.scroll&&e.owner)controllers[e.owner]?.scrollToDetail();
+  else scrollToSection(activeSection,e.scroll);
  }));
 }
+function enterFromHome(section,where,url){
+ const next=snapshot(1,section,null,where);
+ if(!write('pushState',next,url))return false;
+ activeSection=section;generation++;return true;
+}
+function enterFromList(section,where,url){
+ const next=snapshot(1,section,null,where);
+ if(!write('replaceState',next,url))return false;
+ activeSection=section;generation++;return true;
+}
+function beginRebase(section,where,url,openAction=null){
+ // Navigate to the single homepage entry, then replace the old forward branch.
+ const e=entry();if(!e||e.session!==session||e.level===0)return false;
+ pending={section,where,url,openAction,oldOwner:e.owner,session};
+ hold(1800);generation++;
+ window.history.go(-e.level);
+ return true;
+}
+function finishRebase(e){
+ const p=pending;pending=null;
+ if(!p)return false;
+ // This is a managed same-document traversal; never render an obsolete section.
+ if(!e||e.session!==p.session||e.level!==0){
+  closeKey=null;if(e)restore(e);return true;
+ }
+ if(p.oldOwner)controllers[p.oldOwner]?.close(false);
+ activeSection='home';
+ if(p.section==='home'){
+  // Refresh the base with the current catalogue state, while always positioning at the hero.
+  write('replaceState',snapshot(0,'home',null,{x:0,y:0}),p.url||heroURL());
+  hold();scrollToSection('home');return true;
+ }
+ if(!enterFromHome(p.section,p.where,p.url)){
+  activeSection=p.section;hold();scrollToSection(p.section,p.where);
+  if(p.openAction)p.openAction.apply();return true;
+ }
+ hold();scrollToSection(p.section,p.where);
+ if(p.openAction)open(p.openAction.key,p.openAction.nextView,p.openAction.apply);
+ return true;
+}
+function visit(section,where=position(section),url=null){
+ if(!sections.has(section))return false;
+ if(pending){
+  pending.section=section;pending.where=where;pending.url=url;pending.openAction=null;return true;
+ }
+ const e=entry();if(!e||e.session!==session)return false;
+ if(section==='home'){
+  if(e.level===0){activeSection='home';return true}
+  return beginRebase('home',{x:0,y:0},url||heroURL());
+ }
+ if(e.level===0)return enterFromHome(section,where,url);
+ if(e.level===1)return enterFromList(section,where,url);
+ if(e.section===section){
+  activeSection=section;return true;
+ }
+ return beginRebase(section,where,url);
+}
+function onScroll(){
+ if(registered!==2||pending)return;
+ clearTimeout(scrollTimer);
+ if(Date.now()<pausedUntil)return;
+ const section=sectionAtViewport();if(!section||section===activeSection)return;
+ // First departure from the hero is registered immediately; subsequent section changes replace that entry.
+ if(entry()?.level===0&&section!=='home'){visit(section,position(section));return}
+ scrollTimer=setTimeout(()=>{
+  if(pending||Date.now()<pausedUntil)return;
+  const settled=sectionAtViewport();
+  if(settled&&settled!==activeSection)visit(settled,position(settled));
+ },450);
+}
 function initialize(){
- for(const key of sectionKeys){const el=key==='home'?document.querySelector('section.hero'):document.getElementById(key);if(el)sections.set(key,el)}
+ for(const k of sectionKeys){const el=k==='home'?document.querySelector('section.hero'):document.getElementById(k);if(el)sections.set(k,el)}
  const e=entry();
- if(e){restore(e);return}
- const hash=window.location.hash.slice(1);
- activeSection=sections.has(hash)?hash:sectionAtViewport()||(sections.has('home')?'home':null);
- lastPosition=position();hold(700);
- // No extra entry when the page is first opened.
- write('replaceState',snapshot(null,lastPosition,activeSection));
+ if(e){session=e.session;restore(e);return}
+ const hash=window.location.hash.slice(1),target=sections.has(hash)&&hash!=='home'?hash:null;
+ // New visits always have a real home/hero entry, regardless of the current scroll offset.
+ activeSection='home';
+ const home=snapshot(0,'home',null,{x:0,y:0});
+ if(!write('replaceState',home,target?heroURL():undefined))return;
+ hold(700);
+ if(target){
+  const url=new URL(window.location.href);url.hash=hash;
+  if(enterFromHome(target,null,url.href)){hold();scrollToSection(target)}
+ }else{
+  // Fresh arrival/reload should begin at the hero; a bookmarked anchor remains supported above.
+  window.requestAnimationFrame(()=>{if(!pending&&entry()?.level===0)scrollToSection('home')});
+ }
 }
-function register(key,c){
- controllers[key]=c;registered++;
- if(registered===2)initialize();
-}
+function register(key,c){controllers[key]=c;registered++;if(registered===2)initialize()}
 function open(key,nextView,apply){
- generation++;pendingClose=null;
  const section=detailSection[key];
- // A fast click can happen before the scroll settles; commit the section immediately.
- if(activeSection!==section&&sections.has(section))visit(section,position(section));
- const current=entry(),owner=ownerOf(current),base=snapshot(owner,position(),section);
- const next={...base,owner:key,views:{...base.views,[key]:nextView},scroll:null};
- if(owner===key)write('replaceState',next);
+ if(pending){
+  pending.section=section;pending.where=position(section);pending.openAction={key,nextView,apply};return;
+ }
+ const current=entry();
+ if(!current||current.session!==session){apply();return}
+ if(current.level===2&&current.section!==section){
+  beginRebase(section,position(section),null,{key,nextView,apply});return;
+ }
+ if(current.level===0||current.section!==section){
+  if(!visit(section,position(section))){apply();return}
+  if(pending){pending.openAction={key,nextView,apply};return}
+ }
+ const e=entry(),base=snapshot(1,section,null,position(section));
+ const next={...base,level:2,owner:key,views:{...base.views,[key]:nextView},scroll:null};
+ if(e?.level===2)write('replaceState',next);
  else if(write('replaceState',base))write('pushState',next);
- activeSection=section;hold(1200);apply();lastPosition=position();
+ activeSection=section;generation++;closeKey=null;hold(1200);apply();
 }
 function close(key){
- if(pendingClose)return;
+ if(pending||closeKey)return;
  const e=entry();
- if(ownerOf(e)===key){
-  pendingClose=key;hold();window.history.back();
+ if(e?.level===2&&e.owner===key){
+  closeKey=key;hold();window.history.back();
  }else{
   generation++;hold();controllers[key]?.close(true);
-  if(e)write('replaceState',snapshot(ownerOf(e)));
+  if(e&&e.session===session)write('replaceState',snapshot(e.level,e.section,e.owner));
  }
 }
-// Record intentional interactions with a newly reached section before its click modifies the UI.
 document.addEventListener('click',event=>{
  if(registered!==2||event.button>0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
- const target=event.target;
- if(!target||typeof target.closest!=='function')return;
- for(const [key,el] of sections)if(el.contains(target)){
-  if(key!==activeSection)visit(key,position(key));
-  break;
+ const t=event.target;if(!t||typeof t.closest!=='function')return;
+ for(const [k,el] of sections)if(el.contains(t)){
+  if(k!==activeSection)visit(k,position(k));break;
  }
 },true);
-// Handle existing homepage anchor links as one managed visit instead of two duplicate entries.
 document.addEventListener('click',event=>{
  if(registered!==2||event.defaultPrevented||event.button>0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
  const a=event.target?.closest?.('a[href]');
  if(!a||a.hasAttribute('download')||(a.target&&a.target!=='_self')||a.getAttribute('aria-haspopup')==='dialog')return;
- let url;
- try{url=new URL(a.getAttribute('href'),window.location.href)}catch(_){return}
- const canonical=p=>p.replace(/\/index\.html$/i,'/');
- const here=new URL(window.location.href);
- if(url.origin!==here.origin||canonical(url.pathname)!==canonical(here.pathname)||url.search!==here.search||!url.hash)return;
- const key=url.hash.slice(1);
+ let url;try{url=new URL(a.getAttribute('href'),window.location.href)}catch(_){return}
+ const canonical=p=>p.replace(/\/index\.html$/i,'/'),here=new URL(window.location.href);
+ if(url.origin!==here.origin||canonical(url.pathname)!==canonical(here.pathname)||url.search!==here.search)return;
+ const key=url.hash?url.hash.slice(1):(a.classList?.contains('brand')?'home':null);
  if(!sections.has(key))return;
- clearTimeout(scrollTimer);
- const before=activeSection;
  if(visit(key,null,url.href)){
-  event.preventDefault();hold();scrollToSection(key);lastPosition=position();
-  // For a repeated same-section anchor, preserve the new actual scroll position.
-  if(before===key){const e=entry();if(e)write('replaceState',snapshot(ownerOf(e),lastPosition,key),url.href)}
- } // If history API is unavailable, let the native anchor work.
+  event.preventDefault();hold();if(!pending)scrollToSection(key);
+ }
 });
 window.addEventListener('scroll',onScroll,{passive:true});
 window.addEventListener('wheel',release,{passive:true});
 window.addEventListener('touchstart',release,{passive:true});
 window.addEventListener('pointerdown',release,{passive:true});
-window.addEventListener('keydown',event=>{if(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(event.key))release()});
+window.addEventListener('keydown',e=>{if(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(e.key))release()});
 window.addEventListener('popstate',()=>{
- const closeKey=pendingClose;pendingClose=null;
  const e=entry();
- if(e)restore(e,closeKey);
- else{hold();activeSection=sectionAtViewport();lastPosition=position()}
+ if(pending&&finishRebase(e))return;
+ const internalClose=closeKey;closeKey=null;
+ if(e){session=e.session;restore(e,internalClose)}
+ else{hold();activeSection=sectionAtViewport()||'home'}
+});
+window.addEventListener('pageshow',event=>{
+ // Returning from an individual paper through the browser cache must not add a new entry.
+ if(event.persisted&&!pending){const e=entry();if(e)restore(e)}
 });
 window.addEventListener('pagehide',()=>{
- clearTimeout(scrollTimer);
- const e=entry();if(e)write('replaceState',snapshot(ownerOf(e)));
+ clearTimeout(scrollTimer);const e=entry();
+ if(e&&!pending)write('replaceState',snapshot(e.level,e.section,e.owner,e.level===0?{x:0,y:0}:position(e.section)));
 });
 window.dlResearchSectionHistoryR98={register,open,close};
 })();
