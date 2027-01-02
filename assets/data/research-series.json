@@ -1,8 +1,8 @@
 {
-  "release": "2026-12-30-500-papers-r76",
-  "total_series": 82,
+  "release": "2027-01-02-550-papers-r101",
+  "total_series": 92,
   "papers_per_series": 5,
-  "total_series_papers": 410,
+  "total_series_papers": 460,
   "series": [
     {
       "slug": "purpose-bound-money",
@@ -3833,6 +3833,476 @@
           "title": "The Architecture of Asymmetric Stabilization",
           "subtitle": "Industrial Profit Recycling and the Simultaneous Expansion of Supply and Demand",
           "description": "Stagflation redistributes income and productive opportunities rather than imposing an equal loss on every enterprise and household."
+        }
+      ]
+    },
+    {
+      "slug": "the-endogenous-timing-of-monetary-policy",
+      "title": "The Endogenous Timing of Monetary Policy",
+      "category": "ADAPTIVE MONETARY DECISION TIMING",
+      "theme": "Monetary Architecture",
+      "subtheme": "Adaptive monetary decision timing",
+      "desc": "Examines how state-contingent monetary meetings, advance notices, decision delays and accountability can improve the timing of intervention without committing central banks to predetermined rate changes.",
+      "intro": "Examines how state-contingent monetary meetings, advance notices, decision delays and accountability can improve the timing of intervention without committing central banks to predetermined rate changes.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-scheduled-monetary-policy",
+          "title": "Beyond Scheduled Monetary Policy",
+          "subtitle": "Endogenous Decision Timing, Advance Announcements, and the Institutional Limits of Fixed Monetary Policy Calendars",
+          "description": "Monetary policy is conventionally modeled as the choice of an interest rate at predetermined decision dates. Yet the calendar is itself a policy parameter: it determines when new information can become a collective decision."
+        },
+        {
+          "order": 2,
+          "slug": "the-endogenous-timing-of-interest-rate-decisions",
+          "title": "The Endogenous Timing of Interest Rate Decisions",
+          "subtitle": "State-Dependent Intervention, Optimal Inaction, and the Value of Monetary Policy Flexibility",
+          "description": "This paper treats the date of an interest rate adjustment as an endogenous choice rather than an institutional constant. A central bank observes an evolving desired interest rate, conditional on its economic mandate, and chooses whether to retain its inherited instrument or pay the costs of adjustment."
+        },
+        {
+          "order": 3,
+          "slug": "the-economics-of-advance-monetary-announcements",
+          "title": "The Economics of Advance Monetary Announcements",
+          "subtitle": "Procedural Commitments, Information Effects, and the Optimal Design of Monetary Policy Notice Periods",
+          "description": "An announcement that an extraordinary monetary policy meeting will take place is neither an interest rate decision nor a promise about its eventual direction. It is nevertheless economic news."
+        },
+        {
+          "order": 4,
+          "slug": "the-economic-costs-of-monetary-policy-delay",
+          "title": "The Economic Costs of Monetary Policy Delay",
+          "subtitle": "Transmission Lags, Cumulative Economic Exposure, and the Dynamics of Persistent Damage",
+          "description": "The timing of monetary adjustment matters not only because an interest rate can be too high or too low, but because the economy evolves while the authority waits and because the economic effects of a decision require additional time to materialize. This paper develops a framework for evaluating the economic costs of the initial postponement of a warranted monetary policy review."
+        },
+        {
+          "order": 5,
+          "slug": "the-architecture-of-adaptive-central-banking",
+          "title": "The Architecture of Adaptive Central Banking",
+          "subtitle": "State-Contingent Review, Advance Notification, and Institutional Accountability",
+          "description": "Central banking requires a decision process that is predictable enough to anchor expectations and sufficiently responsive to protect the economy from losses that can accumulate between scheduled policy meetings."
+        }
+      ]
+    },
+    {
+      "slug": "the-optimal-architecture-of-sovereign-debt",
+      "title": "The Optimal Architecture of Sovereign Debt",
+      "category": "SOVEREIGN DEBT MANAGEMENT",
+      "theme": "Fiscal & Financial Stability",
+      "subtheme": "Sovereign debt management",
+      "desc": "Investigates public debt as both a fiscal liability and a financial asset, integrating optimal issuance, interest-burden stabilization, debt retirement, restructuring and sustainable fiscal governance.",
+      "intro": "Investigates public debt as both a fiscal liability and a financial asset, integrating optimal issuance, interest-burden stabilization, debt retirement, restructuring and sustainable fiscal governance.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-institutional-foundations-of-sovereign-debt",
+          "title": "The Institutional Foundations of Sovereign Debt",
+          "subtitle": "Economic Coevolution, Financial Assets, and the Conditional Necessity of Public Debt",
+          "description": "This paper develops an institutional account of sovereign debt in which the continuing existence of public liabilities is distinguished from the fiscal desirability of ever-increasing indebtedness."
+        },
+        {
+          "order": 2,
+          "slug": "the-optimal-issuance-of-sovereign-debt",
+          "title": "The Optimal Issuance of Sovereign Debt",
+          "subtitle": "Fiscal Capacity, Maturity Structure, and the Productivity of Public Borrowing",
+          "description": "This paper develops a framework for the optimal issuance of sovereign debt that distinguishes the value of maintaining a functioning government bond market from the desirability of adding new liabilities. It advances a two-stage criterion for public borrowing: financial admissibility before issuance and economic performance after expenditure."
+        },
+        {
+          "order": 3,
+          "slug": "the-intertemporal-stabilization-of-sovereign-debt",
+          "title": "The Intertemporal Stabilization of Sovereign Debt",
+          "subtitle": "Interest-Burden Corridors, Debt Retirement, and Fiscal Stabilization Reserves",
+          "description": "This paper develops an architecture for managing the interest burden of sovereign debt over successive economic cycles. It begins from the proposition that a continuing stock of government obligations may provide valuable financial services, while the government’s capacity to meet contractual payments remains scarce."
+        },
+        {
+          "order": 4,
+          "slug": "the-institutional-architecture-of-sovereign-debt-restructuring",
+          "title": "The Institutional Architecture of Sovereign Debt Restructuring",
+          "subtitle": "Crisis-Contingent Adjustment, Creditor Losses, and Fiscal–Monetary Decision Authority",
+          "description": "This paper studies exceptional sovereign debt restructuring as a component of a long-lived system of public finance. It distinguishes the ordinary management of continuing obligations from a crisis-specific change of contractual claims."
+        },
+        {
+          "order": 5,
+          "slug": "the-dynamic-sustainability-of-sovereign-debt",
+          "title": "The Dynamic Sustainability of Sovereign Debt",
+          "subtitle": "Endogenous Fiscal Capacity, Economy-Wide Debt Burdens, and Crisis-Contingent Adjustment",
+          "description": "This paper develops a long-run framework in which sovereign debt is a continuing financial institution rather than a temporary deviation from a debt-free economy. Public obligations facilitate intertemporal fiscal adjustment, provide financial assets, and can finance productive capacity."
+        }
+      ]
+    },
+    {
+      "slug": "the-endogenous-fiscal-capacity-of-sovereign-states",
+      "title": "The Endogenous Fiscal Capacity of Sovereign States",
+      "category": "FISCAL CAPACITY AND PRODUCTIVE BORROWING",
+      "theme": "Fiscal & Financial Stability",
+      "subtheme": "Fiscal capacity and productive borrowing",
+      "desc": "Examines how incremental tax receipts, public operating income and investment returns affect sovereign fiscal capacity, and how borrowing can be allocated across projects with different social and fiscal returns.",
+      "intro": "Examines how incremental tax receipts, public operating income and investment returns affect sovereign fiscal capacity, and how borrowing can be allocated across projects with different social and fiscal returns.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-the-interest-growth-differential",
+          "title": "Beyond the Interest–Growth Differential",
+          "subtitle": "Fiscal Conversion, Incremental Tax Revenue, and Net Public Income",
+          "description": "This paper asks whether a sovereign's capacity to assume additional liabilities can be better understood by tracing the increment in government resources rather than exclusively comparing the interest rate with aggregate output growth. The proposed distinction concerns the conversion of economic activity into fiscal resources, not a new universal debt ceiling."
+        },
+        {
+          "order": 2,
+          "slug": "the-marginal-fiscal-returns-to-sovereign-debt",
+          "title": "The Marginal Fiscal Returns to Sovereign Debt",
+          "subtitle": "Nonlinear Fiscal Conversion, Scale, and the Marginal Productivity of Public Borrowing",
+          "description": "The fiscal value of an additional public commitment depends on the resources it induces, not simply on the resources generated by expenditures that have already been undertaken. Even when a debt-financed program produces a positive total budgetary return, its next increment can reduce that return."
+        },
+        {
+          "order": 3,
+          "slug": "the-productive-architecture-of-government-revenue",
+          "title": "The Productive Architecture of Government Revenue",
+          "subtitle": "Production Structure, Tax Conversion, and Sustainable Public Operating Income",
+          "description": "Government revenue is frequently treated as a fraction of national output or as a set of categories whose future movement can be extrapolated from aggregate growth. This representation conceals differences in the way productive activity creates a legally taxable base, domestic expenditure, contributory social insurance receipts, and income accruing to publicly owned assets."
+        },
+        {
+          "order": 4,
+          "slug": "the-endogenous-expansion-of-sovereign-fiscal-capacity",
+          "title": "The Endogenous Expansion of Sovereign Fiscal Capacity",
+          "subtitle": "Recursive Reinvestment, Capital Preservation, and Dynamic Fiscal Regeneration",
+          "description": "Fiscal space is often assessed through a government's inherited liabilities, projected tax receipts, financing conditions and planned primary expenditure. These variables matter, but the capacity to mobilize future public resources is not necessarily fixed at the time of a fiscal decision."
+        },
+        {
+          "order": 5,
+          "slug": "the-optimal-allocation-of-public-borrowing",
+          "title": "The Optimal Allocation of Public Borrowing",
+          "subtitle": "Marginal Fiscal Returns, Social Value, and Constrained Portfolio Choice",
+          "description": "What should a government borrow for, rather than merely how much should it borrow? When public borrowing finances activities with heterogeneous effects on the economy, the cost of a liability is not the only relevant quantity."
+        }
+      ]
+    },
+    {
+      "slug": "beyond-the-phillips-curve",
+      "title": "Beyond the Phillips Curve",
+      "category": "INFLATION AND LABOR-MARKET DYNAMICS",
+      "theme": "Monetary Architecture",
+      "subtheme": "Inflation and labor-market dynamics",
+      "desc": "Reexamines the inflation–unemployment relationship through precautionary savings, consumption composition and capital-intensive investment, developing state-dependent approaches to monetary stabilization.",
+      "intro": "Reexamines the inflation–unemployment relationship through precautionary savings, consumption composition and capital-intensive investment, developing state-dependent approaches to monetary stabilization.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-endogenous-relationship-between-inflation-and-unemployment",
+          "title": "The Endogenous Relationship Between Inflation and Unemployment",
+          "subtitle": "Economic Expectations, Consumption Reallocation, and Factor Scarcity",
+          "description": "A decline in unemployment is frequently read as a signal of rising inflationary pressure. This interpretation can be useful when growth increases competition for workers, household income is translated into expenditure, and production capacity changes slowly."
+        },
+        {
+          "order": 2,
+          "slug": "the-precautionary-foundations-of-inflation",
+          "title": "The Precautionary Foundations of Inflation",
+          "subtitle": "Future Economic Security, Household Saving, and the Decoupling of Employment and Consumption",
+          "description": "An improvement in observed employment need not restore households' confidence in the continuity of their future income. When households become concerned about future job loss, reduced hours, occupational displacement or prolonged unemployment, some may accumulate precautionary reserves, repay liabilities or postpone expenditure despite an increase in their current earnings."
+        },
+        {
+          "order": 3,
+          "slug": "the-composition-of-demand-and-inflation",
+          "title": "The Composition of Demand and Inflation",
+          "subtitle": "Essential Goods, Discretionary Consumption, and Sectoral Price Dynamics",
+          "description": "A recession can alter the composition of household expenditure more rapidly than it reduces the physical need for essential goods. Households may retain purchases of inexpensive food, household supplies, and necessary services while postponing durable goods, premium variants, leisure, and restaurant meals."
+        },
+        {
+          "order": 4,
+          "slug": "the-capital-intensive-foundations-of-inflation",
+          "title": "The Capital-Intensive Foundations of Inflation",
+          "subtitle": "Investment-Led Growth, Labor Displacement, and Competition for Finance",
+          "description": "Economic expansion is often associated with stronger labor demand, consumption, and inflationary pressure. Yet capital-intensive investment in machinery, computing infrastructure, software, and automation can raise demand for finance and particular inputs while displacing workers or creating relatively few new jobs."
+        },
+        {
+          "order": 5,
+          "slug": "the-architecture-of-inflation-stabilization",
+          "title": "The Architecture of Inflation Stabilization",
+          "subtitle": "State-Dependent Monetary Policy in a Heterogeneous Economy",
+          "description": "An economy can experience falling unemployment while precautionary saving restrains demand, rising expenditure shares for essentials while aggregate spending contracts, or investment-led growth that intensifies competition for finance and inputs without creating enough jobs."
+        }
+      ]
+    },
+    {
+      "slug": "the-optimal-stabilization-of-global-capital-flows",
+      "title": "The Optimal Stabilization of Global Capital Flows",
+      "category": "CAPITAL FLOWS AND MONETARY SOVEREIGNTY",
+      "theme": "Global Development",
+      "subtheme": "Capital flows and monetary sovereignty",
+      "desc": "Investigates currency-conversion externalities, local-currency retention contracts and capital-exit regulations, evaluating how emerging economies can preserve policy autonomy while maintaining international investment.",
+      "intro": "Investigates currency-conversion externalities, local-currency retention contracts and capital-exit regulations, evaluating how emerging economies can preserve policy autonomy while maintaining international investment.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-externalities-of-international-capital-mobility",
+          "title": "The Externalities of International Capital Mobility",
+          "subtitle": "Currency-Conversion Externalities and the Vulnerability of Developing Economies",
+          "description": "International capital mobility permits economies to draw on savings beyond national borders, allocate risk and finance investment. Under floating exchange rates, however, a large and rapid withdrawal of foreign portfolio capital may induce a much larger adjustment than the original investment decision would suggest."
+        },
+        {
+          "order": 2,
+          "slug": "the-architecture-of-currency-retention",
+          "title": "The Architecture of Currency Retention",
+          "subtitle": "Contract Design, Local-Currency Claims, and the Stabilization of Capital Exits",
+          "description": "This paper proposes a Currency Retention Requirement (CRR) as a targeted institutional response to disruptive international capital conversion under floating exchange rates. The proposal separates the sale of an underlying investment from the elimination of the investor's exposure to its original host currency."
+        },
+        {
+          "order": 3,
+          "slug": "the-optimal-regulation-of-capital-outflows",
+          "title": "The Optimal Regulation of Capital Outflows",
+          "subtitle": "Optimal Retention Rates, Release Horizons, and Crisis-Contingent Policy",
+          "description": "International portfolio reallocation can be socially beneficial without every temporal pattern of currency conversion being equally desirable. This paper develops a conditional theory of the optimal regulation of large capital outflows under floating exchange rates."
+        },
+        {
+          "order": 4,
+          "slug": "beyond-exchange-rate-intervention",
+          "title": "Beyond Exchange Rate Intervention",
+          "subtitle": "Foreign-Exchange Reserves, Currency Retention, and the Costs of Stabilization",
+          "description": "A floating exchange rate may absorb international shocks without public intervention, but disorderly capital conversion can impose large costs when foreign-exchange markets are shallow and domestic balance sheets are sensitive to depreciation."
+        },
+        {
+          "order": 5,
+          "slug": "the-monetary-sovereignty-of-developing-economies",
+          "title": "The Monetary Sovereignty of Developing Economies",
+          "subtitle": "Capital Mobility, Domestic Policy Autonomy, and International Risk Sharing",
+          "description": "Formal monetary independence does not guarantee that the interest-rate decisions of a developing economy can be made primarily in response to domestic conditions."
+        }
+      ]
+    },
+    {
+      "slug": "the-monetary-absorptive-capacity-of-the-economy",
+      "title": "The Monetary Absorptive Capacity of the Economy",
+      "category": "MONETARY CAPACITY AND INFLATION",
+      "theme": "Monetary Architecture",
+      "subtheme": "Monetary capacity and inflation",
+      "desc": "Develops a capacity-based framework for monetary expansion, examining spending activation, sectoral constraints, productive investment and the conditions under which additional money can finance real output growth.",
+      "intro": "Develops a capacity-based framework for monetary expansion, examining spending activation, sectoral constraints, productive investment and the conditions under which additional money can finance real output growth.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-monetary-absorptive-capacity-of-the-economy",
+          "title": "The Monetary Absorptive Capacity of the Economy",
+          "subtitle": "Beyond the Quantity Theory of Money",
+          "description": "This paper proposes a conditional interpretation of monetary inflation. An increase in the quantity of money does not, by itself, determine the direction or magnitude of the price response."
+        },
+        {
+          "order": 2,
+          "slug": "the-unequal-capacity-to-absorb-money",
+          "title": "The Unequal Capacity to Absorb Money",
+          "subtitle": "Sectoral Heterogeneity, Market Competition, and the Distribution of Inflation",
+          "description": "The capacity of an economy to accommodate monetary expansion is distributed unevenly across its constituent markets. A monetary impulse of a given magnitude may increase production in one industry, increase prices in another, and bid up the value of existing assets in a third."
+        },
+        {
+          "order": 3,
+          "slug": "the-endogenous-expansion-of-monetary-capacity",
+          "title": "The Endogenous Expansion of Monetary Capacity",
+          "subtitle": "Technological Progress, Industrial Evolution, and Non-Inflationary Growth",
+          "description": "The economy’s ability to accommodate additional money is not fixed. Capital formation, technological diffusion, industrial reorganization and reductions in unit production costs can enlarge the amount of purchasing power consistent with price stability."
+        },
+        {
+          "order": 4,
+          "slug": "money-creates-its-own-capacity",
+          "title": "Money Creates Its Own Capacity",
+          "subtitle": "Productive Monetary Expansion and the Recursive Dynamics of Economic Growth",
+          "description": "Monetary expansion can alter the future production system that constrains its own inflationary consequences. This paper develops a recursive monetary-capacity theory in which credit- financed productive expenditure increases usable output, realized performance affects subsequent financing, and competing asset-valuation feedback can enlarge debt without a corresponding addition to supply."
+        },
+        {
+          "order": 5,
+          "slug": "the-optimal-architecture-of-monetary-expansion",
+          "title": "The Optimal Architecture of Monetary Expansion",
+          "subtitle": "Capacity-Based Central Banking and the Prevention of Inflation",
+          "description": "The inflationary consequences of monetary expansion depend on the expenditure it activates and the real capacity available to accommodate that expenditure. This paper develops a policy architecture in which monetary authorities evaluate conditional, horizon-specific absorption constraints rather than assign an immutable safe rate of money growth."
+        }
+      ]
+    },
+    {
+      "slug": "the-productive-architecture-of-information-asymmetry",
+      "title": "The Productive Architecture of Information Asymmetry",
+      "category": "PROPRIETARY KNOWLEDGE AND PRODUCTIVE DIFFERENTIATION",
+      "theme": "Innovation",
+      "subtheme": "Proprietary knowledge and productive differentiation",
+      "desc": "Distinguishes transaction opacity from knowledge-based productive differentiation, examining research incentives, proprietary capital, market transformations and institutions that balance innovation with competition.",
+      "intro": "Distinguishes transaction opacity from knowledge-based productive differentiation, examining research incentives, proprietary capital, market transformations and institutions that balance innovation with competition.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-the-economics-of-imperfect-information",
+          "title": "Beyond the Economics of Imperfect Information",
+          "subtitle": "From Market Distortion to Productive Differentiation",
+          "description": "Digitalization changes not only the cost of acquiring information but also the economic function of differences in information and knowledge. Classical analyses of adverse selection, screening, and search emphasize losses that arise when market participants cannot evaluate existing opportunities."
+        },
+        {
+          "order": 2,
+          "slug": "the-endogenous-creation-of-information-asymmetry",
+          "title": "The Endogenous Creation of Information Asymmetry",
+          "subtitle": "Research, Innovation, and the Accumulation of Proprietary Knowledge",
+          "description": "The acquisition of transaction-relevant information and the creation of productive knowledge are distinct economic activities. A firm can reveal credible information about the value, reliability, and compatibility of its output while deliberately maintaining unequal access to the methods that generate that output."
+        },
+        {
+          "order": 3,
+          "slug": "proprietary-knowledge-as-productive-capital",
+          "title": "Proprietary Knowledge as Productive Capital",
+          "subtitle": "Accumulation, Complementarity, and the Dynamics of Firm Productivity",
+          "description": "A firm may have accurate information about its competitors’ products and nevertheless be unable to produce comparable goods with comparable resources. The persistence of that difference requires a theory of productive capital, rather than a theory of imperfect observation alone."
+        },
+        {
+          "order": 4,
+          "slug": "the-endogenous-transformation-of-supply-and-demand",
+          "title": "The Endogenous Transformation of Supply and Demand",
+          "subtitle": "Productive Information Asymmetry, Market Equilibrium, and Intersectoral Propagation",
+          "description": "Information that cannot be freely replicated by competitors can nonetheless produce goods whose quality, reliability, and price are readily verified by consumers. The economic significance of such informational differentiation lies partly in its ability to change the feasible set of production and the value of available goods."
+        },
+        {
+          "order": 5,
+          "slug": "the-optimal-architecture-of-productive-information-asymmetry",
+          "title": "The Optimal Architecture of Productive Information Asymmetry",
+          "subtitle": "Innovation Incentives, Knowledge Diffusion, and the Institutional Design of Competition",
+          "description": "Information asymmetry can arise from two economically different circumstances: an inability to evaluate the terms of an exchange and a productive capability that one organization has created but others cannot readily reproduce. The first calls for an inquiry into the quality of market information; the second calls for an inquiry into the creation, deployment, and diffusion of productive capital."
+        }
+      ]
+    },
+    {
+      "slug": "the-optimal-taxation-of-price-rigidity",
+      "title": "The Optimal Taxation of Price Rigidity",
+      "category": "PRICE RIGIDITY AND CORRECTIVE FISCAL INSTRUMENTS",
+      "theme": "Fiscal & Financial Stability",
+      "subtheme": "Price rigidity and corrective fiscal instruments",
+      "desc": "Examines conditional price benchmarks and targeted taxation of persistent markups after cost reversals, considering adjustment incentives, purchasing power, productive capacity and limits on fiscal intervention.",
+      "intro": "Examines conditional price benchmarks and targeted taxation of persistent markups after cost reversals, considering adjustment incentives, purchasing power, productive capacity and limits on fiscal intervention.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-economics-of-downward-price-rigidity",
+          "title": "The Economics of Downward Price Rigidity",
+          "subtitle": "Persistent Price Gaps, Endogenous Adjustment, and the Welfare Cost of Delayed Disinflation",
+          "description": "This paper studies a specific market failure that can arise after an adverse cost shock has passed: the private incentives, contractual arrangements, information constraints, and strategic interactions governing posted prices may cause the price level to remain above the level warranted by current demand and production costs. The distinction between a high price and a delayed price adjustment is essential."
+        },
+        {
+          "order": 2,
+          "slug": "the-taxation-of-persistent-price-markups",
+          "title": "The Taxation of Persistent Price Markups",
+          "subtitle": "Conditional Price Benchmarks, Incentive-Compatible Fiscal Design, and the Protection of Productive Returns",
+          "description": "When input costs fall after an adverse supply shock, some firms retain previously elevated prices. This paper examines whether a targeted fiscal instrument can induce warranted price reductions without confusing ordinary commercial margins, economic rents, and persistent price discrepancies."
+        },
+        {
+          "order": 3,
+          "slug": "the-fiscal-acceleration-of-price-adjustment",
+          "title": "The Fiscal Acceleration of Price Adjustment",
+          "subtitle": "State-Contingent Timing, Forward-Looking Firms, and the Design of Temporary Corrective Taxation",
+          "description": "The distributional and allocative consequences of a supply shock depend not only on the eventual level of prices but also on the time required for prices to reflect a recovery of production conditions. This paper studies whether prospective taxation of persistent positive price gaps can accelerate warranted downward adjustment."
+        },
+        {
+          "order": 4,
+          "slug": "beyond-demand-side-disinflation",
+          "title": "Beyond Demand-Side Disinflation",
+          "subtitle": "State-Contingent Fiscal Correction, Price Stability, and the Preservation of Productive Activity",
+          "description": "A rise in the aggregate price level need not originate in a generalized excess of spending, and a persistent high level of prices need not imply continuing inflation. When the costs underlying a temporary price increase normalize but particular firms retain previously elevated prices, suppressing aggregate demand may be an indirect and costly means of restoring appropriate relative prices."
+        },
+        {
+          "order": 5,
+          "slug": "the-macroeconomics-of-price-rigidity-taxation",
+          "title": "The Macroeconomics of Price Rigidity Taxation",
+          "subtitle": "Household Purchasing Power, Fiscal Recycling, Productive Capacity, and the Limits of Corrective Intervention",
+          "description": "A corrective tax on persistent price discrepancies is neither conventional revenue taxation nor an automatic cure for inflation. Its distinctive purpose is to change the private return to keeping an elevated price after the justification for that price has weakened."
+        }
+      ]
+    },
+    {
+      "slug": "the-endogenous-dynamics-of-information-markets",
+      "title": "The Endogenous Dynamics of Information Markets",
+      "category": "ATTENTION AND INFORMATION-MARKET DESIGN",
+      "theme": "Innovation",
+      "subtheme": "Attention and information-market design",
+      "desc": "Explores short- and long-term attention, durable information brands, renewed demand, originality and artificial intelligence, tracing how platform governance can support discovery and informative competition.",
+      "intro": "Explores short- and long-term attention, durable information brands, renewed demand, originality and artificial intelligence, tracing how platform governance can support discovery and informative competition.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "the-heterogeneous-architecture-of-attention",
+          "title": "The Heterogeneous Architecture of Attention",
+          "subtitle": "Short-Term Salience, Long-Term Engagement, and the Economics of Attention Conversion",
+          "description": "Attention is not economically homogeneous. A consumer who briefly follows a public event can simultaneously maintain a durable relationship with a specialist information provider."
+        },
+        {
+          "order": 2,
+          "slug": "the-endogenous-formation-of-information-brands",
+          "title": "The Endogenous Formation of Information Brands",
+          "subtitle": "Trust Accumulation, Subscription Markets, and the Capitalization of Future Information",
+          "description": "An information producer does not merely sell the information already created. By repeatedly offering useful and attributable outputs, the producer can establish an identifiable source that consumers expect to consult in the future."
+        },
+        {
+          "order": 3,
+          "slug": "the-endogenous-renewal-of-information-demand",
+          "title": "The Endogenous Renewal of Information Demand",
+          "subtitle": "Curatorial Production, Sequential Curiosity, and the Non-Satiation of Information Consumption",
+          "description": "The demand for information is usually described as the response of individuals to uncertainty, preexisting interests, or opportunities for improved decisions. This paper develops a complementary supply-side theory: the production and organization of useful information can create new, previously unrecognized questions."
+        },
+        {
+          "order": 4,
+          "slug": "the-endogenous-value-of-original-information",
+          "title": "The Endogenous Value of Original Information",
+          "subtitle": "Artificial Intelligence, Scarcity Premiums, and the Economics of Disclosure",
+          "description": "Artificial intelligence changes the economics of information production by lowering the cost of creating, adapting, and distributing many forms of content. Yet a decline in the cost of generating content need not imply an equivalent decline in the economic value of all information."
+        },
+        {
+          "order": 5,
+          "slug": "the-optimal-architecture-of-information-markets",
+          "title": "The Optimal Architecture of Information Markets",
+          "subtitle": "Algorithmic Intermediation, Endogenous Supply, and Accountable Governance",
+          "description": "Digital information markets are shaped not only by the preferences of recipients and the production decisions of creators, but also by the institutions that determine which available information becomes visible. This paper develops a theory of algorithmic intermediation as an endogenous technology of market formation."
+        }
+      ]
+    },
+    {
+      "slug": "the-architecture-of-intergovernmental-credit",
+      "title": "The Architecture of Intergovernmental Credit",
+      "category": "BILATERAL SOVEREIGN FINANCE",
+      "theme": "Global Development",
+      "subtheme": "Bilateral sovereign finance",
+      "desc": "Examines government-to-government lending as a complement to multilateral assistance, weighing repayment safeguards, sovereign policy autonomy, development incentives, countercyclical support and cooperation.",
+      "intro": "Examines government-to-government lending as a complement to multilateral assistance, weighing repayment safeguards, sovereign policy autonomy, development incentives, countercyclical support and cooperation.",
+      "angle": "Five independent research manuscripts examine proposed mechanisms and institutional designs. Read the original papers for the assumptions, evidence, limitations and scope of the results.",
+      "papers": [
+        {
+          "order": 1,
+          "slug": "beyond-imf-centered-finance",
+          "title": "Beyond IMF-Centered Finance",
+          "subtitle": "The Institutional Separation of Financial Assistance and Economic Policy",
+          "description": "International financial assistance invites a distinction that is often obscured by debates over the effectiveness of conditionality: whether agreement on the objectives of a sovereign’s recovery justifies making a lender’s preferred means of recovery a condition of access to finance."
+        },
+        {
+          "order": 2,
+          "slug": "the-endogenous-incentives-of-sovereign-lending",
+          "title": "The Endogenous Incentives of Sovereign Lending",
+          "subtitle": "Trade, Industrialization, and the Mutual Benefits of International Credit",
+          "description": "This paper investigates why an advanced-economy government might voluntarily provide ordinary, untied credit to a developing sovereign at a rate below the creditor’s own funding cost. The argument does not depend on compulsory purchases, ownership of productive assets, automatic participation in industrial growth, or the presumption that all developmental lending yields fiscal profits."
+        },
+        {
+          "order": 3,
+          "slug": "the-paradox-of-development-finance",
+          "title": "The Paradox of Development Finance",
+          "subtitle": "Financial Need, Sovereign Creditworthiness, and the Ethics of Bilateral Lending",
+          "description": "Why do the sovereigns that most urgently need external financing often possess the least economically attractive opportunities for bilateral lenders?"
+        },
+        {
+          "order": 4,
+          "slug": "the-countercyclical-architecture-of-sovereign-credit",
+          "title": "The Countercyclical Architecture of Sovereign Credit",
+          "subtitle": "Bilateral Liquidity, Crisis Prevention, and the Preservation of Development Capacity",
+          "description": "A developing economy can face a destructive shortage of foreign-currency liquidity even when the productive activity that would sustain its future repayment capacity remains economically viable. The timing of external public credit therefore matters independently of its interest rate or face value."
+        },
+        {
+          "order": 5,
+          "slug": "the-architecture-of-cooperative-sovereign-finance",
+          "title": "The Architecture of Cooperative Sovereign Finance",
+          "subtitle": "Bilateral Credit, Collective Responsibility, and the Foundations of Peace",
+          "description": "An international lending architecture organized exclusively around the creditor’s commercial advantage risks directing favorable finance toward economically attractive developing countries and away from countries whose need is most acute. Yet responding to desperation by creating obligations that cannot reasonably be serviced would reproduce another kind of exclusion."
         }
       ]
     }

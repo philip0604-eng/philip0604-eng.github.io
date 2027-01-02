@@ -1,7 +1,7 @@
 {
-  "release": "2026-12-30-500-papers-r76",
-  "previous_archive_papers": 450,
-  "current_archive_papers": 500,
+  "release": "2027-01-02-550-papers-r101",
+  "previous_archive_papers": 500,
+  "current_archive_papers": 550,
   "new_papers": 50,
   "highlighted_threads": [
     {
@@ -147,6 +147,146 @@
         "institutionalizing-human-goodness"
       ],
       "field": "Political Economy"
+    },
+    {
+      "number": 13,
+      "category": "ADAPTIVE MONETARY DECISION TIMING",
+      "title": "The Endogenous Timing of Monetary Policy",
+      "description": "Examines how state-contingent monetary meetings, advance notices, decision delays and accountability can improve the timing of intervention without committing central banks to predetermined rate changes.",
+      "papers": [
+        "beyond-scheduled-monetary-policy",
+        "the-endogenous-timing-of-interest-rate-decisions",
+        "the-economics-of-advance-monetary-announcements",
+        "the-economic-costs-of-monetary-policy-delay",
+        "the-architecture-of-adaptive-central-banking"
+      ],
+      "field": "Monetary Architecture"
+    },
+    {
+      "number": 14,
+      "category": "SOVEREIGN DEBT MANAGEMENT",
+      "title": "The Optimal Architecture of Sovereign Debt",
+      "description": "Investigates public debt as both a fiscal liability and a financial asset, integrating optimal issuance, interest-burden stabilization, debt retirement, restructuring and sustainable fiscal governance.",
+      "papers": [
+        "the-institutional-foundations-of-sovereign-debt",
+        "the-optimal-issuance-of-sovereign-debt",
+        "the-intertemporal-stabilization-of-sovereign-debt",
+        "the-institutional-architecture-of-sovereign-debt-restructuring",
+        "the-dynamic-sustainability-of-sovereign-debt"
+      ],
+      "field": "Fiscal & Financial Stability"
+    },
+    {
+      "number": 15,
+      "category": "FISCAL CAPACITY AND PRODUCTIVE BORROWING",
+      "title": "The Endogenous Fiscal Capacity of Sovereign States",
+      "description": "Examines how incremental tax receipts, public operating income and investment returns affect sovereign fiscal capacity, and how borrowing can be allocated across projects with different social and fiscal returns.",
+      "papers": [
+        "beyond-the-interest-growth-differential",
+        "the-marginal-fiscal-returns-to-sovereign-debt",
+        "the-productive-architecture-of-government-revenue",
+        "the-endogenous-expansion-of-sovereign-fiscal-capacity",
+        "the-optimal-allocation-of-public-borrowing"
+      ],
+      "field": "Fiscal & Financial Stability"
+    },
+    {
+      "number": 16,
+      "category": "INFLATION AND LABOR-MARKET DYNAMICS",
+      "title": "Beyond the Phillips Curve",
+      "description": "Reexamines the inflation–unemployment relationship through precautionary savings, consumption composition and capital-intensive investment, developing state-dependent approaches to monetary stabilization.",
+      "papers": [
+        "the-endogenous-relationship-between-inflation-and-unemployment",
+        "the-precautionary-foundations-of-inflation",
+        "the-composition-of-demand-and-inflation",
+        "the-capital-intensive-foundations-of-inflation",
+        "the-architecture-of-inflation-stabilization"
+      ],
+      "field": "Monetary Architecture"
+    },
+    {
+      "number": 17,
+      "category": "CAPITAL FLOWS AND MONETARY SOVEREIGNTY",
+      "title": "The Optimal Stabilization of Global Capital Flows",
+      "description": "Investigates currency-conversion externalities, local-currency retention contracts and capital-exit regulations, evaluating how emerging economies can preserve policy autonomy while maintaining international investment.",
+      "papers": [
+        "the-externalities-of-international-capital-mobility",
+        "the-architecture-of-currency-retention",
+        "the-optimal-regulation-of-capital-outflows",
+        "beyond-exchange-rate-intervention",
+        "the-monetary-sovereignty-of-developing-economies"
+      ],
+      "field": "Global Development"
+    },
+    {
+      "number": 18,
+      "category": "MONETARY CAPACITY AND INFLATION",
+      "title": "The Monetary Absorptive Capacity of the Economy",
+      "description": "Develops a capacity-based framework for monetary expansion, examining spending activation, sectoral constraints, productive investment and the conditions under which additional money can finance real output growth.",
+      "papers": [
+        "the-monetary-absorptive-capacity-of-the-economy",
+        "the-unequal-capacity-to-absorb-money",
+        "the-endogenous-expansion-of-monetary-capacity",
+        "money-creates-its-own-capacity",
+        "the-optimal-architecture-of-monetary-expansion"
+      ],
+      "field": "Monetary Architecture"
+    },
+    {
+      "number": 19,
+      "category": "PROPRIETARY KNOWLEDGE AND PRODUCTIVE DIFFERENTIATION",
+      "title": "The Productive Architecture of Information Asymmetry",
+      "description": "Distinguishes transaction opacity from knowledge-based productive differentiation, examining research incentives, proprietary capital, market transformations and institutions that balance innovation with competition.",
+      "papers": [
+        "beyond-the-economics-of-imperfect-information",
+        "the-endogenous-creation-of-information-asymmetry",
+        "proprietary-knowledge-as-productive-capital",
+        "the-endogenous-transformation-of-supply-and-demand",
+        "the-optimal-architecture-of-productive-information-asymmetry"
+      ],
+      "field": "Innovation"
+    },
+    {
+      "number": 20,
+      "category": "PRICE RIGIDITY AND CORRECTIVE FISCAL INSTRUMENTS",
+      "title": "The Optimal Taxation of Price Rigidity",
+      "description": "Examines conditional price benchmarks and targeted taxation of persistent markups after cost reversals, considering adjustment incentives, purchasing power, productive capacity and limits on fiscal intervention.",
+      "papers": [
+        "the-economics-of-downward-price-rigidity",
+        "the-taxation-of-persistent-price-markups",
+        "the-fiscal-acceleration-of-price-adjustment",
+        "beyond-demand-side-disinflation",
+        "the-macroeconomics-of-price-rigidity-taxation"
+      ],
+      "field": "Fiscal & Financial Stability"
+    },
+    {
+      "number": 21,
+      "category": "ATTENTION AND INFORMATION-MARKET DESIGN",
+      "title": "The Endogenous Dynamics of Information Markets",
+      "description": "Explores short- and long-term attention, durable information brands, renewed demand, originality and artificial intelligence, tracing how platform governance can support discovery and informative competition.",
+      "papers": [
+        "the-heterogeneous-architecture-of-attention",
+        "the-endogenous-formation-of-information-brands",
+        "the-endogenous-renewal-of-information-demand",
+        "the-endogenous-value-of-original-information",
+        "the-optimal-architecture-of-information-markets"
+      ],
+      "field": "Innovation"
+    },
+    {
+      "number": 22,
+      "category": "BILATERAL SOVEREIGN FINANCE",
+      "title": "The Architecture of Intergovernmental Credit",
+      "description": "Examines government-to-government lending as a complement to multilateral assistance, weighing repayment safeguards, sovereign policy autonomy, development incentives, countercyclical support and cooperation.",
+      "papers": [
+        "beyond-imf-centered-finance",
+        "the-endogenous-incentives-of-sovereign-lending",
+        "the-paradox-of-development-finance",
+        "the-countercyclical-architecture-of-sovereign-credit",
+        "the-architecture-of-cooperative-sovereign-finance"
+      ],
+      "field": "Global Development"
     }
   ]
 }

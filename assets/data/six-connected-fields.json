@@ -1,20 +1,20 @@
 {
-  "release": "2026-12-30-500-papers-r76",
+  "release": "2027-01-02-550-papers-r101",
   "title": "Six connected fields — author-selected final classification",
-  "total_papers": 500,
-  "unique_papers": 500,
+  "total_papers": 550,
+  "unique_papers": 550,
   "field_counts": {
-    "Monetary Architecture": 110,
-    "Global Development": 60,
+    "Monetary Architecture": 125,
+    "Global Development": 70,
     "Inequality": 111,
-    "Fiscal & Financial Stability": 80,
-    "Innovation": 92,
+    "Fiscal & Financial Stability": 95,
+    "Innovation": 102,
     "Political Economy": 47
   },
   "fields": [
     {
       "field": "Monetary Architecture",
-      "count": 110,
+      "count": 125,
       "description": "Monetary design, interest rates, direct intervention, stabilization reserves and purpose-oriented allocation. Sectoral inflation, price-sensitive fiscal measures and purchasing-power protection.",
       "papers": [
         {
@@ -566,12 +566,87 @@
           "order": 110,
           "slug": "the-architecture-of-endogenous-monetary-policy",
           "title": "The Architecture of Endogenous Monetary Policy"
+        },
+        {
+          "order": 111,
+          "slug": "beyond-scheduled-monetary-policy",
+          "title": "Beyond Scheduled Monetary Policy"
+        },
+        {
+          "order": 112,
+          "slug": "the-endogenous-timing-of-interest-rate-decisions",
+          "title": "The Endogenous Timing of Interest Rate Decisions"
+        },
+        {
+          "order": 113,
+          "slug": "the-economics-of-advance-monetary-announcements",
+          "title": "The Economics of Advance Monetary Announcements"
+        },
+        {
+          "order": 114,
+          "slug": "the-economic-costs-of-monetary-policy-delay",
+          "title": "The Economic Costs of Monetary Policy Delay"
+        },
+        {
+          "order": 115,
+          "slug": "the-architecture-of-adaptive-central-banking",
+          "title": "The Architecture of Adaptive Central Banking"
+        },
+        {
+          "order": 116,
+          "slug": "the-endogenous-relationship-between-inflation-and-unemployment",
+          "title": "The Endogenous Relationship Between Inflation and Unemployment"
+        },
+        {
+          "order": 117,
+          "slug": "the-precautionary-foundations-of-inflation",
+          "title": "The Precautionary Foundations of Inflation"
+        },
+        {
+          "order": 118,
+          "slug": "the-composition-of-demand-and-inflation",
+          "title": "The Composition of Demand and Inflation"
+        },
+        {
+          "order": 119,
+          "slug": "the-capital-intensive-foundations-of-inflation",
+          "title": "The Capital-Intensive Foundations of Inflation"
+        },
+        {
+          "order": 120,
+          "slug": "the-architecture-of-inflation-stabilization",
+          "title": "The Architecture of Inflation Stabilization"
+        },
+        {
+          "order": 121,
+          "slug": "the-monetary-absorptive-capacity-of-the-economy",
+          "title": "The Monetary Absorptive Capacity of the Economy"
+        },
+        {
+          "order": 122,
+          "slug": "the-unequal-capacity-to-absorb-money",
+          "title": "The Unequal Capacity to Absorb Money"
+        },
+        {
+          "order": 123,
+          "slug": "the-endogenous-expansion-of-monetary-capacity",
+          "title": "The Endogenous Expansion of Monetary Capacity"
+        },
+        {
+          "order": 124,
+          "slug": "money-creates-its-own-capacity",
+          "title": "Money Creates Its Own Capacity"
+        },
+        {
+          "order": 125,
+          "slug": "the-optimal-architecture-of-monetary-expansion",
+          "title": "The Optimal Architecture of Monetary Expansion"
         }
       ]
     },
     {
       "field": "Global Development",
-      "count": 60,
+      "count": 70,
       "description": "Global production networks, trade integration, industrial incubation, environmental technology and development. Scalable urban opportunity and coordinated international adjustment.",
       "papers": [
         {
@@ -873,6 +948,56 @@
           "order": 60,
           "slug": "the-institutional-design-of-global-carbon-taxation",
           "title": "The Institutional Design of Global Carbon Taxation"
+        },
+        {
+          "order": 61,
+          "slug": "the-externalities-of-international-capital-mobility",
+          "title": "The Externalities of International Capital Mobility"
+        },
+        {
+          "order": 62,
+          "slug": "the-architecture-of-currency-retention",
+          "title": "The Architecture of Currency Retention"
+        },
+        {
+          "order": 63,
+          "slug": "the-optimal-regulation-of-capital-outflows",
+          "title": "The Optimal Regulation of Capital Outflows"
+        },
+        {
+          "order": 64,
+          "slug": "beyond-exchange-rate-intervention",
+          "title": "Beyond Exchange Rate Intervention"
+        },
+        {
+          "order": 65,
+          "slug": "the-monetary-sovereignty-of-developing-economies",
+          "title": "The Monetary Sovereignty of Developing Economies"
+        },
+        {
+          "order": 66,
+          "slug": "beyond-imf-centered-finance",
+          "title": "Beyond IMF-Centered Finance"
+        },
+        {
+          "order": 67,
+          "slug": "the-endogenous-incentives-of-sovereign-lending",
+          "title": "The Endogenous Incentives of Sovereign Lending"
+        },
+        {
+          "order": 68,
+          "slug": "the-paradox-of-development-finance",
+          "title": "The Paradox of Development Finance"
+        },
+        {
+          "order": 69,
+          "slug": "the-countercyclical-architecture-of-sovereign-credit",
+          "title": "The Countercyclical Architecture of Sovereign Credit"
+        },
+        {
+          "order": 70,
+          "slug": "the-architecture-of-cooperative-sovereign-finance",
+          "title": "The Architecture of Cooperative Sovereign Finance"
         }
       ]
     },
@@ -1440,7 +1565,7 @@
     },
     {
       "field": "Fiscal & Financial Stability",
-      "count": 80,
+      "count": 95,
       "description": "Sovereign finance, public capital, credit guarantees, banking resilience and countercyclical intervention. Portfolio-based global reserve money and multilateral liquidity.",
       "papers": [
         {
@@ -1842,12 +1967,87 @@
           "order": 80,
           "slug": "the-architecture-of-asymmetric-stabilization",
           "title": "The Architecture of Asymmetric Stabilization"
+        },
+        {
+          "order": 81,
+          "slug": "the-institutional-foundations-of-sovereign-debt",
+          "title": "The Institutional Foundations of Sovereign Debt"
+        },
+        {
+          "order": 82,
+          "slug": "the-optimal-issuance-of-sovereign-debt",
+          "title": "The Optimal Issuance of Sovereign Debt"
+        },
+        {
+          "order": 83,
+          "slug": "the-intertemporal-stabilization-of-sovereign-debt",
+          "title": "The Intertemporal Stabilization of Sovereign Debt"
+        },
+        {
+          "order": 84,
+          "slug": "the-institutional-architecture-of-sovereign-debt-restructuring",
+          "title": "The Institutional Architecture of Sovereign Debt Restructuring"
+        },
+        {
+          "order": 85,
+          "slug": "the-dynamic-sustainability-of-sovereign-debt",
+          "title": "The Dynamic Sustainability of Sovereign Debt"
+        },
+        {
+          "order": 86,
+          "slug": "beyond-the-interest-growth-differential",
+          "title": "Beyond the Interest–Growth Differential"
+        },
+        {
+          "order": 87,
+          "slug": "the-marginal-fiscal-returns-to-sovereign-debt",
+          "title": "The Marginal Fiscal Returns to Sovereign Debt"
+        },
+        {
+          "order": 88,
+          "slug": "the-productive-architecture-of-government-revenue",
+          "title": "The Productive Architecture of Government Revenue"
+        },
+        {
+          "order": 89,
+          "slug": "the-endogenous-expansion-of-sovereign-fiscal-capacity",
+          "title": "The Endogenous Expansion of Sovereign Fiscal Capacity"
+        },
+        {
+          "order": 90,
+          "slug": "the-optimal-allocation-of-public-borrowing",
+          "title": "The Optimal Allocation of Public Borrowing"
+        },
+        {
+          "order": 91,
+          "slug": "the-economics-of-downward-price-rigidity",
+          "title": "The Economics of Downward Price Rigidity"
+        },
+        {
+          "order": 92,
+          "slug": "the-taxation-of-persistent-price-markups",
+          "title": "The Taxation of Persistent Price Markups"
+        },
+        {
+          "order": 93,
+          "slug": "the-fiscal-acceleration-of-price-adjustment",
+          "title": "The Fiscal Acceleration of Price Adjustment"
+        },
+        {
+          "order": 94,
+          "slug": "beyond-demand-side-disinflation",
+          "title": "Beyond Demand-Side Disinflation"
+        },
+        {
+          "order": 95,
+          "slug": "the-macroeconomics-of-price-rigidity-taxation",
+          "title": "The Macroeconomics of Price Rigidity Taxation"
         }
       ]
     },
     {
       "field": "Innovation",
-      "count": 92,
+      "count": 102,
       "description": "AI ownership, entrepreneurship, education, strategic market creation and productive investment. Information obsolescence, technological investment cycles and innovation capabilities.",
       "papers": [
         {
@@ -2309,6 +2509,56 @@
           "order": 92,
           "slug": "from-market-equilibrium-to-market-evolution",
           "title": "From Market Equilibrium to Market Evolution"
+        },
+        {
+          "order": 93,
+          "slug": "beyond-the-economics-of-imperfect-information",
+          "title": "Beyond the Economics of Imperfect Information"
+        },
+        {
+          "order": 94,
+          "slug": "the-endogenous-creation-of-information-asymmetry",
+          "title": "The Endogenous Creation of Information Asymmetry"
+        },
+        {
+          "order": 95,
+          "slug": "proprietary-knowledge-as-productive-capital",
+          "title": "Proprietary Knowledge as Productive Capital"
+        },
+        {
+          "order": 96,
+          "slug": "the-endogenous-transformation-of-supply-and-demand",
+          "title": "The Endogenous Transformation of Supply and Demand"
+        },
+        {
+          "order": 97,
+          "slug": "the-optimal-architecture-of-productive-information-asymmetry",
+          "title": "The Optimal Architecture of Productive Information Asymmetry"
+        },
+        {
+          "order": 98,
+          "slug": "the-heterogeneous-architecture-of-attention",
+          "title": "The Heterogeneous Architecture of Attention"
+        },
+        {
+          "order": 99,
+          "slug": "the-endogenous-formation-of-information-brands",
+          "title": "The Endogenous Formation of Information Brands"
+        },
+        {
+          "order": 100,
+          "slug": "the-endogenous-renewal-of-information-demand",
+          "title": "The Endogenous Renewal of Information Demand"
+        },
+        {
+          "order": 101,
+          "slug": "the-endogenous-value-of-original-information",
+          "title": "The Endogenous Value of Original Information"
+        },
+        {
+          "order": 102,
+          "slug": "the-optimal-architecture-of-information-markets",
+          "title": "The Optimal Architecture of Information Markets"
         }
       ]
     },
@@ -2555,7 +2805,7 @@
       ]
     }
   ],
-  "special_note": "450 unique papers; 72 five-paper research series; existing field placement retained and expanded.",
+  "special_note": "550 unique papers; 92 five-paper research series; existing field placement retained and expanded.",
   "unchanged": "Existing field placement, finance spotlight and signature research retained.",
-  "base_release": "2026-12-28-450-papers-r75"
+  "base_release": "2026-12-30-500-papers-r76"
 }

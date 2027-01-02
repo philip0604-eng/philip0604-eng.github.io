@@ -1,0 +1,111 @@
+{
+  "release": "r101",
+  "base": "r100",
+  "papers": 550,
+  "series": 92,
+  "series_papers": 460,
+  "existing_pdfs_changed": 0,
+  "new_pdfs": 50,
+  "new_paper_pages": 50,
+  "new_series_pages": 10,
+  "new_series_description_lengths": {
+    "The Endogenous Timing of Monetary Policy": 203,
+    "The Optimal Architecture of Sovereign Debt": 201,
+    "The Endogenous Fiscal Capacity of Sovereign States": 212,
+    "Beyond the Phillips Curve": 204,
+    "The Optimal Stabilization of Global Capital Flows": 219,
+    "The Monetary Absorptive Capacity of the Economy": 214,
+    "The Productive Architecture of Information Asymmetry": 216,
+    "The Optimal Taxation of Price Rigidity": 211,
+    "The Endogenous Dynamics of Information Markets": 208,
+    "The Architecture of Intergovernmental Credit": 208
+  },
+  "fields": {
+    "Monetary Architecture": {
+      "papers": 125,
+      "series": 21
+    },
+    "Global Development": {
+      "papers": 70,
+      "series": 10
+    },
+    "Inequality": {
+      "papers": 111,
+      "series": 19
+    },
+    "Fiscal & Financial Stability": {
+      "papers": 95,
+      "series": 16
+    },
+    "Innovation": {
+      "papers": 102,
+      "series": 18
+    },
+    "Political Economy": {
+      "papers": 47,
+      "series": 8
+    }
+  },
+  "new_pdfs_sha256": {
+    "beyond-scheduled-monetary-policy.pdf": "8411de72e2623f4d83cd3e672cf0e5f8ffac2e36b2be33359eb261e388abcab3",
+    "the-endogenous-timing-of-interest-rate-decisions.pdf": "5af8f4010a2204458e29142f8e6c5736ec08880280bb333123aa45b20ed2be55",
+    "the-economics-of-advance-monetary-announcements.pdf": "a39c5b86e217ec0e4961de8036ff1dd1c3ac08547f6b937e15d64ac94d801d3e",
+    "the-economic-costs-of-monetary-policy-delay.pdf": "f54c83e76b54f5854ea8a0115b6b10a8c8bd45dc0f8104205b3c9f6c10abf073",
+    "the-architecture-of-adaptive-central-banking.pdf": "9f4829a65d5ad6bd3f1030dea0df7dea54230a7f18c94540a690277b674d1637",
+    "the-institutional-foundations-of-sovereign-debt.pdf": "8eb8eac5b9cd151228a95e9404cf9988f61e41760ced6a89fbf5c14be69ee3e1",
+    "the-optimal-issuance-of-sovereign-debt.pdf": "9e9c9db97e81b6c7cc7a8803afe3e100da8b8f19999534976121ef95ddce5100",
+    "the-intertemporal-stabilization-of-sovereign-debt.pdf": "31087c86740fd1f0fe0828e1060664ea35452a8be4543b726f3d052fcaba9283",
+    "the-institutional-architecture-of-sovereign-debt-restructuring.pdf": "946f4e6359ae086b79a02fc6732c807a45b0c03a96619ae1d4a4d1dc9eb357e9",
+    "the-dynamic-sustainability-of-sovereign-debt.pdf": "d4b97851fcac140e5cee46018ed698dbd8fbb514c68be0865f73f72ad4936588",
+    "beyond-the-interest-growth-differential.pdf": "c6a1f25c2c3a0ca4b21f9a898a07463c0a38b43acc11ed6294b3f07727b35286",
+    "the-marginal-fiscal-returns-to-sovereign-debt.pdf": "a2e2f4a176c2ec3a87090b2d05bf56eedddc2550653b608c7e91f32525c782c4",
+    "the-productive-architecture-of-government-revenue.pdf": "83e42fd13bd1c5c910900c44120a1cd4e174e58c4dc7da8139db90643ab579a2",
+    "the-endogenous-expansion-of-sovereign-fiscal-capacity.pdf": "e60d8326ce46999aa9cecd92836728e96ccddb7b54ff2df5b948a8f20ccdd0b7",
+    "the-optimal-allocation-of-public-borrowing.pdf": "7cdd1850dd18d0fbafb2366a3f7fe05329d52e25b9ca80e767eea54c29b6b4ed",
+    "the-endogenous-relationship-between-inflation-and-unemployment.pdf": "6d9e615f3809558355771faa2fe49ed3fab8562e18c3c5b68eb5a81ca8787ff9",
+    "the-precautionary-foundations-of-inflation.pdf": "b0b4eda4ace0f7c62ae9928cc04f9d622dba73cce24b1f9def59c424bdf8c7d2",
+    "the-composition-of-demand-and-inflation.pdf": "f44fc705ce11657bc3aaf893a493605090577efbf2a6edbdc3e9ccd05e37a3e5",
+    "the-capital-intensive-foundations-of-inflation.pdf": "6a55fc69466a4b9af4aba52daf74c4c41716304cd4e762c3be6f872f0e296c1a",
+    "the-architecture-of-inflation-stabilization.pdf": "dadf7e0b7345a8c093456b50c6d9462bcf2ab3d15431e35a66f42855941fe494",
+    "the-externalities-of-international-capital-mobility.pdf": "7ea4bf38806284753a0eef6c3fa63d8bc98e77c7c10e4509678c178f5b766d68",
+    "the-architecture-of-currency-retention.pdf": "3a62f576ec65da93deb0c967fbdd28a6566090522d8bf9d475125d07d5a1d754",
+    "the-optimal-regulation-of-capital-outflows.pdf": "b2d9ff49678b0eff1841824dfc8fd34d461c370bfde012b7a1dbf69929c2c141",
+    "beyond-exchange-rate-intervention.pdf": "b68d780e94da1fd712c0ca66251c4a9b6c942b92f749edb7c3b80c839a04d352",
+    "the-monetary-sovereignty-of-developing-economies.pdf": "5ce65744e1a2685ae503feebeba621c74fc0b58e6586d6fa735190ad35f526ef",
+    "the-monetary-absorptive-capacity-of-the-economy.pdf": "d482676c10c64732c70efdadfd7d40d772e19224649376b9d93c38072d21f541",
+    "the-unequal-capacity-to-absorb-money.pdf": "04929622f9804f9c282c44431209b385604058164b961b8f53e85f3d12530560",
+    "the-endogenous-expansion-of-monetary-capacity.pdf": "beca0fbca30f2c396a1860abe065ce3c0866af1f551a7e378a835149ee54f5a8",
+    "money-creates-its-own-capacity.pdf": "e0676ef42556a2b4aef88d247b77de17132affdd65f538c47d3a30c2eb798adc",
+    "the-optimal-architecture-of-monetary-expansion.pdf": "916aff4160c2a7eaa410209bb2907f62e80ca7e2f8686b38fe301ee421e75b2a",
+    "beyond-the-economics-of-imperfect-information.pdf": "b8c1ee2e28e5b37519d71e600b46f29040395174f94ed08144fba5882369e432",
+    "the-endogenous-creation-of-information-asymmetry.pdf": "22a8a59c7c649b9c6d7a28f6d1fa4ca81da666fd046f961ba80c83bf5708f4c5",
+    "proprietary-knowledge-as-productive-capital.pdf": "6693c21b188787d15134389b34743c42b8a7c313c673677d0b2a63fd36bff646",
+    "the-endogenous-transformation-of-supply-and-demand.pdf": "e3c1aba3d33f56712328ee97491801f3dba5ca103d38b1f9559f476582dafa9d",
+    "the-optimal-architecture-of-productive-information-asymmetry.pdf": "9239c05cc0a31832f2683285b249361ffe7de0ebc2a146ad7283b2238c4b9322",
+    "the-economics-of-downward-price-rigidity.pdf": "6e29cddb3c66a6f6f1637183532ca234bdd5588da883f813d85b9b93988dab05",
+    "the-taxation-of-persistent-price-markups.pdf": "f57b2923be10d214b937b355897b6dd353db384c81200426f292067a71c1bec6",
+    "the-fiscal-acceleration-of-price-adjustment.pdf": "59b843072276420467bc5408c3061e8d9dbaedb3d450150079b4757723afe06e",
+    "beyond-demand-side-disinflation.pdf": "7429a00b3bda06781434680b6a4bffdae9c81706694934903cdf3a5b9769933f",
+    "the-macroeconomics-of-price-rigidity-taxation.pdf": "e3779d107439d9b4bb3023a86d3df79ca9a45c8cb571d4a15358e81e34dc4d3d",
+    "the-heterogeneous-architecture-of-attention.pdf": "c05d38d22547d0d326ca286dc5709fbe5fe1a619f527193bcef96b2d2ff1d79f",
+    "the-endogenous-formation-of-information-brands.pdf": "f30cac3803e5522011968ca764956b183ed19b81e991c3f47d3d46aaf8b22479",
+    "the-endogenous-renewal-of-information-demand.pdf": "05993c6344491d4403e0185988f7e68bbd83c91f04f3535b3fd49fbe8220fc1f",
+    "the-endogenous-value-of-original-information.pdf": "e11a4c5ab7a87e3392161a95a32db544a643e9cd996145ae08345f8afd51f536",
+    "the-optimal-architecture-of-information-markets.pdf": "a6e7b96881ef00bc4d13d03a9e0809cec995386d03275528c03d2bc3abcc6654",
+    "beyond-imf-centered-finance.pdf": "8843ced1c7f49ffcb1d07835a258ff717e710af474a9bbd9ef67269efd616471",
+    "the-endogenous-incentives-of-sovereign-lending.pdf": "b9036a61f989e7852e4e298fa6552f45f561d16f306cf405c7396b7a331b21a1",
+    "the-paradox-of-development-finance.pdf": "2c0b53e6bbef8492e0524d077944a2f9cff0a8b729bfd2bbe3a902defcb7a9bd",
+    "the-countercyclical-architecture-of-sovereign-credit.pdf": "705a9e61da2b770a40e88a13c6555461167705fd9a9377b183dc3d734b7ed68e",
+    "the-architecture-of-cooperative-sovereign-finance.pdf": "3e5e52b065a04414e09b1400daeb9d4e13b97a140598c8419eda2f6f2e487d08"
+  },
+  "verification": {
+    "static_href_src_checks": 19791,
+    "missing_static_links": 0,
+    "javascript_syntax_files": 19,
+    "source_PDF_hashes_match": 50,
+    "homepage_styles_unchanged": true,
+    "r100_history_script_unchanged": true,
+    "browser_rendering_test": "not completed; installed Chromium executable missing",
+    "actual_deployment": false
+  }
+}
